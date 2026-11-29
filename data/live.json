@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:18:59+09:00",
+ "updatedAt": "2026-11-29T23:29:01+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -7,7 +7,7 @@
    "start": "2026-11-29 06:07:07"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "강화해용",
    "start": "2026-11-29 19:02:52"
   },
