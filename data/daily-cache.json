@@ -711,6 +711,19 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
    }
+  },
+  "1150698": {
+   "menuId": 251,
+   "written": "2026-11-29T17:54:05+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-11-29T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150698"
+   }
   }
  }
 }
