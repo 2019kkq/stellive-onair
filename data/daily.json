@@ -74,11 +74,35 @@
   },
   {
    "kind": "schedule",
+   "name": "사키하네 후야",
+   "title": "으앙 · 방송 예정",
+   "start": "2026-11-28T20:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149668"
+  },
+  {
+   "kind": "schedule",
+   "name": "텐코 시부키",
+   "title": "나리야. · 방송 예정",
+   "start": "2026-11-28T20:07:57+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149712"
+  },
+  {
+   "kind": "schedule",
    "name": "시즈키 토아",
    "title": "오눌 방송 !!!!",
    "start": "2026-11-28T20:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149434"
+  },
+  {
+   "kind": "schedule",
+   "name": "하나코 나나",
+   "title": "8시입니다!!",
+   "start": "2026-11-28T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149471"
   },
   {
    "name": "아오쿠모 린",
@@ -87,6 +111,14 @@
    "minutes": null,
    "url": "https://x.com/StelLive_kr/status/2124699504943497658",
    "kind": "schedule"
+  },
+  {
+   "kind": "schedule",
+   "name": "아카네 리제",
+   "title": "오느르은 · 방송 예정",
+   "start": "2026-11-28T17:20:06+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
   },
   {
    "kind": "schedule",
@@ -503,5 +535,5 @@
    "category": "일반"
   }
  ],
- "updatedAt": "2026-11-29T17:43:10+09:00"
+ "updatedAt": "2026-11-29T17:49:43+09:00"
 }
