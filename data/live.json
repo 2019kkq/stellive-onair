@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-11-29T16:29:04+09:00",
+ "updatedAt": "2026-11-29T16:39:02+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "유니 모 ? 닝 ?",
    "start": "2026-11-29 06:07:07"
   },
