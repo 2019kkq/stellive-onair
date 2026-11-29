@@ -750,6 +750,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150731"
    }
+  },
+  "1150774": {
+   "menuId": 130,
+   "written": "2026-11-29T19:00:06+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "스텔라이브",
+    "title": "12.20 Coming Soon!",
+    "start": "2026-11-29T19:00:06+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774"
+   }
   }
  }
 }
