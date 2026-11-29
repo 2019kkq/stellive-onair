@@ -737,6 +737,19 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150712"
    }
+  },
+  "1150731": {
+   "menuId": 152,
+   "written": "2026-11-29T18:29:36+09:00",
+   "readable": false,
+   "record": {
+    "kind": "schedule",
+    "name": "아라하시 타비",
+    "title": "오늘 방송은 !",
+    "start": "2026-11-29T18:29:36+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150731"
+   }
   }
  }
 }
