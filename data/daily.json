@@ -26,6 +26,14 @@
   },
   {
    "kind": "schedule",
+   "name": "시라유키 히나",
+   "title": "오늘은 아주르 프로밀리아!!!!!!!!!!!! · 방송 예정",
+   "start": "2026-11-29T18:05:58+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150712"
+  },
+  {
+   "kind": "schedule",
    "name": "텐코 시부키",
    "title": "오늘은오늘은오늘은오늘는오늩는오늘느 · 방송 예정",
    "start": "2026-11-29T18:00:00+09:00",
@@ -543,5 +551,5 @@
    "category": "일반"
   }
  ],
- "updatedAt": "2026-11-29T17:59:16+09:00"
+ "updatedAt": "2026-11-29T18:09:28+09:00"
 }
