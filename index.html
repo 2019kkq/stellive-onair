@@ -406,6 +406,10 @@ html:not([data-bg]) body::before {
 #aside .noticeCount { font-size: .75rem; }
 .channelAction.sns { background: #fff; border: 1px solid #e2d9f2; font-weight: 650; }
 .channelAction.sns:hover, .channelAction.sns:focus-visible { background: #f4eefd; border-color: #d6c8ee; }
+/* 네 버튼이 한 줄에 다 들어가지 않는 카드에서도 위아래 카드와 같은 모양이 되도록
+   상태 줄과 버튼 줄을 늘 나눈다. */
+.card .statusrow { row-gap: .45rem; }
+.card .channelActions { flex-basis: 100%; margin-left: 0; justify-content: flex-start; }
 @container screen-layout (max-width: 690px) {
   .statusrow { row-gap: .5rem; }
   .channelActions { flex-basis: 100%; justify-content: flex-start; }
