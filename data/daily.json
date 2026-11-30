@@ -10,6 +10,15 @@
   },
   {
    "kind": "notice",
+   "name": "아라하시 타비",
+   "title": "오늘은 휴방임미댜 !",
+   "start": "2026-11-30T14:59:39+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151631"
+  },
+  {
+   "kind": "notice",
    "name": "스텔라이브",
    "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
    "start": "2026-11-30T12:00:02+09:00",
@@ -593,5 +602,5 @@
    "category": "일반"
   }
  ],
- "updatedAt": "2026-11-30T12:09:40+09:00"
+ "updatedAt": "2026-11-30T15:09:40+09:00"
 }
