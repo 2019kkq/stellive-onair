@@ -2,6 +2,14 @@
  "records": [
   {
    "kind": "schedule",
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-11-30T22:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151875"
+  },
+  {
+   "kind": "schedule",
    "name": "하나요 히요리",
    "title": "월요일 ! ! · 방송 예정",
    "start": "2026-11-30T21:00:00+09:00",
@@ -657,16 +665,7 @@
    "minutes": null,
    "url": "https://chzzk.naver.com/video/16345639",
    "category": "일반"
-  },
-  {
-   "kind": "notice",
-   "name": "아오쿠모 린",
-   "title": "11월 28일 오후 7시 신의상 공개 방송 예고",
-   "start": "2026-11-23T12:00:11+09:00",
-   "minutes": null,
-   "url": "https://x.com/StelLive_kr/status/2124699504943497658",
-   "category": "일반"
   }
  ],
- "updatedAt": "2026-11-30T17:59:13+09:00"
+ "updatedAt": "2026-11-30T18:49:26+09:00"
 }
