@@ -17,6 +17,14 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151651"
   },
   {
+   "kind": "schedule",
+   "name": "하나코 나나",
+   "title": "마마재3챕터 4시30분에옵니다",
+   "start": "2026-11-30T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151666"
+  },
+  {
    "kind": "notice",
    "name": "아라하시 타비",
    "title": "오늘은 휴방임미댜 !",
@@ -610,5 +618,5 @@
    "category": "일반"
   }
  ],
- "updatedAt": "2026-11-30T15:29:22+09:00"
+ "updatedAt": "2026-11-30T15:49:03+09:00"
 }
