@@ -4,97 +4,125 @@
   "id": "45e71a76e949e16a34764deb962f9d9f",
   "slug": "yuni",
   "group": "에버리스",
-  "profile": "https://stellive.me/yuni"
+  "profile": "https://stellive.me/yuni",
+  "youtube": "https://www.youtube.com/@ayatsunoyuni",
+  "x": "https://x.com/AyatsunoYuni"
  },
  {
   "name": "사키하네 후야",
   "id": "36ddb9bb4f17593b60f1b63cec86611d",
   "slug": "huya",
   "group": "에버리스",
-  "profile": "https://stellive.me/huya"
+  "profile": "https://stellive.me/huya",
+  "youtube": "https://www.youtube.com/channel/UC0YQnenKBCu5sGb7H61n6HA",
+  "x": "https://x.com/SakihaneHuya"
  },
  {
   "name": "시라유키 히나",
   "id": "b044e3a3b9259246bc92e863e7d3f3b8",
   "slug": "hina",
   "group": "유니버스",
-  "profile": "https://stellive.me/hina"
+  "profile": "https://stellive.me/hina",
+  "youtube": "https://www.youtube.com/@shirayukihina",
+  "x": "https://x.com/Shirayukihina_"
  },
  {
   "name": "네네코 마시로",
   "id": "4515b179f86b67b4981e16190817c580",
   "slug": "mashiro",
   "group": "유니버스",
-  "profile": "https://stellive.me/mashiro"
+  "profile": "https://stellive.me/mashiro",
+  "youtube": "https://www.youtube.com/@neneko_mashiro",
+  "x": "https://x.com/NenekoMashiro"
  },
  {
   "name": "아카네 리제",
   "id": "4325b1d5bbc321fad3042306646e2e50",
   "slug": "lize",
   "group": "유니버스",
-  "profile": "https://stellive.me/lize"
+  "profile": "https://stellive.me/lize",
+  "youtube": "https://www.youtube.com/@akanelize",
+  "x": "https://x.com/AkaneLize"
  },
  {
   "name": "아라하시 타비",
   "id": "a6c4ddb09cdb160478996007bff35296",
   "slug": "tabi",
   "group": "유니버스",
-  "profile": "https://stellive.me/tabi"
+  "profile": "https://stellive.me/tabi",
+  "youtube": "https://www.youtube.com/@arahashitabi",
+  "x": "https://x.com/ArahashiTabi"
  },
  {
   "name": "텐코 시부키",
   "id": "64d76089fba26b180d9c9e48a32600d9",
   "slug": "shibuki",
   "group": "클리셰",
-  "profile": "https://stellive.me/shibuki"
+  "profile": "https://stellive.me/shibuki",
+  "youtube": "https://www.youtube.com/channel/UCYxLMfeX1CbMBll9MsGlzmw",
+  "x": "https://x.com/TenkoShibuki"
  },
  {
   "name": "아오쿠모 린",
   "id": "516937b5f85cbf2249ce31b0ad046b0f",
   "slug": "rin",
   "group": "클리셰",
-  "profile": "https://stellive.me/rin"
+  "profile": "https://stellive.me/rin",
+  "youtube": "https://www.youtube.com/channel/UCQmcltnre6aG9SkDRYZqFIg",
+  "x": "https://x.com/AokumoRin"
  },
  {
   "name": "하나코 나나",
   "id": "4d812b586ff63f8a2946e64fa860bbf5",
   "slug": "nana",
   "group": "클리셰",
-  "profile": "https://stellive.me/nana"
+  "profile": "https://stellive.me/nana",
+  "youtube": "https://www.youtube.com/channel/UCcA21_PzN1EhNe7xS4MJGsQ",
+  "x": "https://x.com/HanakoNana_"
  },
  {
   "name": "유즈하 리코",
   "id": "8fd39bb8de623317de90654718638b10",
   "slug": "riko",
   "group": "클리셰",
-  "profile": "https://stellive.me/riko"
+  "profile": "https://stellive.me/riko",
+  "youtube": "https://www.youtube.com/channel/UCj0c1jUr91dTetIQP2pFeLA",
+  "x": "https://x.com/YuzuhaRiko"
  },
  {
   "name": "시즈키 토아",
   "id": "2299fad4bebb504b0978e1ec08b2f7d3",
   "slug": "toa",
   "group": "어비스",
-  "profile": "https://stellive.me/toa"
+  "profile": "https://stellive.me/toa",
+  "youtube": "https://www.youtube.com/@ShizukiToa",
+  "x": "https://x.com/Shizukitoa_"
  },
  {
   "name": "코가네 랑",
   "id": "c657aa3592260a2b59669a72ec151936",
   "slug": "rang",
   "group": "어비스",
-  "profile": "https://stellive.me/rang"
+  "profile": "https://stellive.me/rang",
+  "youtube": "https://www.youtube.com/@coganerang",
+  "x": "https://x.com/Coganerang"
  },
  {
   "name": "하나요 히요리",
   "id": "49d2c3cf8f0b2843d934ec15e82bb54c",
   "slug": "hiyori",
   "group": "어비스",
-  "profile": "https://stellive.me/hiyori"
+  "profile": "https://stellive.me/hiyori",
+  "youtube": "https://www.youtube.com/@HanayoHiyori",
+  "x": "https://x.com/hanayohiyori"
  },
  {
   "name": "토키노 메리",
   "id": "792acf9ca28b42918710327e14b06b68",
   "slug": "mary",
   "group": "어비스",
-  "profile": "https://stellive.me/mary"
+  "profile": "https://stellive.me/mary",
+  "youtube": "https://www.youtube.com/@TokinoMaryChannel",
+  "x": "https://x.com/TokinoMary"
  }
 ]

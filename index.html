@@ -398,6 +398,20 @@ html:not([data-bg]) body::before {
   .badge { font-size: .75rem; }
   .channelAction { min-height: 2.5rem; padding: .3rem .6rem; font-size: .875rem; }
 }
+
+/* 11. 공지 고르기와 멤버 SNS 바로가기 --------------------------------------- */
+.noticeFilters { margin: .7rem 0 .15rem; gap: .3rem; }
+.noticeFilters .pill { min-height: 1.9rem; padding: .15rem .65rem; font-size: .8125rem; border-radius: .55rem; }
+.noticeCount { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#aside .noticeCount { font-size: .75rem; }
+.channelAction.sns { background: #fff; border: 1px solid #e2d9f2; font-weight: 650; }
+.channelAction.sns:hover, .channelAction.sns:focus-visible { background: #f4eefd; border-color: #d6c8ee; }
+@container screen-layout (max-width: 690px) {
+  .statusrow { row-gap: .5rem; }
+  .channelActions { flex-basis: 100%; justify-content: flex-start; }
+  .noticeFilters .pill { min-height: 2rem; padding: .2rem .7rem; font-size: .875rem; }
+  .channelAction.sns { min-height: 2.5rem; }
+}
 </style><body><script>
 function applyView(value) {
   document.documentElement.dataset.view = ['phone', 'desktop'].includes(value) ? value : 'auto';
@@ -422,7 +436,7 @@ bgPicker.addEventListener('change', () => {
   try { localStorage.setItem('stellaBg', bgPicker.value); } catch {}
 });
 
-const members=[{"name":"아야츠노 유니","id":"45e71a76e949e16a34764deb962f9d9f","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1yuni/wS6mrY/yuni.png","slug":"yuni","profile":"https://stellive.me/yuni"},{"name":"사키하네 후야","id":"36ddb9bb4f17593b60f1b63cec86611d","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1huya/db9hXN/huya.png","slug":"huya","profile":"https://stellive.me/huya"},{"name":"시라유키 히나","id":"b044e3a3b9259246bc92e863e7d3f3b8","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2hina/w7Rzyq/hina.png","slug":"hina","profile":"https://stellive.me/hina"},{"name":"네네코 마시로","id":"4515b179f86b67b4981e16190817c580","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2mashiro/bQM3gK/mashiro.png","slug":"mashiro","profile":"https://stellive.me/mashiro"},{"name":"아카네 리제","id":"4325b1d5bbc321fad3042306646e2e50","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2lize/BzvsXZ/lize.png","slug":"lize","profile":"https://stellive.me/lize"},{"name":"아라하시 타비","id":"a6c4ddb09cdb160478996007bff35296","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2tabi/5SeCfr/tabi.png","slug":"tabi","profile":"https://stellive.me/tabi"},{"name":"텐코 시부키","id":"64d76089fba26b180d9c9e48a32600d9","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3shibuki/crIqD2/shibuki.png","slug":"shibuki","profile":"https://stellive.me/shibuki"},{"name":"아오쿠모 린","id":"516937b5f85cbf2249ce31b0ad046b0f","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3rin/Qwv9xQ/rin.png","slug":"rin","profile":"https://stellive.me/rin"},{"name":"하나코 나나","id":"4d812b586ff63f8a2946e64fa860bbf5","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3nana/ARDySS/nana.png","slug":"nana","profile":"https://stellive.me/nana"},{"name":"유즈하 리코","id":"8fd39bb8de623317de90654718638b10","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3riko/VG9pX5/riko.png","slug":"riko","profile":"https://stellive.me/riko"},{"name":"시즈키 토아","id":"2299fad4bebb504b0978e1ec08b2f7d3","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4toa/TiSH5a/toa.png","slug":"toa","profile":"https://stellive.me/toa"},{"name":"코가네 랑","id":"c657aa3592260a2b59669a72ec151936","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4rang/4aJzCg/rang.png","slug":"rang","profile":"https://stellive.me/rang"},{"name":"하나요 히요리","id":"49d2c3cf8f0b2843d934ec15e82bb54c","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4hiyori/JfKbq3/hiyori.png","slug":"hiyori","profile":"https://stellive.me/hiyori"},{"name":"토키노 메리","id":"792acf9ca28b42918710327e14b06b68","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4mary/GWFJ9m/mary.png","slug":"mary","profile":"https://stellive.me/mary"}]; let saved=[
+const members=[{"name":"아야츠노 유니","id":"45e71a76e949e16a34764deb962f9d9f","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1yuni/wS6mrY/yuni.png","slug":"yuni","profile":"https://stellive.me/yuni","youtube":"https://www.youtube.com/@ayatsunoyuni","x":"https://x.com/AyatsunoYuni"},{"name":"사키하네 후야","id":"36ddb9bb4f17593b60f1b63cec86611d","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1huya/db9hXN/huya.png","slug":"huya","profile":"https://stellive.me/huya","youtube":"https://www.youtube.com/channel/UC0YQnenKBCu5sGb7H61n6HA","x":"https://x.com/SakihaneHuya"},{"name":"시라유키 히나","id":"b044e3a3b9259246bc92e863e7d3f3b8","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2hina/w7Rzyq/hina.png","slug":"hina","profile":"https://stellive.me/hina","youtube":"https://www.youtube.com/@shirayukihina","x":"https://x.com/Shirayukihina_"},{"name":"네네코 마시로","id":"4515b179f86b67b4981e16190817c580","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2mashiro/bQM3gK/mashiro.png","slug":"mashiro","profile":"https://stellive.me/mashiro","youtube":"https://www.youtube.com/@neneko_mashiro","x":"https://x.com/NenekoMashiro"},{"name":"아카네 리제","id":"4325b1d5bbc321fad3042306646e2e50","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2lize/BzvsXZ/lize.png","slug":"lize","profile":"https://stellive.me/lize","youtube":"https://www.youtube.com/@akanelize","x":"https://x.com/AkaneLize"},{"name":"아라하시 타비","id":"a6c4ddb09cdb160478996007bff35296","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2tabi/5SeCfr/tabi.png","slug":"tabi","profile":"https://stellive.me/tabi","youtube":"https://www.youtube.com/@arahashitabi","x":"https://x.com/ArahashiTabi"},{"name":"텐코 시부키","id":"64d76089fba26b180d9c9e48a32600d9","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3shibuki/crIqD2/shibuki.png","slug":"shibuki","profile":"https://stellive.me/shibuki","youtube":"https://www.youtube.com/channel/UCYxLMfeX1CbMBll9MsGlzmw","x":"https://x.com/TenkoShibuki"},{"name":"아오쿠모 린","id":"516937b5f85cbf2249ce31b0ad046b0f","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3rin/Qwv9xQ/rin.png","slug":"rin","profile":"https://stellive.me/rin","youtube":"https://www.youtube.com/channel/UCQmcltnre6aG9SkDRYZqFIg","x":"https://x.com/AokumoRin"},{"name":"하나코 나나","id":"4d812b586ff63f8a2946e64fa860bbf5","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3nana/ARDySS/nana.png","slug":"nana","profile":"https://stellive.me/nana","youtube":"https://www.youtube.com/channel/UCcA21_PzN1EhNe7xS4MJGsQ","x":"https://x.com/HanakoNana_"},{"name":"유즈하 리코","id":"8fd39bb8de623317de90654718638b10","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3riko/VG9pX5/riko.png","slug":"riko","profile":"https://stellive.me/riko","youtube":"https://www.youtube.com/channel/UCj0c1jUr91dTetIQP2pFeLA","x":"https://x.com/YuzuhaRiko"},{"name":"시즈키 토아","id":"2299fad4bebb504b0978e1ec08b2f7d3","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4toa/TiSH5a/toa.png","slug":"toa","profile":"https://stellive.me/toa","youtube":"https://www.youtube.com/@ShizukiToa","x":"https://x.com/Shizukitoa_"},{"name":"코가네 랑","id":"c657aa3592260a2b59669a72ec151936","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4rang/4aJzCg/rang.png","slug":"rang","profile":"https://stellive.me/rang","youtube":"https://www.youtube.com/@coganerang","x":"https://x.com/Coganerang"},{"name":"하나요 히요리","id":"49d2c3cf8f0b2843d934ec15e82bb54c","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4hiyori/JfKbq3/hiyori.png","slug":"hiyori","profile":"https://stellive.me/hiyori","youtube":"https://www.youtube.com/@HanayoHiyori","x":"https://x.com/hanayohiyori"},{"name":"토키노 메리","id":"792acf9ca28b42918710327e14b06b68","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4mary/GWFJ9m/mary.png","slug":"mary","profile":"https://stellive.me/mary","youtube":"https://www.youtube.com/@TokinoMaryChannel","x":"https://x.com/TokinoMary"}]; let saved=[
   {
     "name": "아야츠노 유니",
     "title": "마인크래프트",
@@ -859,7 +873,7 @@ $('content').addEventListener('error', event => {
   const member = members.find(m => m.id === anchor.dataset.member);
   anchor.outerHTML = '<div class="replayActions">'+link(anchor.href,'다시보기')+channelButton(member)+'</div>';
 }, true);
-let page,filter='전체',group='',archiveMember='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
+let page,filter='전체',noticeFilter='전체',group='',archiveMember='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
 try{favorites=new Set(JSON.parse(localStorage.stellaFavorites||'[]'))}catch{}
 const historical=()=>saved.filter(e=>e.kind==='history');
 const upcoming=()=>saved.filter(e=>e.kind==='schedule'&&date(e.start)>Date.now()).sort((a,b)=>date(a.start)-date(b.start));
@@ -906,7 +920,8 @@ function channelActions(m){
  const player='https://chzzk.naver.com/live/'+m.id;
  const target=window.top===window.self?'_self':'_blank';
  const anchor=(url,label)=>'<a class="cardlink channelAction" href="'+url+'" target="'+target+'" rel="noopener" referrerpolicy="no-referrer" aria-label="'+esc(m.name)+' '+label+'">'+label+'</a>';
- return '<div class="channelActions">'+anchor(home,'채널 보기')+anchor(player,'방송 보기')+'</div>';
+ const sns=(url,label)=>'<a class="cardlink channelAction sns" href="'+esc(url)+'" target="'+target+'" rel="noopener" referrerpolicy="no-referrer" aria-label="'+esc(m.name)+' 공식 '+label+'">'+label+'</a>';
+ return '<div class="channelActions">'+anchor(home,'채널 보기')+anchor(player,'방송 보기')+(m.youtube?sns(m.youtube,'유튜브'):'')+(m.x?sns(m.x,'X'):'')+'</div>';
 }
 const looks={
  yuni:['#272247','#9f8bc9','라일락 성운'],huya:['#281630','#865397','자수정의 밤'],
@@ -958,15 +973,20 @@ function card(m){
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
  return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b><small>'+generation(m)+'</small></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
 }
+const noticeOfficial=e=>e.name==='스텔라이브';
+const noticeCancel=e=>e.category==='방송 취소'||/휴방|결방|(방송\s*)?취소/.test((e.category||'')+' '+(e.title||''));
 function notices(){
- const items=saved.filter(e=>e.kind==='notice'&&(!archiveMember||page!=='schedule'||archiveMember===e.name)&&(!query||page!=='schedule'||(e.title+e.name).includes(query))).sort((a,b)=>date(b.start)-date(a.start));
+ const base=saved.filter(e=>e.kind==='notice'&&(!archiveMember||page!=='schedule'||archiveMember===e.name)&&(!query||page!=='schedule'||(e.title+e.name).includes(query)));
+ const items=base.filter(e=>noticeFilter==='전체'||(noticeFilter==='공식'?noticeOfficial(e):noticeCancel(e))).sort((a,b)=>date(b.start)-date(a.start));
  const rows=items.slice(0,page==='schedule'?12:6).map(e=>{
   const member=members.find(m=>m.name===e.name);
   const official=e.name==='스텔라이브';
   const portrait=member?avatar(member):(official?'<img class="avatar officialLogo" src="./art/stellive-logo.webp?v=1" alt="스텔라이브 공식 로고">':'<img class="avatar" src="./art/ensemble.webp" alt="">');
   return '<article class="event noticeRow">'+portrait+'<div><small>'+fmt(e.start,{year:'numeric',month:'numeric',day:'numeric'})+' 게시 · '+esc(e.name)+'</small><div><span class="badge '+(e.category==='일반'?'':'live')+'">'+esc(e.category)+'</span> '+link(e.url,esc(e.title))+'</div></div></article>';
  });
- return '<section class="panel noticePanel"><h2>공식 공지</h2>'+(rows.join('')||'<p class="note">표시할 공지가 없어요.</p>')+'</section>';
+ const filters='<div class="filters noticeFilters">'+['전체','공식','휴방'].map(f=>'<button class="pill '+(f===noticeFilter?'on':'')+'" data-notice-filter="'+f+'" aria-pressed="'+(f===noticeFilter)+'">'+f+'</button>').join('')+'</div>';
+ const empty='<p class="note">'+(base.length&&noticeFilter!=='전체'?'해당 공지가 없어요.':'표시할 공지가 없어요.')+'</p>';
+ return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+filters+(rows.join('')||empty)+'</section>';
 }
 function showSide(){
  const next=upcoming()[0];
@@ -1034,6 +1054,7 @@ async function loadArchive(force=false){
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.page)location.hash=b.dataset.page;
  if(b.dataset.filter){filter=b.dataset.filter;render()}
+ if(b.dataset.noticeFilter){noticeFilter=b.dataset.noticeFilter;body()}
  if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}body()}
  if(b.id==='refresh'){if(page==='archive')loadArchive(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
 });
