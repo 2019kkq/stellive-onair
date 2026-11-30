@@ -292,6 +292,7 @@ nav .active { font-weight: 750; }
 #aside .noticePanel .event small { font-size: .8125rem; line-height: 1.45; }
 #aside .noticePanel .event a { font-size: .9375rem; line-height: 1.5; font-weight: 650; }
 #aside .noticePanel .avatar { width: 2.25rem; height: 2.25rem; }
+.avatar.officialLogo { border-color: #cfc0ec; }
 #aside .noticePanel .noticeRow { grid-template-columns: 2.25rem minmax(0, 1fr); gap: .6rem; }
 .event { margin-top: .8rem; padding-top: .8rem; }
 .date { font-size: .8125rem; letter-spacing: .01em; }
@@ -961,7 +962,8 @@ function notices(){
  const items=saved.filter(e=>e.kind==='notice'&&(!archiveMember||page!=='schedule'||archiveMember===e.name)&&(!query||page!=='schedule'||(e.title+e.name).includes(query))).sort((a,b)=>date(b.start)-date(a.start));
  const rows=items.slice(0,page==='schedule'?12:6).map(e=>{
   const member=members.find(m=>m.name===e.name);
-  const portrait=member?avatar(member):'<img class="avatar" src="./art/ensemble.webp" alt="">';
+  const official=e.name==='스텔라이브';
+  const portrait=member?avatar(member):(official?'<img class="avatar officialLogo" src="./art/stellive-logo.webp?v=1" alt="스텔라이브 공식 로고">':'<img class="avatar" src="./art/ensemble.webp" alt="">');
   return '<article class="event noticeRow">'+portrait+'<div><small>'+fmt(e.start,{year:'numeric',month:'numeric',day:'numeric'})+' 게시 · '+esc(e.name)+'</small><div><span class="badge '+(e.category==='일반'?'':'live')+'">'+esc(e.category)+'</span> '+link(e.url,esc(e.title))+'</div></div></article>';
  });
  return '<section class="panel noticePanel"><h2>공식 공지</h2>'+(rows.join('')||'<p class="note">표시할 공지가 없어요.</p>')+'</section>';
