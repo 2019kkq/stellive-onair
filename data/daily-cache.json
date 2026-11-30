@@ -876,6 +876,33 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151738"
    }
+  },
+  "1151756": {
+   "menuId": 430,
+   "written": "2026-11-30T17:07:13+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "name": "코가네 랑",
+    "title": "휴...... · 방송 예정",
+    "start": "2026-11-30T17:07:13+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151756"
+   }
+  },
+  "1151742": {
+   "menuId": 130,
+   "written": "2026-11-30T17:00:19+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "아야츠노 유니",
+    "title": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
+    "start": "2026-11-30T17:00:19+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
+   }
   }
  }
 }
