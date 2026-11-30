@@ -903,6 +903,33 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
    }
+  },
+  "1151763": {
+   "menuId": 134,
+   "written": "2026-11-30T17:12:52+09:00",
+   "readable": false,
+   "record": {
+    "kind": "schedule",
+    "name": "아야츠노 유니",
+    "title": "오늘 방송 공지",
+    "start": "2026-11-30T17:12:52+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151763"
+   }
+  },
+  "1151761": {
+   "menuId": 432,
+   "written": "2026-11-30T17:12:03+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "토키노 메리",
+    "title": "휴방 · 단추추 ㅜㅠㅜㅜㅠㅜㅠㅜ 흐엉유ㅜㅠㅠ",
+    "start": "2026-11-30T17:12:03+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151761"
+   }
   }
  }
 }
