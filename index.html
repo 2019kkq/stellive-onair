@@ -30,7 +30,7 @@ html:not([data-bg]) body::before {
   z-index: -1;
   pointer-events: none;
   background: linear-gradient(#f7f7fbad, #f7f7fbce),
-    url("./art/stellamode.webp") center / cover no-repeat;
+    url("./art/christmas-2026.webp") center / cover no-repeat;
 }
 /* 공식 전체 보기: 일러스트를 어떤 화면에서도 자르지 않고 그대로 보여 준다. */
 html[data-bg="full"] body {
@@ -45,7 +45,7 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
     inset: 0;
     z-index: -2;
     pointer-events: none;
-    background: url("./art/stellamode.webp") center / contain no-repeat;
+    background: url("./art/christmas-2026.webp") center / contain no-repeat;
   }
   html[data-bg="full"] body::after {
     content: "";
@@ -61,10 +61,10 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
         rgba(250,248,255,0) calc(50% + 820px)),
       linear-gradient(180deg,
         #fbfaff 0,
-        #f8f5fe calc(50vh - 15.105vw),
-        rgba(249,246,255,.34) calc(50vh - 15.105vw + 96px),
-        rgba(249,246,255,.34) calc(50vh + 15.105vw - 96px),
-        #f4eefb calc(50vh + 15.105vw),
+        #f8f5fe calc(50vh - 28.375vw),
+        rgba(249,246,255,.34) calc(50vh - 28.375vw + 96px),
+        rgba(249,246,255,.34) calc(50vh + 28.375vw - 96px),
+        #f4eefb calc(50vh + 28.375vw),
         #f8f5fe 100%);
   }
 }
@@ -77,10 +77,10 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
     margin-inline: 0;
     margin-top: .5rem;
     border-radius: 1rem;
-    aspect-ratio: 2400 / 725;
+    aspect-ratio: 1200 / 681;
     background:
       linear-gradient(180deg, rgba(251,250,255,.26), rgba(248,244,255,.34)),
-      url("./art/stellamode.webp") center / contain no-repeat;
+      url("./art/christmas-2026.webp") center / contain no-repeat;
     -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
     mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
   }
@@ -340,7 +340,7 @@ nav .active { font-weight: 750; }
 /* 9. 배경 위에서도 글씨가 또렷하게 (기본 배경) ------------------------------- */
 html[data-bg="default"] body::before,
 html:not([data-bg]) body::before {
-  background-image: linear-gradient(180deg, #f8f7fcd6 0%, #f7f6fbe2 46%, #f6f4fbeb 100%), url("./art/stellamode.webp");
+  background-image: linear-gradient(180deg, #f8f7fcd1 0%, #f7f6fbdd 46%, #f6f4fbe8 100%), url("./art/christmas-2026.webp");
   background-size: auto, cover;
   background-position: center;
   background-repeat: no-repeat;
