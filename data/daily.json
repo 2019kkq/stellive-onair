@@ -10,6 +10,14 @@
   },
   {
    "kind": "schedule",
+   "name": "아카네 리제",
+   "title": "오누ㅜㅇ는 · 방송 예정",
+   "start": "2026-12-01T18:01:36+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884"
+  },
+  {
+   "kind": "schedule",
    "name": "시라유키 히나",
    "title": "오느릉요 · 방송 예정",
    "start": "2026-12-01T16:58:02+09:00",
@@ -651,16 +659,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146793",
    "kind": "notice",
    "category": "일반"
-  },
-  {
-   "name": "텐코 시부키",
-   "title": "11월 25일 오후 6시 30분쯤 방송 예고",
-   "start": "2026-11-25T17:21:03+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146785",
-   "kind": "notice",
-   "category": "일반"
   }
  ],
- "updatedAt": "2026-12-01T17:39:39+09:00"
+ "updatedAt": "2026-12-01T18:09:42+09:00"
 }

@@ -1129,6 +1129,19 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152806"
    }
+  },
+  "1152884": {
+   "menuId": 151,
+   "written": "2026-12-01T18:01:36+09:00",
+   "readable": false,
+   "record": {
+    "kind": "schedule",
+    "name": "아카네 리제",
+    "title": "오누ㅜㅇ는 · 방송 예정",
+    "start": "2026-12-01T18:01:36+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884"
+   }
   }
  }
 }
