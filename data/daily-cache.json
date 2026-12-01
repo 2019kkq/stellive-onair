@@ -1030,6 +1030,19 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152668"
    }
+  },
+  "1152698": {
+   "menuId": 432,
+   "written": "2026-12-01T14:32:19+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-01T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152698"
+   }
   }
  }
 }

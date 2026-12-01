@@ -2,6 +2,14 @@
  "records": [
   {
    "kind": "schedule",
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-01T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152698"
+  },
+  {
+   "kind": "schedule",
    "name": "코가네 랑",
    "title": "12월이당~~~~>.< · 방송 예정",
    "start": "2026-12-01T16:00:00+09:00",
@@ -654,16 +662,7 @@
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146711",
    "category": "일정 변경"
-  },
-  {
-   "kind": "notice",
-   "name": "네네코 마시로",
-   "title": "11월 25일 건강상의 이유로 휴방 안내",
-   "start": "2026-11-25T15:01:20+09:00",
-   "minutes": null,
-   "url": "https://x.com/NenekoMashiro/status/2125469866799116356",
-   "category": "방송 취소"
   }
  ],
- "updatedAt": "2026-12-01T13:19:06+09:00"
+ "updatedAt": "2026-12-01T14:39:31+09:00"
 }
