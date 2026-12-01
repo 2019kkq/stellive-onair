@@ -1142,6 +1142,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884"
    }
+  },
+  "1152927": {
+   "menuId": 250,
+   "written": "2026-12-01T18:52:00+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "텐코 시부키",
+    "title": "휴 방 공 지!",
+    "start": "2026-12-01T18:52:00+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152927"
+   }
   }
  }
 }
