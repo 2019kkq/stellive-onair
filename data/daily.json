@@ -2,6 +2,22 @@
  "records": [
   {
    "kind": "schedule",
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-01T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152864"
+  },
+  {
+   "kind": "schedule",
+   "name": "시라유키 히나",
+   "title": "오느릉요 · 방송 예정",
+   "start": "2026-12-01T16:58:02+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152806"
+  },
+  {
+   "kind": "schedule",
    "name": "토키노 메리",
    "title": "오늘!! · 방송 예정",
    "start": "2026-12-01T16:30:00+09:00",
@@ -644,25 +660,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146785",
    "kind": "notice",
    "category": "일반"
-  },
-  {
-   "name": "아오쿠모 린",
-   "title": "11월 25일 오후 8시 방송 예고",
-   "start": "2026-11-25T17:19:59+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146784",
-   "kind": "notice",
-   "category": "일반"
-  },
-  {
-   "name": "코가네 랑",
-   "title": "11월 25일 건강상의 이유로 휴방",
-   "start": "2026-11-25T16:58:56+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146767",
-   "kind": "notice",
-   "category": "방송 취소"
   }
  ],
- "updatedAt": "2026-12-01T16:29:13+09:00"
+ "updatedAt": "2026-12-01T17:39:39+09:00"
 }
