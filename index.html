@@ -271,6 +271,22 @@ nav .active { font-weight: 750; }
 .channelActions { gap: .35rem; }
 .channelAction { min-height: 2.25rem; padding: .3rem .6rem; font-size: .875rem; font-weight: 650; border-radius: .6rem; background: var(--chip); color: var(--accent-ink); }
 
+/* 5-1. 기수별 섹션 ---------------------------------------------------------- */
+.genSections { display: grid; gap: 1.5rem; }
+.genSection { display: grid; gap: .8rem; }
+.genHead {
+  display: flex; align-items: center; gap: .6rem;
+  padding: .5rem .85rem .5rem .7rem;
+  border: 1px solid #e9ddf7;
+  border-radius: .85rem;
+  background: linear-gradient(100deg, #f4eefc 0%, #fbf8ff 56%, #fdf9f2 100%);
+}
+.genIdx { font-size: 1.375rem; font-weight: 850; line-height: 1; color: #b9a4e0; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.genTitle { display: flex; align-items: center; gap: .5rem; margin: 0; font-size: 1.0625rem; font-weight: 800; letter-spacing: -.025em; color: var(--ink); }
+.genTag { display: inline-flex; align-items: center; padding: .1rem .6rem; border-radius: 999px; background: #fff; border: 1px solid #ddcff3; color: #5f3fa4; font-size: .8125rem; font-weight: 750; letter-spacing: 0; }
+.genMeta { margin-left: auto; font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.genMeta b { color: #b11e4b; font-weight: 700; }
+
 /* 6. 방송 기록 목록 --------------------------------------------------------- */
 .records { gap: .55rem; }
 .record { padding: .85rem 1rem; gap: .85rem; border-radius: .9rem; border-color: var(--line); align-items: center; }
@@ -360,6 +376,12 @@ html:not([data-bg]) body::before {
   /* 목록 */
   .head { min-height: 0; }
   .head h2 { font-size: 1.3125rem; }
+  .genSections { gap: 1.25rem; }
+  .genHead { gap: .5rem; padding: .45rem .65rem; border-radius: .75rem; }
+  .genIdx { font-size: 1.15rem; }
+  .genTitle { gap: .4rem; font-size: 1rem; }
+  .genTag { padding: .08rem .5rem; font-size: .75rem; }
+  .genMeta { font-size: .75rem; }
   .filterbar { flex-wrap: wrap; row-gap: .55rem; margin: .8rem 0 .85rem; }
   .filters { flex: 1 1 auto; }
   .filterbar > select { margin-left: auto; }
@@ -975,7 +997,7 @@ $('theme').addEventListener('change',e=>setTheme(e.target.value));
 function card(m){
  const s=states[m.id]||{},live=s.status==='live',past=records().find(e=>e.name===m.name),star=favorites.has(m.id);
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
- return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b><small>'+generation(m)+'</small></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
+ return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
 }
 const noticeOfficial=e=>e.name==='스텔라이브';
 const noticeCancel=e=>e.category==='방송 취소'||/휴방|결방|(방송\s*)?취소/.test((e.category||'')+' '+(e.title||''));
@@ -1004,8 +1026,15 @@ function chzzkMoreLink(){
 }
 function body(){
  if(page==='live'){
- let ms=members.filter(m=>(!group||m.group===group)&&(filter==='전체'||(filter==='즐겨찾기'?favorites.has(m.id):states[m.id]?.status==='live'))).sort((a,b)=>Number(states[b.id]?.status==='live')-Number(states[a.id]?.status==='live'));
- const cards=ms.length?'<div class="cards">'+ms.map(card).join('')+'</div>':'<div class="empty">'+(filter==='즐겨찾기'?'멤버 이름 옆 별을 누르면 여기에 모여요.':'현재 조건에 맞는 멤버가 없어요.')+'</div>';
+ const isLive=m=>states[m.id]?.status==='live';
+ const hit=m=>(!group||m.group===group)&&(filter==='전체'||(filter==='즐겨찾기'?favorites.has(m.id):isLive(m)));
+ const byLive=(a,b)=>Number(isLive(b))-Number(isLive(a));
+ const gens=groupNames.map((name,i)=>({i,name,list:members.filter(m=>m.group===name&&hit(m)).sort(byLive)})).filter(g=>g.list.length);
+ const genSection=g=>{
+  const liveCount=g.list.filter(isLive).length;
+  return '<section class="genSection" aria-labelledby="genTitle'+g.i+'"><div class="genHead"><span class="genIdx" aria-hidden="true">'+String(g.i+1).padStart(2,'0')+'</span><h3 class="genTitle" id="genTitle'+g.i+'"><span class="genTag">'+(g.i+1)+'기생</span>'+esc(g.name)+'</h3><span class="genMeta">'+g.list.length+'명'+(liveCount?' · <b>방송 중 '+liveCount+'</b>':'')+'</span></div><div class="cards">'+g.list.map(card).join('')+'</div></section>';
+ };
+ const cards=gens.length?'<div class="genSections">'+gens.map(genSection).join('')+'</div>':'<div class="empty">'+(filter==='즐겨찾기'?'멤버 이름 옆 별을 누르면 여기에 모여요.':'현재 조건에 맞는 멤버가 없어요.')+'</div>';
  if($('content').dataset.cards!==cards){$('content').innerHTML=cards;$('content').dataset.cards=cards}
  $('note').textContent=(lastCheck?'치지직 상태 '+lastCheck+' 기준 · ':'')+'방송 상태는 몇 분 주기로 자동 갱신돼요. ‘확인 필요’는 치지직 응답을 받지 못한 채널이에요.';
  }else{
@@ -1027,7 +1056,7 @@ function render(){
  $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'예정된 방송'}[page];
  $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷'}[page];
  $('refresh').hidden=page==='schedule';
- $('controls').innerHTML=page==='live'?'<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기 '+g+'</option>').join('')+'</select></div>':'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="방송 검색" placeholder="멤버 또는 방송 검색" value="'+esc(query)+'"></div>';
+ $('controls').innerHTML=page==='live'?'<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>':'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="방송 검색" placeholder="멤버 또는 방송 검색" value="'+esc(query)+'"></div>';
  body();
 }
 const stamp=()=>'?_='+Math.floor(Date.now()/60000);
