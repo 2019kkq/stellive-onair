@@ -424,8 +424,16 @@ html:not([data-bg]) body::before {
 /* 11. 멤버 SNS 바로가기 ------------------------------------------------------ */
 .noticeCount { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #aside .noticeCount { font-size: .75rem; }
-.channelAction.sns { background: #fff; border: 1px solid #e2d9f2; font-weight: 650; }
-.channelAction.sns:hover, .channelAction.sns:focus-visible { background: #f4eefd; border-color: #d6c8ee; }
+/* 네 버튼은 플랫폼별 파스텔 톤을 채운다. 바탕은 은은하게, 글씨는 진하게 두어
+   흰 카드와 LIVE 카드 어디서나 또렷하게 읽히고 크리스마스 배경과도 어울린다. */
+.channelAction.chzzk { background: #e7f7ef; border: 1px solid #bfe6d3; color: #0a6b45; }
+.channelAction.chzzk:hover, .channelAction.chzzk:focus-visible { background: #d7f1e4; border-color: #a4dcc1; }
+.channelAction.chzzkLive { background: #d2f2e2; border: 1px solid #9bdcbc; color: #06603d; }
+.channelAction.chzzkLive:hover, .channelAction.chzzkLive:focus-visible { background: #c0ead3; border-color: #83d3ad; }
+.channelAction.yt { background: #fdeceb; border: 1px solid #f4c9c9; color: #9b1c1c; }
+.channelAction.yt:hover, .channelAction.yt:focus-visible { background: #fbdcdb; border-color: #eeb2b2; }
+.channelAction.xsns { background: #f1f2f4; border: 1px solid #d5d8de; color: #2f343a; }
+.channelAction.xsns:hover, .channelAction.xsns:focus-visible { background: #e6e8ec; border-color: #c4c9d1; }
 /* 네 버튼이 한 줄에 다 들어가지 않는 카드에서도 위아래 카드와 같은 모양이 되도록
    상태 줄과 버튼 줄을 늘 나눈다. */
 .card .statusrow { row-gap: .45rem; }
@@ -433,7 +441,7 @@ html:not([data-bg]) body::before {
 @container screen-layout (max-width: 690px) {
   .statusrow { row-gap: .5rem; }
   .channelActions { flex-basis: 100%; justify-content: flex-start; }
-  .channelAction.sns { min-height: 2.5rem; }
+  .channelAction.yt, .channelAction.xsns { min-height: 2.5rem; }
 }
 </style><body><script>
 function applyView(value) {
@@ -942,9 +950,8 @@ function channelActions(m){
  const home='https://chzzk.naver.com/'+m.id;
  const player='https://chzzk.naver.com/live/'+m.id;
  const target=window.top===window.self?'_self':'_blank';
- const anchor=(url,label)=>'<a class="cardlink channelAction" href="'+url+'" target="'+target+'" rel="noopener" referrerpolicy="no-referrer" aria-label="'+esc(m.name)+' '+label+'">'+label+'</a>';
- const sns=(url,label)=>'<a class="cardlink channelAction sns" href="'+esc(url)+'" target="'+target+'" rel="noopener" referrerpolicy="no-referrer" aria-label="'+esc(m.name)+' 공식 '+label+'">'+label+'</a>';
- return '<div class="channelActions">'+anchor(home,'채널 보기')+anchor(player,'방송 보기')+(m.youtube?sns(m.youtube,'유튜브'):'')+(m.x?sns(m.x,'X'):'')+'</div>';
+ const link=(url,label,cls)=>'<a class="cardlink channelAction '+cls+'" href="'+esc(url)+'" target="'+target+'" rel="noopener" referrerpolicy="no-referrer" aria-label="'+esc(m.name)+' '+label+'">'+label+'</a>';
+ return '<div class="channelActions">'+link(home,'채널 보기','chzzk')+link(player,'방송 보기','chzzk chzzkLive')+(m.youtube?link(m.youtube,'유튜브','yt'):'')+(m.x?link(m.x,'X','xsns'):'')+'</div>';
 }
 const looks={
  yuni:['#272247','#9f8bc9','라일락 성운'],huya:['#281630','#865397','자수정의 밤'],
