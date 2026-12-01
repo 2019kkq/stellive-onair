@@ -1017,6 +1017,19 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152618"
    }
+  },
+  "1152668": {
+   "menuId": 430,
+   "written": "2026-12-01T13:11:51+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "name": "코가네 랑",
+    "title": "12월이당~~~~>.< · 방송 예정",
+    "start": "2026-12-01T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152668"
+   }
   }
  }
 }
