@@ -18,6 +18,15 @@
   },
   {
    "kind": "notice",
+   "name": "유즈하 리코",
+   "title": "오늘 휴방!!",
+   "start": "2026-12-01T15:17:08+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152725"
+  },
+  {
+   "kind": "notice",
    "name": "스텔라이브",
    "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
    "start": "2026-12-01T12:00:03+09:00",
@@ -653,16 +662,7 @@
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146713",
    "category": "일반"
-  },
-  {
-   "kind": "notice",
-   "name": "토키노 메리",
-   "title": "11월 25일 방송 시작 시각 변경 · 오후 4시 → 오후 6시",
-   "start": "2026-11-25T15:47:50+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146711",
-   "category": "일정 변경"
   }
  ],
- "updatedAt": "2026-12-01T14:39:31+09:00"
+ "updatedAt": "2026-12-01T15:19:13+09:00"
 }
