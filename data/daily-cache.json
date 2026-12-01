@@ -1169,6 +1169,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153001"
    }
+  },
+  "1153119": {
+   "menuId": 429,
+   "written": "2026-12-01T22:05:53+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "시즈키 토아",
+    "title": "너무나 늦은 휴방 공지 .....!!!",
+    "start": "2026-12-01T22:05:53+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153119"
+   }
   }
  }
 }

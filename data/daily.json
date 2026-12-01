@@ -9,6 +9,15 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153001"
   },
   {
+   "kind": "notice",
+   "name": "시즈키 토아",
+   "title": "너무나 늦은 휴방 공지 .....!!!",
+   "start": "2026-12-01T22:05:53+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153119"
+  },
+  {
    "kind": "schedule",
    "name": "아오쿠모 린",
    "title": "오늘 방송!",
@@ -651,15 +660,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146815",
    "kind": "notice",
    "category": "일반"
-  },
-  {
-   "kind": "schedule",
-   "name": "토키노 메리",
-   "title": "메리 개인 방송",
-   "start": "2026-11-25T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146711"
   }
  ],
- "updatedAt": "2026-12-01T19:59:53+09:00"
+ "updatedAt": "2026-12-01T22:08:44+09:00"
 }
