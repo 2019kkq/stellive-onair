@@ -989,6 +989,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152191"
    }
+  },
+  "1152597": {
+   "menuId": 130,
+   "written": "2026-12-01T11:00:05+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "스텔라이브",
+    "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
+    "start": "2026-12-01T11:00:05+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
+   }
   }
  }
 }

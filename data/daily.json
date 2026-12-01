@@ -1,6 +1,15 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "name": "스텔라이브",
+   "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
+   "start": "2026-12-01T11:00:05+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
+  },
+  {
    "kind": "schedule",
    "name": "시라유키 히나",
    "title": "오늘 · 방송 예정",
@@ -655,16 +664,7 @@
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146645",
    "category": "일반"
-  },
-  {
-   "kind": "notice",
-   "name": "하나코 나나",
-   "title": "11월 25일 오후 6시 개인 방송 시작 · 오후 7시 유니·토아와 합방",
-   "start": "2026-11-25T13:56:35+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146644",
-   "category": "일반"
   }
  ],
- "updatedAt": "2026-12-01T00:23:36+09:00"
+ "updatedAt": "2026-12-01T11:09:24+09:00"
 }
