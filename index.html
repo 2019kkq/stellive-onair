@@ -701,7 +701,7 @@ const date=x=>new Date(typeof x==='string'&&/^\d{4}-\d\d-\d\d[ T]\d\d:\d\d:\d\d(
 const fmt=(x,options={month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hourCycle:'h23',...options}).format(date(x));
 const lengthText=n=>Number.isFinite(n)?(Math.floor(n/60)?Math.floor(n/60)+'시간 ':'')+(n%60)+'분':'길이 미확인';
 const groupNames=['에버리스','유니버스','클리셰','어비스'];
-const generation=m=>(groupNames.indexOf(m.group)+1)+'기 · '+m.group;
+const generation=m=>(groupNames.indexOf(m.group)+1)+'기생 · '+m.group;
 const avatar=m=>'<img class="avatar" src="./art/'+m.slug+'.webp" alt="">';
 const link=(url,label)=>'<a class="cardlink" href="'+esc(url)+'" target="_blank" rel="noopener">'+label+'</a>';
 const replayData={
