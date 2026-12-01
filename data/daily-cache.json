@@ -1077,6 +1077,26 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748"
    }
+  },
+  "1152766": {
+   "menuId": 152,
+   "written": "2026-12-01T16:22:06+09:00",
+   "readable": false,
+   "record": null
+  },
+  "1152761": {
+   "menuId": 382,
+   "written": "2026-12-01T16:16:53+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "name": "사키하네 후야",
+    "title": "12월 1일 휴방 일정",
+    "start": "2026-12-01T16:16:53+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152761"
+   }
   }
  }
 }

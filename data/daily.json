@@ -10,6 +10,15 @@
   },
   {
    "kind": "notice",
+   "name": "사키하네 후야",
+   "title": "12월 1일 휴방 일정",
+   "start": "2026-12-01T16:16:53+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152761"
+  },
+  {
+   "kind": "notice",
    "name": "스텔라이브",
    "title": "<STELLA MODE:ON> 굿즈 실물 사진 공개!",
    "start": "2026-12-01T16:01:18+09:00",
@@ -653,16 +662,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146767",
    "kind": "notice",
    "category": "방송 취소"
-  },
-  {
-   "name": "시라유키 히나",
-   "title": "새 영상 「바보협회 유력 후보 4기생」 공개",
-   "start": "2026-11-25T16:30:06+09:00",
-   "minutes": null,
-   "url": "https://x.com/Shirayukihina_/status/2125492208606585121",
-   "kind": "notice",
-   "category": "일반"
   }
  ],
- "updatedAt": "2026-12-01T16:09:26+09:00"
+ "updatedAt": "2026-12-01T16:29:13+09:00"
 }
