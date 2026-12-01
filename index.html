@@ -421,9 +421,7 @@ html:not([data-bg]) body::before {
   .channelAction { min-height: 2.5rem; padding: .3rem .6rem; font-size: .875rem; }
 }
 
-/* 11. 공지 고르기와 멤버 SNS 바로가기 --------------------------------------- */
-.noticeFilters { margin: .7rem 0 .15rem; gap: .3rem; }
-.noticeFilters .pill { min-height: 1.9rem; padding: .15rem .65rem; font-size: .8125rem; border-radius: .55rem; }
+/* 11. 멤버 SNS 바로가기 ------------------------------------------------------ */
 .noticeCount { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #aside .noticeCount { font-size: .75rem; }
 .channelAction.sns { background: #fff; border: 1px solid #e2d9f2; font-weight: 650; }
@@ -435,7 +433,6 @@ html:not([data-bg]) body::before {
 @container screen-layout (max-width: 690px) {
   .statusrow { row-gap: .5rem; }
   .channelActions { flex-basis: 100%; justify-content: flex-start; }
-  .noticeFilters .pill { min-height: 2rem; padding: .2rem .7rem; font-size: .875rem; }
   .channelAction.sns { min-height: 2.5rem; }
 }
 </style><body><script>
@@ -899,7 +896,7 @@ $('content').addEventListener('error', event => {
   const member = members.find(m => m.id === anchor.dataset.member);
   anchor.outerHTML = '<div class="replayActions">'+link(anchor.href,'다시보기')+channelButton(member)+'</div>';
 }, true);
-let page,filter='전체',noticeFilter='전체',group='',archiveMember='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
+let page,filter='전체',group='',archiveMember='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
 try{favorites=new Set(JSON.parse(localStorage.stellaFavorites||'[]'))}catch{}
 const historical=()=>saved.filter(e=>e.kind==='history');
 const upcoming=()=>saved.filter(e=>e.kind==='schedule'&&date(e.start)>Date.now()).sort((a,b)=>date(a.start)-date(b.start));
@@ -999,20 +996,12 @@ function card(m){
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
  return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
 }
-const noticeOfficial=e=>e.name==='스텔라이브';
-const noticeCancel=e=>e.category==='방송 취소'||/휴방|결방|(방송\s*)?취소/.test((e.category||'')+' '+(e.title||''));
+const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
 function notices(){
- const base=saved.filter(e=>e.kind==='notice'&&(!archiveMember||page!=='schedule'||archiveMember===e.name)&&(!query||page!=='schedule'||(e.title+e.name).includes(query)));
- const items=base.filter(e=>noticeFilter==='전체'||(noticeFilter==='공식'?noticeOfficial(e):noticeCancel(e))).sort((a,b)=>date(b.start)-date(a.start));
- const rows=items.slice(0,page==='schedule'?12:6).map(e=>{
-  const member=members.find(m=>m.name===e.name);
-  const official=e.name==='스텔라이브';
-  const portrait=member?avatar(member):(official?'<img class="avatar officialLogo" src="./art/stellive-logo.webp?v=1" alt="스텔라이브 공식 로고">':'<img class="avatar" src="./art/ensemble.webp" alt="">');
-  return '<article class="event noticeRow">'+portrait+'<div><small>'+fmt(e.start,{year:'numeric',month:'numeric',day:'numeric'})+' 게시 · '+esc(e.name)+'</small><div><span class="badge '+(e.category==='일반'?'':'live')+'">'+esc(e.category)+'</span> '+link(e.url,esc(e.title))+'</div></div></article>';
- });
- const filters='<div class="filters noticeFilters">'+['전체','공식','휴방'].map(f=>'<button class="pill '+(f===noticeFilter?'on':'')+'" data-notice-filter="'+f+'" aria-pressed="'+(f===noticeFilter)+'">'+f+'</button>').join('')+'</div>';
- const empty='<p class="note">'+(base.length&&noticeFilter!=='전체'?'해당 공지가 없어요.':'표시할 공지가 없어요.')+'</p>';
- return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+filters+(rows.join('')||empty)+'</section>';
+ const items=saved.filter(e=>e.kind==='notice'&&noticeOfficial(e)&&e.category!=='방송 취소').sort((a,b)=>date(b.start)-date(a.start));
+ const rows=items.slice(0,page==='schedule'?12:6).map(e=>'<article class="event noticeRow"><img class="avatar officialLogo" src="./art/stellive-logo.webp?v=1" alt="스텔라이브 공식 로고"><div><small>'+fmt(e.start,{year:'numeric',month:'numeric',day:'numeric'})+' 게시 · 스텔라이브</small><div>'+link(e.url,esc(e.title))+'</div></div></article>');
+ const empty='<p class="note">표시할 공식 공지가 없어요.</p>';
+ return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+(rows.join('')||empty)+'</section>';
 }
 function showSide(){
  const next=upcoming()[0];
@@ -1087,7 +1076,6 @@ async function loadArchive(force=false){
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.page)location.hash=b.dataset.page;
  if(b.dataset.filter){filter=b.dataset.filter;render()}
- if(b.dataset.noticeFilter){noticeFilter=b.dataset.noticeFilter;body()}
  if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}body()}
  if(b.id==='refresh'){if(page==='archive')loadArchive(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
 });

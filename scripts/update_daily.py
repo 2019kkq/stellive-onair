@@ -278,10 +278,13 @@ def article_to_record(article, menu_id, member, members, readable, body, written
     url = ARTICLE_URL % (CAFE_ID, int(article["articleId"]))
     # 멤버 게시판 글은 누가 쓴 글인지 게시판으로 확정된다.
     name = member or name_in_text(text, members)
+    # 사이트의 '공식 공지' 칸은 공지사항 게시판 글만 싣는다(member 이름이 붙어도 공식 글).
+    official = menu_id == NOTICE_MENU
 
     if menu_id == NOTICE_MENU:
         return {
             "kind": "notice",
+            "official": official,
             "name": name,
             "title": subject,
             "start": kst_iso(written),
@@ -300,6 +303,7 @@ def article_to_record(article, menu_id, member, members, readable, body, written
     if cancel:
         return {
             "kind": "notice",
+            "official": official,
             "name": name,
             "title": cancel_title(subject),
             "start": kst_iso(written),
@@ -320,6 +324,7 @@ def article_to_record(article, menu_id, member, members, readable, body, written
         start = written
     return {
         "kind": "schedule",
+        "official": official,
         "name": name,
         "title": schedule_title(subject),
         "start": kst_iso(start),
