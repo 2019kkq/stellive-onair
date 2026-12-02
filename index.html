@@ -421,6 +421,137 @@ html:not([data-bg]) body::before {
   .channelAction { min-height: 2.5rem; padding: .3rem .6rem; font-size: .875rem; }
 }
 
+/* 10-1. 방송 카테고리 태그 -------------------------------------------------- */
+.catTag {
+  display: inline-flex; align-items: center; gap: .25rem;
+  padding: .05rem .5rem; margin-right: .35rem;
+  border-radius: 999px;
+  background: #f2eefc; border: 1px solid #ded2f5; color: #6a4aad;
+  font-size: .8125rem; font-weight: 750; line-height: 1.5; white-space: nowrap;
+  vertical-align: .08em;
+}
+@container screen-layout (max-width: 690px) { .catTag { font-size: .75rem; padding: .04rem .45rem; } }
+
+/* 12. 다크 모드 --------------------------------------------------------------
+   data-mode="dark" 하나로 색을 바꾼다. 흰 카드·패널·입력창·필터·파스텔 버튼·
+   기수 배지까지 어두운 바탕에서 또렷하게 읽히도록 짝을 맞춰 둔다. */
+.modeToggle {
+  display: inline-flex; align-items: center; gap: .35rem;
+  min-height: 2.5rem; padding: .25rem .7rem;
+  border: 1px solid #e2dced; border-radius: .55rem;
+  background: #ffffffeb; color: #514c60;
+  font-size: .9375rem; font-weight: 650; white-space: nowrap;
+}
+.modeToggle:hover { background: #f3effa; }
+html[data-mode="dark"] {
+  --ink: #ece8f6; --ink-2: #d8d1e8; --ink-3: #b7afc9; --ink-4: #9a92ad;
+  --line: #322b47; --line-soft: #2a2440; --chip: #241f36; --accent-ink: #cbb6ff;
+}
+html[data-mode="dark"] body { background: #131020; color: #ece8f6; }
+html[data-mode="dark"] header { background: #181427; border-bottom-color: #2b2540; }
+html[data-mode="dark"] .brand i { color: #b6a0ff; }
+html[data-mode="dark"] nav button { color: #b9b2c9; }
+html[data-mode="dark"] nav .active { color: #cbb6ff; }
+html[data-mode="dark"] .bar .time { color: #9a92ad; }
+html[data-mode="dark"] .modeToggle { background: #241f36; border-color: #3a3450; color: #d9d3ea; }
+html[data-mode="dark"] .modeToggle:hover { background: #2e2745; }
+html[data-mode="dark"] .view-picker { color: #b7afc9; }
+html[data-mode="dark"] .view-picker select,
+html[data-mode="dark"] #controls select,
+html[data-mode="dark"] #controls input { background: #221d33; border-color: #3a3450; color: #d9d3ea; }
+html[data-mode="dark"] option { background: #221d33; color: #e6e1f2; }
+html[data-mode="dark"] .card,
+html[data-mode="dark"] .panel,
+html[data-mode="dark"] .record { background: #1d1930; border-color: #322b47; box-shadow: 0 .55rem 1.4rem -1.15rem #000000a6; }
+html[data-mode="dark"] .cardhead b,
+html[data-mode="dark"] .record strong,
+html[data-mode="dark"] .event h3,
+html[data-mode="dark"] .genTitle { color: #ece8f6; }
+html[data-mode="dark"] .cardhead small,
+html[data-mode="dark"] .muted,
+html[data-mode="dark"] .tinyrow small,
+html[data-mode="dark"] .record small,
+html[data-mode="dark"] .noticePanel .event small,
+html[data-mode="dark"] .note,
+html[data-mode="dark"] footer { color: #a49bb8; }
+html[data-mode="dark"] .cardbody { color: #d3cce4; }
+html[data-mode="dark"] .statusrow { border-top-color: #2a2440; color: #b7afc9; }
+html[data-mode="dark"] .badge { background: #2a2637; color: #c4bdd6; }
+html[data-mode="dark"] .badge.live { background: #4a1830; color: #ff9cba; }
+html[data-mode="dark"] .quiet { color: #a49bb8; }
+html[data-mode="dark"] .quiet:hover { background: #ffffff12; }
+html[data-mode="dark"] .pill { background: #241f36; border-color: #3a3450; color: #c3bcd8; }
+html[data-mode="dark"] .pill.on { background: #3a2f5e; border-color: #5b4890; color: #d9c9ff; }
+html[data-mode="dark"] .genHead { background: linear-gradient(100deg, #241f38 0%, #2a2442 56%, #2d2733 100%); border-color: #3a3152; }
+html[data-mode="dark"] .genIdx { color: #8f7cc0; }
+html[data-mode="dark"] .genTag { background: #2b2540; border-color: #4a3d6e; color: #cbb6ff; }
+html[data-mode="dark"] .genMeta { color: #9a92ad; }
+html[data-mode="dark"] .genMeta b { color: #ff8fb0; }
+html[data-mode="dark"] .catTag { background: #2c2745; border-color: #4a3d6e; color: #cbb6ff; }
+html[data-mode="dark"] .empty { border-color: #3a3450; color: #a49bb8; }
+html[data-mode="dark"] .note { background: #ffffff0d; border-color: #322b47; color: #b7afc9; }
+html[data-mode="dark"] .panel > .note { background: #241f36; color: #b7afc9; }
+html[data-mode="dark"] .sideall,
+html[data-mode="dark"] a.sideall { background: #241f36; color: #cbb6ff; }
+html[data-mode="dark"] a.sideall:hover { background: #2e2745; }
+html[data-mode="dark"] .schedule { background: linear-gradient(120deg, #241f38, #2b2340); border-color: #3a3152; }
+html[data-mode="dark"] .event { border-top-color: #322b47; }
+html[data-mode="dark"] .date { color: #b49be0; }
+html[data-mode="dark"] .tinyrow { border-bottom-color: #2a2440; }
+html[data-mode="dark"] .tinyrow time { color: #b7afc9; }
+html[data-mode="dark"] .panel .event a,
+html[data-mode="dark"] .record .cardlink,
+html[data-mode="dark"] .cardlink.channelAction { color: #c7b2ff; }
+html[data-mode="dark"] footer .foot { background: #1b1729e0; border-color: #322b47; }
+html[data-mode="dark"] .foot a { color: #c3bcd8; }
+html[data-mode="dark"] .foot small { color: #9a92ad; }
+html[data-mode="dark"] .channelAction.chzzk { background: #17352a; border-color: #245c45; color: #7fe3b4; }
+html[data-mode="dark"] .channelAction.chzzk:hover,
+html[data-mode="dark"] .channelAction.chzzk:focus-visible { background: #1d4234; border-color: #2f7255; }
+html[data-mode="dark"] .channelAction.chzzkLive { background: #1b4534; border-color: #2b7a58; color: #8ff0c2; }
+html[data-mode="dark"] .channelAction.chzzkLive:hover,
+html[data-mode="dark"] .channelAction.chzzkLive:focus-visible { background: #22553f; border-color: #38916a; }
+html[data-mode="dark"] .channelAction.yt { background: #3a1f22; border-color: #6a2f35; color: #ff9a9a; }
+html[data-mode="dark"] .channelAction.yt:hover,
+html[data-mode="dark"] .channelAction.yt:focus-visible { background: #482528; border-color: #7c3a40; }
+html[data-mode="dark"] .channelAction.xsns { background: #2a2d33; border-color: #444a55; color: #d7dbe2; }
+html[data-mode="dark"] .channelAction.xsns:hover,
+html[data-mode="dark"] .channelAction.xsns:focus-visible { background: #343840; border-color: #535a66; }
+/* 배경: 기본(cover)은 어두운 막을 두껍게, 공식 전체 보기는 어두운 그라데이션으로. */
+html[data-mode="dark"][data-bg="default"] body::before,
+html[data-mode="dark"]:not([data-bg]) body::before {
+  background-image: linear-gradient(180deg, #101018f2 0%, #12101ff5 46%, #131120f8 100%), url("./art/christmas-2026.webp");
+  background-size: auto, cover;
+}
+html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg, #141220 0%, #1a1530 52%, #141220 100%) fixed; }
+@media (min-width: 1450px) {
+  html[data-mode="dark"][data-bg="full"] body::before {
+    background-image: linear-gradient(rgba(20, 18, 32, .34), rgba(20, 18, 32, .34)), url("./art/christmas-2026.webp");
+  }
+  html[data-mode="dark"][data-bg="full"] body::after {
+    background:
+      linear-gradient(90deg,
+        rgba(19, 16, 32, 0) calc(50% - 820px),
+        rgba(19, 16, 32, .66) calc(50% - 610px),
+        rgba(19, 16, 32, .66) calc(50% + 610px),
+        rgba(19, 16, 32, 0) calc(50% + 820px)),
+      linear-gradient(180deg,
+        #141220 0,
+        #171326 calc(50vh - 28.375vw),
+        rgba(22, 19, 34, .52) calc(50vh - 28.375vw + 96px),
+        rgba(22, 19, 34, .52) calc(50vh + 28.375vw - 96px),
+        #1a1530 calc(50vh + 28.375vw),
+        #141220 100%);
+  }
+}
+@media (max-width: 1449.98px) {
+  html[data-mode="dark"][data-bg="full"] main::before {
+    background:
+      linear-gradient(180deg, rgba(20, 18, 32, .5), rgba(20, 18, 32, .55)),
+      url("./art/christmas-2026.webp") center / contain no-repeat;
+  }
+}
+
 /* 11. 멤버 SNS 바로가기 ------------------------------------------------------ */
 .noticeCount { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #aside .noticeCount { font-size: .75rem; }
@@ -450,9 +581,20 @@ function applyView(value) {
 function applyBg(value) {
   document.documentElement.dataset.bg = value === 'full' ? 'full' : 'default';
 }
+function applyMode(value) {
+  const dark = value === 'dark';
+  document.documentElement.dataset.mode = dark ? 'dark' : 'light';
+  const btn = document.getElementById('modeToggle');
+  if (btn) {
+    btn.textContent = dark ? '☀️ 라이트' : '🌙 다크';
+    btn.setAttribute('aria-pressed', String(dark));
+    btn.setAttribute('aria-label', dark ? '라이트 모드로 보기' : '다크 모드로 보기');
+  }
+}
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><label class="view-picker">화면 보기<select id="viewMode"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer></div><script>
+try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -465,6 +607,14 @@ bgPicker.value = document.documentElement.dataset.bg;
 bgPicker.addEventListener('change', () => {
   applyBg(bgPicker.value);
   try { localStorage.setItem('stellaBg', bgPicker.value); } catch {}
+});
+
+const modeToggle = document.getElementById('modeToggle');
+applyMode(document.documentElement.dataset.mode);
+modeToggle.addEventListener('click', () => {
+  const next = document.documentElement.dataset.mode === 'dark' ? 'light' : 'dark';
+  applyMode(next);
+  try { localStorage.setItem('stellaMode', next); } catch {}
 });
 
 const members=[{"name":"아야츠노 유니","id":"45e71a76e949e16a34764deb962f9d9f","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1yuni/wS6mrY/yuni.png","slug":"yuni","profile":"https://stellive.me/yuni","youtube":"https://www.youtube.com/@ayatsunoyuni","x":"https://x.com/AyatsunoYuni"},{"name":"사키하네 후야","id":"36ddb9bb4f17593b60f1b63cec86611d","group":"에버리스","image":"https://stellive.me/files/attach/images/talents/list/1huya/db9hXN/huya.png","slug":"huya","profile":"https://stellive.me/huya","youtube":"https://www.youtube.com/channel/UC0YQnenKBCu5sGb7H61n6HA","x":"https://x.com/SakihaneHuya"},{"name":"시라유키 히나","id":"b044e3a3b9259246bc92e863e7d3f3b8","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2hina/w7Rzyq/hina.png","slug":"hina","profile":"https://stellive.me/hina","youtube":"https://www.youtube.com/@shirayukihina","x":"https://x.com/Shirayukihina_"},{"name":"네네코 마시로","id":"4515b179f86b67b4981e16190817c580","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2mashiro/bQM3gK/mashiro.png","slug":"mashiro","profile":"https://stellive.me/mashiro","youtube":"https://www.youtube.com/@neneko_mashiro","x":"https://x.com/NenekoMashiro"},{"name":"아카네 리제","id":"4325b1d5bbc321fad3042306646e2e50","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2lize/BzvsXZ/lize.png","slug":"lize","profile":"https://stellive.me/lize","youtube":"https://www.youtube.com/@akanelize","x":"https://x.com/AkaneLize"},{"name":"아라하시 타비","id":"a6c4ddb09cdb160478996007bff35296","group":"유니버스","image":"https://stellive.me/files/attach/images/talents/list/2tabi/5SeCfr/tabi.png","slug":"tabi","profile":"https://stellive.me/tabi","youtube":"https://www.youtube.com/@arahashitabi","x":"https://x.com/ArahashiTabi"},{"name":"텐코 시부키","id":"64d76089fba26b180d9c9e48a32600d9","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3shibuki/crIqD2/shibuki.png","slug":"shibuki","profile":"https://stellive.me/shibuki","youtube":"https://www.youtube.com/channel/UCYxLMfeX1CbMBll9MsGlzmw","x":"https://x.com/TenkoShibuki"},{"name":"아오쿠모 린","id":"516937b5f85cbf2249ce31b0ad046b0f","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3rin/Qwv9xQ/rin.png","slug":"rin","profile":"https://stellive.me/rin","youtube":"https://www.youtube.com/channel/UCQmcltnre6aG9SkDRYZqFIg","x":"https://x.com/AokumoRin"},{"name":"하나코 나나","id":"4d812b586ff63f8a2946e64fa860bbf5","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3nana/ARDySS/nana.png","slug":"nana","profile":"https://stellive.me/nana","youtube":"https://www.youtube.com/channel/UCcA21_PzN1EhNe7xS4MJGsQ","x":"https://x.com/HanakoNana_"},{"name":"유즈하 리코","id":"8fd39bb8de623317de90654718638b10","group":"클리셰","image":"https://stellive.me/files/attach/images/talents/list/3riko/VG9pX5/riko.png","slug":"riko","profile":"https://stellive.me/riko","youtube":"https://www.youtube.com/channel/UCj0c1jUr91dTetIQP2pFeLA","x":"https://x.com/YuzuhaRiko"},{"name":"시즈키 토아","id":"2299fad4bebb504b0978e1ec08b2f7d3","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4toa/TiSH5a/toa.png","slug":"toa","profile":"https://stellive.me/toa","youtube":"https://www.youtube.com/@ShizukiToa","x":"https://x.com/Shizukitoa_"},{"name":"코가네 랑","id":"c657aa3592260a2b59669a72ec151936","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4rang/4aJzCg/rang.png","slug":"rang","profile":"https://stellive.me/rang","youtube":"https://www.youtube.com/@coganerang","x":"https://x.com/Coganerang"},{"name":"하나요 히요리","id":"49d2c3cf8f0b2843d934ec15e82bb54c","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4hiyori/JfKbq3/hiyori.png","slug":"hiyori","profile":"https://stellive.me/hiyori","youtube":"https://www.youtube.com/@HanayoHiyori","x":"https://x.com/hanayohiyori"},{"name":"토키노 메리","id":"792acf9ca28b42918710327e14b06b68","group":"어비스","image":"https://stellive.me/files/attach/images/talents/list/4mary/GWFJ9m/mary.png","slug":"mary","profile":"https://stellive.me/mary","youtube":"https://www.youtube.com/@TokinoMaryChannel","x":"https://x.com/TokinoMary"}]; let saved=[
@@ -963,16 +1113,16 @@ const looks={
  hiyori:['#302138','#ba869d','새벽 꽃구름'],mary:['#182632','#6c849e','은빛 궤도']
 };
 const artSources={
- "yuni": "https://www.pixiv.net/en/artworks/108395129",
- "huya": "https://x.com/SakihaneHuya/status/2124915540498272620",
- "hina": "https://x.com/farufaru20_1/status/1931909121080508528",
- "mashiro": "https://www.youtube.com/watch?v=rOKiGV-weXA",
- "lize": "https://www.pixiv.net/en/artworks/140638800",
- "tabi": "https://www.pixiv.net/en/artworks/136838732",
- "shibuki": "https://www.pixiv.net/en/artworks/139107795",
- "rin": "https://www.pixiv.net/en/artworks/135208440",
- "nana": "https://www.pixiv.net/en/artworks/137542777",
- "riko": "https://www.pixiv.net/en/artworks/132868434",
+ "yuni": "https://www.pixiewall.com/wallpaper/ayatsuno-yuni-stellive-unicorn-horn-4k-20342",
+ "huya": "https://www.pixiewall.com/wallpaper/sakihane-huya-stellive-dragon-girl-4k-22969",
+ "hina": "https://www.pixiewall.com/wallpaper/shirayuki-hina-stellive-white-dress-5k-19884",
+ "mashiro": "https://www.pixiewall.com/wallpaper/neneko-mashiro-stellive-moon-princess-37188",
+ "lize": "https://www.pixiewall.com/wallpaper/akane-lize-stellive-meteor-shower-4k-20724",
+ "tabi": "https://www.pixiewall.com/wallpaper/arahashi-tabi-stellive-summer-sky-5k-20631",
+ "shibuki": "https://www.pixiewall.com/wallpaper/tenko-shibuki-stellive-fox-girl-miko-4k-27579",
+ "rin": "https://www.pixiewall.com/wallpaper/aokumo-rin-stellive-blue-aesthetic-5k-28985",
+ "nana": "https://www.pixiewall.com/wallpaper/hanako-nana-stellive-birthday-cake-4k-20315",
+ "riko": "https://www.pixiewall.com/wallpaper/yuzuha-riko-stellive-flower-field-5k-31446",
  "toa": "https://x.com/daro_0_0/status/2124792654072562047",
  "rang": "https://www.youtube.com/watch?v=iAoU1UGPoXc",
  "hiyori": "https://x.com/mttpape/status/2111459758842789889",
@@ -990,7 +1140,7 @@ function setTheme(slug){
  if(member){
  const [dark,glow,title]=looks[slug];
  hero.style.setProperty('--deep',dark);hero.style.setProperty('--glow',glow);
- art.src='./art/fan'+slug+'.webp?v=final';art.alt=member.name+' 테마 일러스트';art.hidden=false;
+ art.src='./art/fan'+slug+'.webp?v=20261203';art.alt=member.name+' 테마 일러스트';art.hidden=false;
  $('heroName').textContent=member.name+' 방송국';$('heroBlurb').textContent=generation(member);
  }else{hero.style.setProperty('--deep','#1d1b35');hero.style.setProperty('--glow','#8672b9');art.src='./art/ensemble.webp';art.alt='스텔라이브 멤버 14명의 일러스트 모자이크';art.hidden=false;$('heroName').textContent='스텔라이브 방송국';$('heroBlurb').textContent='지금 켜진 방송부터 놓쳤던 방송까지 한눈에.'}
  try{localStorage.stellaTheme=member?.slug||''}catch{}
@@ -1001,7 +1151,7 @@ $('theme').addEventListener('change',e=>setTheme(e.target.value));
 function card(m){
  const s=states[m.id]||{},live=s.status==='live',past=records().find(e=>e.name===m.name),star=favorites.has(m.id);
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
- return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
+ return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div><div class="cardbody" title="'+esc(title)+'">'+(live&&s.category?'<span class="catTag">'+esc(s.category)+'</span>':'')+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · '+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000))):'')+'</span>'+channelActions(m)+'</div></article>';
 }
 const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
 function notices(){
@@ -1063,7 +1213,7 @@ async function loadLive(){
   if(!r.ok)throw Error();
   const d=await r.json();
   const channels=d&&d.channels||{};
-  members.forEach(m=>{const s=channels[m.id];states[m.id]=s?{status:s.status,title:s.title,start:s.start}:{status:'unknown'}});
+  members.forEach(m=>{const s=channels[m.id];states[m.id]=s?{status:s.status,title:s.title,start:s.start,category:s.category||''}:{status:'unknown'}});
   lastCheck=d&&d.updatedAt?fmt(d.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
  }catch{members.forEach(m=>{if(!states[m.id])states[m.id]={status:'unknown'}})}
  busy=false;body();

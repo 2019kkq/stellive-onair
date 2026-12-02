@@ -13,7 +13,7 @@
 | `index.html` | 사이트 전체(HTML/CSS/JS 한 파일). 모든 경로는 상대 경로(`./art`, `./data`)입니다. |
 | `art/` | 아바타 14종, 멤버별 배너 14종, `orbit`·`stellamode`·`christmas-2026`·`ensemble`·`gallery` 등 이미지 34개 |
 | `data/members.json` | 멤버 14명의 이름·치지직 채널 ID·슬러그·기수·공식 유튜브·X 주소 |
-| `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각) + `updatedAt` |
+| `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각·카테고리) + `updatedAt` |
 | `data/videos.json` | 멤버별 최근 다시보기 기록(썸네일·길이·링크) |
 | `data/daily.json` | 공식 공지·방송 일정 기록 + `updatedAt` (카페에서 자동 수집, 공지사항 글은 `official: true`) |
 | `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(같은 글을 다시 읽지 않도록) |
@@ -70,6 +70,9 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
 - 치지직·원본 사이트 API 의존 제거 — 모든 데이터가 저장소 안에 있음
 - 공식 공지 칸은 `공지사항` 게시판의 스텔라이브 공식 글만 보여 줌(멤버 휴방·방송 예고 글은 넣지 않아 `전체 / 공식 / 휴방` 필터를 걷어냄). 수집기는 `official` 표시를 함께 남긴다
 - 멤버 카드에 공식 유튜브·X 바로가기 버튼 추가(주소는 스텔라이브 공식 프로필에서 확인)
+- 방송 중인 멤버 카드에 치지직 카테고리 태그 추가(게임명·저스트 채팅). `scripts/update_live.py`가 `live-detail`의 `liveCategoryValue`를 `category`로 저장하고, 빈 값이면 표시하지 않음
+- 상단 바에 라이트/다크 모드 전환 버튼 추가. 선택은 `localStorage`(`stellaMode`)에 저장되고, 배경 막·카드·패널·입력창·필터·파스텔 플랫폼 버튼·기수 배지까지 다크 팔레트로 맞춤
+- 멤버 배너 그림 10명(유니·후야·히나·마시로·리제·타비·시부키·린·나나·리코)을 pixiewall.com의 4K/5K 일러스트로 교체(가로 1440×810 webp). 4기생 4명(토아·랑·히요리·메리)은 pixiewall에 단독 그림이 없어 기존 그림 유지
 
 ## 저작권
 

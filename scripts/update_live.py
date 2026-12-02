@@ -30,6 +30,14 @@ def fetch_json(url, timeout=15, tries=3):
     raise last
 
 
+def category_label(content):
+    """치지직이 주는 카테고리 값을 사이트에 보여 줄 이름으로 다듬는다."""
+    value = (content.get("liveCategoryValue") or "").strip()
+    if value.lower() in ("talk", "just chatting"):
+        return "저스트 채팅"
+    return value
+
+
 def main():
     members = json.load(open(os.path.join(ROOT, "data", "members.json"), encoding="utf-8"))
     path = os.path.join(ROOT, "data", "live.json")
@@ -47,14 +55,17 @@ def main():
             data = fetch_json("https://api.chzzk.naver.com/service/v2/channels/%s/live-detail" % cid)
             content = data.get("content") or {}
             status = content.get("status")
+            live = status == "OPEN"
             channels[cid] = {
-                "status": "live" if status == "OPEN" else ("off" if status in ("CLOSE", "CLOSED") else "unknown"),
+                "status": "live" if live else ("off" if status in ("CLOSE", "CLOSED") else "unknown"),
                 "title": (content.get("liveTitle") or "").strip(),
                 "start": content.get("openDate") or None,
+                # 방송 중일 때만 카테고리(게임명·저스트 채팅 등)를 남긴다.
+                "category": category_label(content) if live else "",
             }
         except Exception as exc:  # noqa: BLE001
             print("warn: %s (%s) %s" % (member["name"], member["slug"], exc))
-            channels[cid] = previous.get(cid) or {"status": "unknown", "title": "", "start": None}
+            channels[cid] = previous.get(cid) or {"status": "unknown", "title": "", "start": None, "category": ""}
 
     payload = {
         "updatedAt": datetime.now(KST).isoformat(timespec="seconds"),
