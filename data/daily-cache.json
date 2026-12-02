@@ -1345,6 +1345,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668"
    }
+  },
+  "1153714": {
+   "menuId": 252,
+   "written": "2026-12-02T15:09:16+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘은 5시30분~!!!",
+    "start": "2026-12-02T17:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153714"
+   }
   }
  }
 }

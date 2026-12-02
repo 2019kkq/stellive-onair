@@ -3,6 +3,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나코 나나",
+   "title": "오늘은 5시30분~!!!",
+   "start": "2026-12-02T17:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153714"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "오늘!! · 방송 예정",
    "start": "2026-12-02T17:00:00+09:00",
@@ -726,16 +735,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146793",
    "kind": "schedule",
    "official": false
-  },
-  {
-   "name": "아카네 리제",
-   "title": "일본 라멘 가게 시뮬레이션 · 오후 7시 30분쯤",
-   "start": "2026-11-25T19:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146815",
-   "kind": "schedule",
-   "official": false
   }
  ],
- "updatedAt": "2026-12-02T15:02:05+09:00"
+ "updatedAt": "2026-12-02T15:32:24+09:00"
 }
