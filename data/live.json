@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:07:40+09:00",
+ "updatedAt": "2026-12-03T02:48:34+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,10 +14,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "스텔라이브의 장산범입니다",
    "start": "2026-12-02 18:30:32",
-   "category": "저스트 채팅"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -38,10 +38,10 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "춥고싶어 더 롱 다크",
    "start": "2026-12-02 17:00:36",
-   "category": "더 롱 다크"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "독수리잡쟈",
    "start": "2026-12-02 15:59:11",
-   "category": "마인크래프트"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
