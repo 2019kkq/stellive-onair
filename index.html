@@ -79,7 +79,7 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
     border-radius: 1rem;
     aspect-ratio: 1200 / 681;
     background:
-      linear-gradient(180deg, rgba(251,250,255,.26), rgba(248,244,255,.34)),
+      linear-gradient(180deg, rgba(251,250,255,.08), rgba(248,244,255,.14)),
       url("./art/christmas-2026.webp") center / contain no-repeat;
     -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
     mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
@@ -340,7 +340,7 @@ nav .active { font-weight: 750; }
 /* 9. 배경 위에서도 글씨가 또렷하게 (기본 배경) ------------------------------- */
 html[data-bg="default"] body::before,
 html:not([data-bg]) body::before {
-  background-image: linear-gradient(180deg, #f8f6fcbd 0%, #f7f5fbc7 46%, #f5f2f8d6 100%), url("./art/christmas-2026.webp");
+  background-image: linear-gradient(180deg, #f8f6fc85 0%, #f7f5fb94 46%, #f5f2f8a8 100%), url("./art/christmas-2026.webp");
   background-size: auto, cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -522,13 +522,13 @@ html[data-mode="dark"] .channelAction.xsns:focus-visible { background: #343840; 
 /* 배경: 기본(cover)은 어두운 막을 두껍게, 공식 전체 보기는 어두운 그라데이션으로. */
 html[data-mode="dark"][data-bg="default"] body::before,
 html[data-mode="dark"]:not([data-bg]) body::before {
-  background-image: linear-gradient(180deg, #101018f2 0%, #12101ff5 46%, #131120f8 100%), url("./art/christmas-2026.webp");
+  background-image: linear-gradient(180deg, #101018a6 0%, #12101fb3 46%, #131120c4 100%), url("./art/christmas-2026.webp");
   background-size: auto, cover;
 }
 html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg, #141220 0%, #1a1530 52%, #141220 100%) fixed; }
 @media (min-width: 1450px) {
   html[data-mode="dark"][data-bg="full"] body::before {
-    background-image: linear-gradient(rgba(20, 18, 32, .34), rgba(20, 18, 32, .34)), url("./art/christmas-2026.webp");
+    background-image: linear-gradient(rgba(20, 18, 32, .14), rgba(20, 18, 32, .14)), url("./art/christmas-2026.webp");
   }
   html[data-mode="dark"][data-bg="full"] body::after {
     background:
@@ -549,7 +549,7 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
 @media (max-width: 1449.98px) {
   html[data-mode="dark"][data-bg="full"] main::before {
     background:
-      linear-gradient(180deg, rgba(20, 18, 32, .5), rgba(20, 18, 32, .55)),
+      linear-gradient(180deg, rgba(20, 18, 32, .22), rgba(20, 18, 32, .28)),
       url("./art/christmas-2026.webp") center / contain no-repeat;
   }
 }
