@@ -1283,6 +1283,68 @@
    "written": "2026-12-02T12:52:08+09:00",
    "readable": true,
    "record": null
+  },
+  "1153703": {
+   "menuId": 430,
+   "written": "2026-12-02T14:51:10+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "랑이 오늘의 방송",
+    "start": "2026-12-02T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153703"
+   }
+  },
+  "1153699": {
+   "menuId": 432,
+   "written": "2026-12-02T14:47:07+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-02T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153699"
+   }
+  },
+  "1153698": {
+   "menuId": 152,
+   "written": "2026-12-02T14:45:38+09:00",
+   "readable": false,
+   "record": null
+  },
+  "1153690": {
+   "menuId": 429,
+   "written": "2026-12-02T14:23:58+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오늘 방송운 !!!!",
+    "start": "2026-12-02T15:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153690"
+   }
+  },
+  "1153668": {
+   "menuId": 134,
+   "written": "2026-12-02T13:41:26+09:00",
+   "readable": false,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 유니유니는 ~~ · 방송 예정",
+    "start": "2026-12-02T13:41:26+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668"
+   }
   }
  }
 }

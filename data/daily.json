@@ -1,6 +1,42 @@
 {
  "records": [
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-02T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153699"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "랑이 오늘의 방송",
+   "start": "2026-12-02T16:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153703"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오늘 방송운 !!!!",
+   "start": "2026-12-02T15:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153690"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아야츠노 유니",
+   "title": "오늘 유니유니는 ~~ · 방송 예정",
+   "start": "2026-12-02T13:41:26+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -699,42 +735,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146815",
    "kind": "schedule",
    "official": false
-  },
-  {
-   "name": "하나요 히요리",
-   "kind": "notice",
-   "title": "휴식을 취한 뒤 찾아오겠다고 안내 · 방송 시각 미정",
-   "start": "2026-11-25T19:09:19+09:00",
-   "minutes": null,
-   "url": "https://x.com/HanayoHiyori/status/2125532274158629205",
-   "category": "일반"
-  },
-  {
-   "kind": "schedule",
-   "name": "아야츠노 유니",
-   "title": "유니·토아·나나 봄바나나 합방",
-   "start": "2026-11-25T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146713"
-  },
-  {
-   "name": "유즈하 리코",
-   "title": "리코 개인 방송",
-   "start": "2026-11-25T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146793",
-   "kind": "schedule",
-   "official": false
-  },
-  {
-   "name": "텐코 시부키",
-   "title": "시부키 개인 방송 · 오후 6시 30분쯤",
-   "start": "2026-11-25T18:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146785",
-   "kind": "schedule",
-   "official": false
   }
  ],
- "updatedAt": "2026-12-02T12:02:35+09:00"
+ "updatedAt": "2026-12-02T15:02:05+09:00"
 }
