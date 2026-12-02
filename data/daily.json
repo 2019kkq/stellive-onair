@@ -30,6 +30,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "시라유키 히나",
+   "title": "오늘 고대하덩 합방 · 방송 예정",
+   "start": "2026-12-02T16:54:34+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153802"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "랑이 오늘의 방송",
    "start": "2026-12-02T16:00:00+09:00",
@@ -726,16 +735,7 @@
    "start": "2026-11-25T21:32:57+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147019"
-  },
-  {
-   "name": "아오쿠모 린",
-   "title": "린 개인 방송",
-   "start": "2026-11-25T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146784",
-   "kind": "schedule",
-   "official": false
   }
  ],
- "updatedAt": "2026-12-02T16:42:21+09:00"
+ "updatedAt": "2026-12-02T17:02:24+09:00"
 }
