@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "카카오 이모티콘 '강지는 오늘도 땡깡지' 판매 종료 안내",
+   "start": "2026-12-02T12:01:07+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153635"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "하나요 히요리",
@@ -724,17 +734,7 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146785",
    "kind": "schedule",
    "official": false
-  },
-  {
-   "name": "아카네 리제",
-   "title": "11월 25일 오후 7시 30분쯤 일본 라멘 가게 시뮬레이션 방송 예고",
-   "start": "2026-11-25T18:02:37+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146815",
-   "kind": "notice",
-   "official": false,
-   "category": "일반"
   }
  ],
- "updatedAt": "2026-12-01T22:08:44+09:00"
+ "updatedAt": "2026-12-02T12:02:35+09:00"
 }
