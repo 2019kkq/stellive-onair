@@ -1125,7 +1125,7 @@ const artSources={
  "rin": "https://www.pixiewall.com/wallpaper/aokumo-rin-stellive-blue-aesthetic-5k-28985",
  "nana": "https://www.pixiewall.com/wallpaper/hanako-nana-stellive-birthday-cake-4k-20315",
  "riko": "https://www.pixiewall.com/wallpaper/yuzuha-riko-stellive-flower-field-5k-31446",
- "toa": "https://x.com/daro_0_0/status/2124792654072562047",
+ "toa": "https://www.youtube.com/watch?v=MZNKiadMo3U",
  "rang": "https://www.youtube.com/watch?v=iAoU1UGPoXc",
  "hiyori": "https://x.com/mttpape/status/2111459758842789889",
  "mary": "https://pbs.twimg.com/media/HXT2WZxbMAADkhz?format=jpg&name=orig"
@@ -1142,7 +1142,7 @@ function setTheme(slug){
  if(member){
  const [dark,glow,title]=looks[slug];
  hero.style.setProperty('--deep',dark);hero.style.setProperty('--glow',glow);
- art.src='./art/fan'+slug+'.webp?v=20261203';art.alt=member.name+' 테마 일러스트';art.hidden=false;
+ art.src='./art/fan'+slug+'.webp?v=20261203b';art.alt=member.name+' 테마 일러스트';art.hidden=false;
  $('heroName').textContent=member.name+' 방송국';$('heroBlurb').textContent=generation(member);
  }else{hero.style.setProperty('--deep','#1d1b35');hero.style.setProperty('--glow','#8672b9');art.src='./art/ensemble.webp';art.alt='스텔라이브 멤버 14명의 일러스트 모자이크';art.hidden=false;$('heroName').textContent='스텔라이브 방송국';$('heroBlurb').textContent='지금 켜진 방송부터 놓쳤던 방송까지 한눈에.'}
  try{localStorage.stellaTheme=member?.slug||''}catch{}
