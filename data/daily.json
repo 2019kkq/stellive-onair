@@ -12,6 +12,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송 공지 드디어",
+   "start": "2026-12-02T19:40:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153986"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 2일 방송 일정!",
    "start": "2026-12-02T19:00:00+09:00",
@@ -725,16 +734,7 @@
    "start": "2026-11-26T14:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147019"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "후야 방송 시작 예정 · 오후 1시 30분쯤",
-   "start": "2026-11-26T13:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147019"
   }
  ],
- "updatedAt": "2026-12-02T17:42:30+09:00"
+ "updatedAt": "2026-12-02T19:32:39+09:00"
 }
