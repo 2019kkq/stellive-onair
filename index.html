@@ -1128,7 +1128,7 @@ const artSources={
  "toa": "https://www.youtube.com/watch?v=MZNKiadMo3U",
  "rang": "https://www.youtube.com/watch?v=DKwAoyid-b0",
  "hiyori": "https://x.com/mttpape/status/2111459758842789889",
- "mary": "https://pbs.twimg.com/media/HXT2WZxbMAADkhz?format=jpg&name=orig"
+ "mary": "https://www.youtube.com/watch?v=2h-xow2kpDs"
 };
 function setTheme(slug){
  const member=members.find(m=>m.slug===slug),hero=$('hero'),art=$('heroArt');
@@ -1142,7 +1142,7 @@ function setTheme(slug){
  if(member){
  const [dark,glow,title]=looks[slug];
  hero.style.setProperty('--deep',dark);hero.style.setProperty('--glow',glow);
- art.src='./art/fan'+slug+'.webp?v=20261203d';art.alt=member.name+' 테마 일러스트';art.hidden=false;
+ art.src='./art/fan'+slug+'.webp?v=20261203e';art.alt=member.name+' 테마 일러스트';art.hidden=false;
  $('heroName').textContent=member.name+' 방송국';$('heroBlurb').textContent=generation(member);
  }else{hero.style.setProperty('--deep','#1d1b35');hero.style.setProperty('--glow','#8672b9');art.src='./art/ensemble.webp';art.alt='스텔라이브 멤버 14명의 일러스트 모자이크';art.hidden=false;$('heroName').textContent='스텔라이브 방송국';$('heroBlurb').textContent='지금 켜진 방송부터 놓쳤던 방송까지 한눈에.'}
  try{localStorage.stellaTheme=member?.slug||''}catch{}
