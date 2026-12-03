@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "휴방 · 바보랑이",
+   "start": "2026-12-04T00:43:10+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155555"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "하나요 히요리",
@@ -711,15 +721,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148356"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방소옹!! · 방송 예정",
-   "start": "2026-11-27T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148277"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -740,5 +741,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-03T18:13:27+09:00"
+ "updatedAt": "2026-12-04T01:36:07+09:00"
 }

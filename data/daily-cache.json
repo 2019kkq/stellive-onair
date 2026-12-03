@@ -1609,6 +1609,27 @@
    "written": "2026-12-03T22:17:04+09:00",
    "readable": false,
    "record": null
+  },
+  "1155560": {
+   "menuId": 253,
+   "written": "2026-12-04T00:53:50+09:00",
+   "readable": true,
+   "record": null
+  },
+  "1155555": {
+   "menuId": 430,
+   "written": "2026-12-04T00:43:10+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "휴방 · 바보랑이",
+    "start": "2026-12-04T00:43:10+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155555"
+   }
   }
  }
 }
