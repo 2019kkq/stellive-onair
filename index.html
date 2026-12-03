@@ -610,7 +610,7 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
 .quiet:hover, .quiet:focus-visible { background: #f4effc; border-color: #cdc0e8; color: #322c46; }
 .note { background: #ffffffe8; border-color: #e2dcf0; color: #423d53; }
 .empty { background: #ffffffdc; border-color: #cfc7de; color: #4b4659; }
-.foot { background: #fffffff0; border-color: #e4dff0; }
+.foot { background: #fffffff0; border-color: #e4dff0; color: #5f5969; }
 .foot small { color: #696377; }
 .genMeta { color: #575064; }
 html[data-mode="dark"] .head { background: #1b1729d9; border-color: #322b47; box-shadow: 0 .5rem 1.2rem -1.1rem #00000080; }
@@ -622,13 +622,20 @@ html[data-mode="dark"] .quiet:focus-visible { background: #2e2846; border-color:
 html[data-mode="dark"] .note { background: #1b1729e0; border-color: #322b47; color: #c6bedb; }
 html[data-mode="dark"] .empty { background: #1b1729d9; border-color: #3a3450; color: #bcb4ce; }
 html[data-mode="dark"] .foot { background: #1b1729f2; }
-html[data-mode="dark"] .genMeta { color: #b3abC5; }
+html[data-mode="dark"] .genMeta { color: #b3abc5; }
 
 /* 카드 아래 네 버튼: 'X'만 홀로 좁아 보이지 않도록 최소 폭을 맞추고,
    좁은 화면에서도 네 개가 한 줄에 남도록 폭을 조금 줄인다. */
 .channelAction { min-width: 4.5rem; }
+@container screen-layout (max-width: 690px) {
+  .card .channelActions { gap: .3rem; }
+  .channelAction { padding: .3rem .5rem; }
+}
+@container screen-layout (max-width: 400px) {
+  .channelAction { min-width: 4rem; }
+}
 @container screen-layout (max-width: 359px) {
-  .channelAction { min-width: 0; padding: .3rem .45rem; }
+  .channelAction { min-width: 0; padding: .3rem .4rem; }
 }
 </style><body><script>
 function applyView(value) {
