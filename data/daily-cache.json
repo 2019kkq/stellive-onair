@@ -1555,6 +1555,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873"
    }
+  },
+  "1154898": {
+   "menuId": 431,
+   "written": "2026-12-03T16:36:01+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "목요일 ! ! · 방송 예정",
+    "start": "2026-12-03T21:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154898"
+   }
   }
  }
 }
