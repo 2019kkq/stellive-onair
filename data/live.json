@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:02:03+09:00",
+ "updatedAt": "2026-12-03T15:32:28+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -62,10 +62,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "스텔마꾸끄",
-   "start": "2026-12-02 15:30:23",
-   "category": ""
+   "status": "live",
+   "title": "민초 머거서 사죄하게쑵니다 .",
+   "start": "2026-12-03 15:31:41",
+   "category": "저스트 채팅"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
