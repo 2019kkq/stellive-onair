@@ -12,6 +12,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 3일 방송 일정!",
+   "start": "2026-12-03T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154994"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "유즈하 리코",
    "title": "밥 드디어 먹었다!! · 방송 예정",
    "start": "2026-12-03T17:30:00+09:00",
@@ -727,15 +736,7 @@
    "start": "2026-11-27T20:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148270"
-  },
-  {
-   "kind": "notice",
-   "name": "아야츠노 유니",
-   "title": "라프텔 《호랑이 들어와요 2》 오프닝곡 '자그만 기적 (A Tiny Miracle)' 뮤비·음원 공개 · 12/3 카툰네트워크 선방영, 12/4 라프텔 공개",
-   "start": "2026-11-27T17:03:18+09:00",
-   "category": "일반",
-   "url": "https://x.com/StelLive_kr/status/2126225339458457907"
   }
  ],
- "updatedAt": "2026-12-03T17:31:36+09:00"
+ "updatedAt": "2026-12-03T18:13:27+09:00"
 }
