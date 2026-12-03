@@ -610,7 +610,8 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
 .quiet:hover, .quiet:focus-visible { background: #f4effc; border-color: #cdc0e8; color: #322c46; }
 .note { background: #ffffffe8; border-color: #e2dcf0; color: #423d53; }
 .empty { background: #ffffffdc; border-color: #cfc7de; color: #4b4659; }
-.foot { background: #fffffff0; border-color: #e4dff0; color: #5f5969; }
+.foot { background: #fffffff0; border-color: #e4dff0; }
+html[data-mode="light"] .foot, html:not([data-mode="dark"]) .foot { color: #5f5969; }
 .foot small { color: #696377; }
 .genMeta { color: #575064; }
 html[data-mode="dark"] .head { background: #1b1729d9; border-color: #322b47; box-shadow: 0 .5rem 1.2rem -1.1rem #00000080; }
