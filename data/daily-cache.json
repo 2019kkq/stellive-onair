@@ -1583,6 +1583,12 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154939"
    }
+  },
+  "1154974": {
+   "menuId": 149,
+   "written": "2026-12-03T17:50:00+09:00",
+   "readable": false,
+   "record": null
   }
  }
 }
