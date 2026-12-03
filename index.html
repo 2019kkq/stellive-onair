@@ -580,7 +580,55 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
 @container screen-layout (max-width: 690px) {
   .statusrow { row-gap: .5rem; }
   .channelActions { flex-basis: 100%; justify-content: flex-start; }
-  .channelAction.yt, .channelAction.xsns { min-height: 2.5rem; }
+  .channelAction { min-height: 2.5rem; }
+}
+
+/* ==========================================================================
+   13. 배경 위에 놓이는 글씨 가독성 · 카드 아래 버튼 균형
+   ========================================================================== */
+/* 배경 일러스트를 진하게 바꾼 뒤, 카드 밖에서 배경 위에 바로 놓이는 글씨는
+   밝은 곳·어두운 곳 어디에 놓여도 읽히도록 은은한 반투명 판을 깔고 색을 한 단계 진하게 둔다.
+   (구역 제목, 새로고침, 안내 문구, 빈 목록 안내, 바닥글) */
+.head {
+  background: #ffffffdc;
+  border: 1px solid #e6e1f1;
+  border-radius: .9rem;
+  padding: .45rem .55rem .45rem .8rem;
+  box-shadow: 0 .5rem 1.2rem -1.1rem #241d4d3d;
+  backdrop-filter: blur(5px);
+}
+.head h2 { color: #17131f; }
+.titleflex > i { color: #5c3ca3; }
+.quiet {
+  color: #423c56;
+  background: #ffffff;
+  border: 1px solid #ddd5ea;
+  font-weight: 650;
+  padding: .45rem .75rem;
+  box-shadow: 0 1px 2px #241d4d1f;
+}
+.quiet:hover, .quiet:focus-visible { background: #f4effc; border-color: #cdc0e8; color: #322c46; }
+.note { background: #ffffffe8; border-color: #e2dcf0; color: #423d53; }
+.empty { background: #ffffffdc; border-color: #cfc7de; color: #4b4659; }
+.foot { background: #fffffff0; border-color: #e4dff0; }
+.foot small { color: #696377; }
+.genMeta { color: #575064; }
+html[data-mode="dark"] .head { background: #1b1729d9; border-color: #322b47; box-shadow: 0 .5rem 1.2rem -1.1rem #00000080; }
+html[data-mode="dark"] .head h2 { color: #f3effc; }
+html[data-mode="dark"] .titleflex > i { color: #b6a0ff; }
+html[data-mode="dark"] .quiet { background: #241f36; border-color: #3f3856; color: #e6e1f2; }
+html[data-mode="dark"] .quiet:hover,
+html[data-mode="dark"] .quiet:focus-visible { background: #2e2846; border-color: #514872; }
+html[data-mode="dark"] .note { background: #1b1729e0; border-color: #322b47; color: #c6bedb; }
+html[data-mode="dark"] .empty { background: #1b1729d9; border-color: #3a3450; color: #bcb4ce; }
+html[data-mode="dark"] .foot { background: #1b1729f2; }
+html[data-mode="dark"] .genMeta { color: #b3abC5; }
+
+/* 카드 아래 네 버튼: 'X'만 홀로 좁아 보이지 않도록 최소 폭을 맞추고,
+   좁은 화면에서도 네 개가 한 줄에 남도록 폭을 조금 줄인다. */
+.channelAction { min-width: 4.5rem; }
+@container screen-layout (max-width: 359px) {
+  .channelAction { min-width: 0; padding: .3rem .45rem; }
 }
 </style><body><script>
 function applyView(value) {
@@ -602,7 +650,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -1145,7 +1193,7 @@ function setTheme(slug){
  const source=artSources[slug];
  $('artCredit').hidden=!source;if(source)$('artCredit').href=source;
  $('artCredit').textContent='원본 작품';
- document.querySelector('.galleryLink').href='./art/gallery.webp?v=final';
+ document.querySelector('.galleryLink').href='./art/gallery.webp?v=20261204';
 
  if(member){
  const [dark,glow,title]=looks[slug];

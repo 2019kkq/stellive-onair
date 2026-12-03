@@ -204,6 +204,33 @@ def resolve_start(text, ref):
     return min(candidates, key=lambda c: abs(c - ref))
 
 
+# 자동 수집 대상(카페)에는 없지만 공지 목록에 남겨 둘 스텔라이브 공식 X 안내.
+# 카페 수집 결과와 별개로 매 실행마다 다시 실어, 보존 기간(RETENTION_NOTICE_DAYS)이나
+# 레코드 수 제한(MAX_RECORDS)에 밀려 지워지지 않게 한다. 확인한 실제 게시물만 적는다.
+PINNED_NOTICES = [
+    {
+        "kind": "notice",
+        "official": True,
+        "name": "스텔라이브",
+        "title": "시라유키 히나, '아주르 프로밀리아' 한국 OST '별빛 걸음(Starlight Step)' 발매",
+        "start": "2026-11-27T12:05:35+09:00",
+        "minutes": None,
+        "category": "일반",
+        "url": "https://x.com/StelLive_kr/status/2126150416824144130",
+    },
+    {
+        "kind": "notice",
+        "official": True,
+        "name": "스텔라이브",
+        "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
+        "start": "2026-11-27T17:03:18+09:00",
+        "minutes": None,
+        "category": "일반",
+        "url": "https://x.com/StelLive_kr/status/2126225339458457907",
+    },
+]
+
+
 # ---------------------------------------------------------------- 분류
 def is_cancel(text):
     """방송을 쉬거나 미루는 글인지. 굿즈·예약 취소 같은 다른 '취소'와 구분한다."""
@@ -454,11 +481,12 @@ def is_same_event(record, other):
     return len(shared) >= 2
 
 
-def merge_records(existing, from_cache):
+def merge_records(existing, from_cache, pinned=()):
     """기존 레코드를 남기고 중복을 덜어낸 뒤 최신순으로 자른다.
 
     같은 글(주소+시작 시각)은 한 번만 싣고, 자동 수집분이 이미 있는 소식과
     겹치면(다른 출처) 사람이 정리해 둔 기존 레코드를 그대로 둔다.
+    pinned 로 넘긴 고정 공지는 새로 더하고, 레코드 수를 자를 때도 남긴다.
     """
     kept = []
     seen = set()
@@ -485,11 +513,26 @@ def merge_records(existing, from_cache):
         seen.add(key)
         kept.append(record)
 
+    for record in pinned:
+        url = record.get("url")
+        if not url:
+            continue
+        key = (url, record.get("start"))
+        if key in seen:
+            continue
+        seen.add(key)
+        kept.append(record)
+
     def order(record):
         return record_start(record) or datetime(1970, 1, 1, tzinfo=KST)
 
     records = sorted(kept, key=order, reverse=True)
-    return records[:MAX_RECORDS]
+    if len(records) <= MAX_RECORDS:
+        return records
+    pinned_keys = {(r.get("url"), r.get("start")) for r in pinned}
+    locked = [r for r in records if (r.get("url"), r.get("start")) in pinned_keys]
+    rest = [r for r in records if (r.get("url"), r.get("start")) not in pinned_keys]
+    return sorted(locked + rest[:max(0, MAX_RECORDS - len(locked))], key=order, reverse=True)
 
 
 def main():
@@ -511,7 +554,7 @@ def main():
     cache = trim_cache(cache, now)
 
     generated = fresh_records([entry["record"] for entry in cache.values()], now)
-    records = merge_records(existing, generated)
+    records = merge_records(existing, generated, PINNED_NOTICES)
 
     notices = sum(1 for r in records if r.get("kind") == "notice")
     schedules = sum(1 for r in records if r.get("kind") == "schedule")

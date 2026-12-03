@@ -720,22 +720,24 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148277"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘!! · 방송 예정",
-   "start": "2026-11-27T20:00:00+09:00",
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
+   "start": "2026-11-27T17:03:18+09:00",
    "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148273"
+   "category": "일반",
+   "url": "https://x.com/StelLive_kr/status/2126225339458457907"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-11-27T20:00:00+09:00",
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "시라유키 히나, '아주르 프로밀리아' 한국 OST '별빛 걸음(Starlight Step)' 발매",
+   "start": "2026-11-27T12:05:35+09:00",
    "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148270"
+   "category": "일반",
+   "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
  "updatedAt": "2026-12-03T18:13:27+09:00"
