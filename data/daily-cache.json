@@ -1471,6 +1471,70 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827"
    }
+  },
+  "1154854": {
+   "menuId": 432,
+   "written": "2026-12-03T15:01:54+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "휴방 · ㅜㅡㅠ 오늘 ㅠㅠㅠㅠ",
+    "start": "2026-12-03T15:01:54+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154854"
+   }
+  },
+  "1154836": {
+   "menuId": 250,
+   "written": "2026-12-03T14:28:43+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "휴방 · 공 지 방 휴",
+    "start": "2026-12-03T14:28:43+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154836"
+   }
+  },
+  "1154835": {
+   "menuId": 252,
+   "written": "2026-12-03T14:25:47+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "4시에 옵니댜아앙",
+    "start": "2026-12-03T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154835"
+   }
+  },
+  "1154832": {
+   "menuId": 152,
+   "written": "2026-12-03T14:21:41+09:00",
+   "readable": false,
+   "record": null
+  },
+  "1154829": {
+   "menuId": 429,
+   "written": "2026-12-03T14:14:55+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!!",
+    "start": "2026-12-03T15:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154829"
+   }
   }
  }
 }
