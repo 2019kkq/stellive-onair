@@ -10,6 +10,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153769"
   },
   {
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 예약 판매 마감 임박 안내",
+   "start": "2026-12-03T14:04:23+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "유즈하 리코",
@@ -725,16 +735,7 @@
    "minutes": null,
    "category": "방송 취소",
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147507"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "아주르 프로밀리아 프로모션 방송",
-   "start": "2026-11-26T14:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147019"
   }
  ],
- "updatedAt": "2026-12-02T19:32:39+09:00"
+ "updatedAt": "2026-12-03T14:12:47+09:00"
 }
