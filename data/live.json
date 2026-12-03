@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:49:45+09:00",
+ "updatedAt": "2026-12-03T16:02:19+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -32,10 +32,10 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "이예이",
-   "start": "2026-12-02 16:01:47",
-   "category": ""
+   "status": "live",
+   "title": "네",
+   "start": "2026-12-03 15:52:48",
+   "category": "저스트 채팅"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -50,10 +50,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "섬 쨰끔",
-   "start": "2026-12-02 17:34:00",
-   "category": ""
+   "status": "live",
+   "title": "왔구나... 오늘이...",
+   "start": "2026-12-03 16:00:08",
+   "category": "저스트 채팅"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",

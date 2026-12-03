@@ -21,6 +21,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아야츠노 유니",
+   "title": "오늘 방송은 ~~~~~><",
+   "start": "2026-12-03T15:58:35+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "시즈키 토아",
    "title": "오눌 방송 !!!!",
    "start": "2026-12-03T15:30:00+09:00",
@@ -726,16 +735,7 @@
    "start": "2026-11-27T15:31:59+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148258"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아야츠노 유니",
-   "title": "오늘 잛 · 방송 예정",
-   "start": "2026-11-27T14:28:40+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148227"
   }
  ],
- "updatedAt": "2026-12-03T15:02:16+09:00"
+ "updatedAt": "2026-12-03T16:02:32+09:00"
 }

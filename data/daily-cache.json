@@ -1541,6 +1541,20 @@
    "written": "2026-12-03T15:20:52+09:00",
    "readable": false,
    "record": null
+  },
+  "1154873": {
+   "menuId": 134,
+   "written": "2026-12-03T15:58:35+09:00",
+   "readable": false,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 방송은 ~~~~~><",
+    "start": "2026-12-03T15:58:35+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873"
+   }
   }
  }
 }
