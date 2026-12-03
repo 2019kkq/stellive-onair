@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-03T22:12:58+09:00",
+ "updatedAt": "2026-12-03T23:08:22+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "진짜 공포겜 오늘만임니다 하 ,,,",
    "start": "2026-12-03 18:01:15",
-   "category": "저스트 채팅"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
    "title": "테라리아 2일차",
    "start": "2026-12-03 20:39:59",
-   "category": "저스트 채팅"
+   "category": "테라리아"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
