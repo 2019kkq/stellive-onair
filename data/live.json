@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T18:33:34+09:00",
+ "updatedAt": "2026-12-03T19:13:10+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -8,10 +8,10 @@
    "category": "저스트 채팅"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "테라리아란 무엇인가",
-   "start": "2026-12-02 18:57:06",
-   "category": ""
+   "status": "live",
+   "title": "테라리아 2일차 알아보기!",
+   "start": "2026-12-03 19:01:44",
+   "category": "저스트 채팅"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
@@ -59,7 +59,7 @@
    "status": "live",
    "title": "JUST 놀 기 놀 기 권 법",
    "start": "2026-12-03 17:26:51",
-   "category": "저스트 채팅"
+   "category": "젠레스 존 제로"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
