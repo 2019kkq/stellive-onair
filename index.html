@@ -641,6 +641,156 @@ html[data-mode="dark"] .genMeta { color: #b3abc5; }
 @container screen-layout (max-width: 359px) {
   .channelAction { min-width: 0; padding: .3rem .4rem; }
 }
+
+/* ==========================================================================
+   14. 글씨 가독성 최종 정리 — 라이트·다크, 세 탭 모두
+   · 가장 작은 보조 글씨 12px → 13px, 읽어야 하는 시간·상태는 13px → 14px
+   · 흐린 회색을 한 단계 진하게 해 작은 글씨도 대비 6:1 이상 유지
+   · 검색창 안내 문구는 브라우저 기본 회색 대신 직접 색을 준다(다크에서 3.5:1이었음)
+   ========================================================================== */
+
+/* 14-1. 색 토큰 ------------------------------------------------------------- */
+html[data-mode="light"] {
+  --ink: #1d1a29;
+  --ink-2: #322e3f;
+  --ink-3: #514b5f;   /* 본문 보조 글씨 */
+  --ink-4: #5f5970;   /* 날짜·시간·건수 같은 작은 글씨 */
+}
+html[data-mode="dark"] {
+  --ink: #f1eefa;
+  --ink-2: #ded7ec;
+  --ink-3: #c6bfd6;
+  --ink-4: #b0a8c4;
+}
+
+/* 14-2. 머리글 -------------------------------------------------------------- */
+nav button { font-size: 1rem; color: #514b5f; }
+html[data-mode="dark"] nav button { color: #c6bfd6; }
+html[data-mode="dark"] nav .active { color: #d6c4ff; }
+.bar .time { font-size: .875rem; color: var(--ink-4); }
+.view-picker { font-size: .8125rem; color: var(--ink-3); }
+
+/* 14-3. 첫 화면 배너 -------------------------------------------------------- */
+.hero .tag { font-size: .8125rem; letter-spacing: .14em; }
+.hero p { font-size: 1rem; line-height: 1.6; }
+.themeControl { font-size: .875rem; }
+.themeControl select { font-size: .9375rem; min-height: 2.4rem; }
+.galleryLink, #artCredit { font-size: .9375rem; }
+
+/* 14-4. 구역 제목·필터·검색창 ----------------------------------------------- */
+.quiet { font-size: .9375rem; }
+.pill { font-size: 1rem; }
+#controls select, .archivefilter select, .archivefilter input { font-size: 1rem; }
+input::placeholder { color: #5a5468; opacity: 1; }
+html[data-mode="dark"] input::placeholder { color: #a9a1bd; }
+
+/* 14-5. 기수 헤더 ----------------------------------------------------------- */
+.genIdx { font-size: 1.4375rem; color: #7354ad; }
+html[data-mode="dark"] .genIdx { color: #a48fd6; }
+.genTag { font-size: .875rem; padding: .12rem .6rem; }
+.genMeta { font-size: .875rem; color: var(--ink-4); }
+
+/* 14-6. 멤버 카드 ----------------------------------------------------------- */
+.cardhead b { font-size: 1.125rem; }
+.cardhead small { font-size: .8125rem; line-height: 1.5; color: var(--ink-4); }
+.card .icon { color: #57506a; }
+.card .icon.fav { color: #7b3fb0; }
+html[data-mode="dark"] .card .icon { color: #bdb5cf; }
+html[data-mode="dark"] .card .icon.fav { color: #d3b3ff; }
+.cardbody { font-size: 1.0625rem; line-height: 1.6; }
+.catTag { font-size: .875rem; padding: .08rem .55rem; }
+.statusrow { font-size: .875rem; color: var(--ink-3); }
+.badge { font-size: .875rem; padding: .14rem .6rem; }
+.channelAction { font-size: .9375rem; }
+
+/* 14-7. 방송 기록·일정 목록 -------------------------------------------------- */
+.record small { font-size: .875rem; line-height: 1.55; color: var(--ink-4); }
+.record .cardlink { font-size: .9375rem; }
+.date { font-size: .875rem; }
+
+/* 14-8. 사이드바 ------------------------------------------------------------ */
+.tinyrow b { font-size: 1rem; }
+.tinyrow small { font-size: .8125rem; line-height: 1.45; color: var(--ink-4); }
+.tinyrow time { font-size: .875rem; color: var(--ink-3); }
+.noticeCount { font-size: .875rem; color: var(--ink-4); }
+#aside .noticeCount { font-size: .8125rem; }
+#aside .noticePanel .event small { font-size: .8125rem; line-height: 1.5; color: var(--ink-4); }
+#aside .noticePanel .event a { font-size: .9375rem; }
+.sideall { font-size: .9375rem; }
+
+/* 14-9. 안내문·바닥글 ------------------------------------------------------- */
+.note { font-size: .875rem; line-height: 1.6; color: var(--ink-3); }
+.foot { font-size: .875rem; }
+.foot small { font-size: .8125rem; color: var(--ink-4); }
+
+/* 14-10. 다크 모드: 흐린 글씨를 한 단계 밝게 (기존 규칙보다 우선) ------------- */
+html[data-mode="dark"] .cardhead small,
+html[data-mode="dark"] .muted,
+html[data-mode="dark"] .tinyrow small,
+html[data-mode="dark"] .record small,
+html[data-mode="dark"] .noticePanel .event small,
+html[data-mode="dark"] .genMeta,
+html[data-mode="dark"] .foot small,
+html[data-mode="dark"] .noticeCount,
+html[data-mode="dark"] .bar .time { color: var(--ink-4); }
+html[data-mode="dark"] .statusrow,
+html[data-mode="dark"] .tinyrow time { color: var(--ink-3); }
+
+/* 14-12. 기수 헤더: ‘1기생 · 에버리스’, ‘4명 · 방송 중 1’ ---------------------
+   배경 일러스트 위에 바로 놓이는 줄이라, 판을 또렷하게 깔고 인원·방송 중 표시를
+   색으로 구분해 한눈에 읽히게 한다. */
+.genHead {
+  background: linear-gradient(100deg, #f6f1ff 0%, #ffffff 58%, #fffaf3 100%);
+  border-color: #ded0f5;
+  box-shadow: 0 .45rem 1.1rem -1rem #241d4d3d;
+  padding: .55rem .9rem .55rem .75rem;
+}
+.genIdx { color: #6f4fa8; }
+.genTitle { color: #16121f; }
+.genTag { background: #f1e9ff; border-color: #d3c0f1; color: #4d2d86; }
+.genMeta { color: #514b5f; }
+.genMeta b {
+  display: inline-block;
+  margin-left: .15rem;
+  padding: .02rem .5rem;
+  border-radius: 999px;
+  background: #ffe3ec;
+  color: #a31742;
+  font-weight: 750;
+  line-height: 1.5;
+}
+html[data-mode="dark"] .genHead {
+  background: linear-gradient(100deg, #2a2342 0%, #262039 56%, #2b2436 100%);
+  border-color: #4a3f68;
+  box-shadow: 0 .45rem 1.1rem -1rem #000000a6;
+}
+html[data-mode="dark"] .genIdx { color: #b9a2ee; }
+html[data-mode="dark"] .genTitle { color: #f5f1ff; }
+html[data-mode="dark"] .genTag { background: #332a4e; border-color: #58487f; color: #ddc9ff; }
+html[data-mode="dark"] .genMeta { color: #cbc3dc; }
+html[data-mode="dark"] .genMeta b {
+  background: #4a1830;
+  color: #ffa9c4;
+}
+
+/* 14-11. 모바일: 12px까지 줄이던 곳도 13px 아래로 내려가지 않게 --------------- */
+@container screen-layout (max-width: 690px) {
+  .genTag { font-size: .8125rem; }
+  .genMeta { font-size: .8125rem; }
+  .catTag { font-size: .8125rem; padding: .06rem .5rem; }
+  .badge { font-size: .8125rem; }
+  .noticePanel .event small,
+  #aside .noticePanel .event small { font-size: .8125rem; }
+  .view-picker { font-size: .8125rem; }
+  .foot small { font-size: .8125rem; }
+  .channelAction { font-size: .9375rem; }
+  .record small { font-size: .875rem; }
+}
+@container screen-layout (max-width: 420px) {
+  .badge { font-size: .8125rem; }
+  .record .cardlink { font-size: .875rem; }
+  .channelAction { font-size: .875rem; }
+}
 </style><body><script>
 function applyView(value) {
   document.documentElement.dataset.view = ['phone', 'desktop'].includes(value) ? value : 'auto';
