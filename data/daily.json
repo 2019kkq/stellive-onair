@@ -3,6 +3,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 4일 방송 일정!",
+   "start": "2026-12-04T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155974"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "아오쿠모 린",
    "title": "오늘 방송!",
    "start": "2026-12-04T20:00:00+09:00",
@@ -713,15 +722,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "아야츠노 유니",
-   "title": "오느르 방송 공쥐 !!!!",
-   "start": "2026-11-28T16:11:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149361"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -742,5 +742,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-04T16:56:22+09:00"
+ "updatedAt": "2026-12-04T17:52:16+09:00"
 }
