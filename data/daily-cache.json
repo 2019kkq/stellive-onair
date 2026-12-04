@@ -1741,6 +1741,20 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155891"
    }
+  },
+  "1155927": {
+   "menuId": 250,
+   "written": "2026-12-04T16:56:28+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오늘방송",
+    "start": "2026-12-04T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155927"
+   }
   }
  }
 }
