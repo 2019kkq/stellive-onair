@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:32:16+09:00",
+ "updatedAt": "2026-12-04T16:42:28+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -56,10 +56,10 @@
    "category": "저스트 채팅"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "JUST 놀 기 놀 기 권 법",
-   "start": "2026-12-03 17:26:51",
-   "category": ""
+   "status": "live",
+   "title": "기운이 없어!!!!",
+   "start": "2026-12-04 16:39:06",
+   "category": "저스트 채팅"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
