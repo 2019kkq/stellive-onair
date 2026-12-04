@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:35:19+09:00",
+ "updatedAt": "2026-12-04T23:54:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,10 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "호호이~",
    "start": "2026-12-04 17:25:34",
-   "category": "마인크래프트"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -39,9 +39,9 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "슬리셰 슬니버스모드 해보기",
+   "title": "시차 증명할게요",
    "start": "2026-12-04 18:01:10",
-   "category": "슬레이 더 스파이어 2"
+   "category": "마인크래프트"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
