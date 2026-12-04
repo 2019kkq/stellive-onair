@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:53:14+09:00",
+ "updatedAt": "2026-12-04T23:12:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -69,15 +69,15 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "나는야 무서움을 모르는 호랑이지...",
+   "title": "어흥",
    "start": "2026-12-04 16:00:10",
-   "category": "공응연식 공포 진단"
+   "category": "저스트 채팅"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
    "title": "하나요 히요리(1300) / 상태이상",
    "start": "2026-12-04 21:16:42",
-   "category": "저스트 채팅"
+   "category": "로블록스"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
