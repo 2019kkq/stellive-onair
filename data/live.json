@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:02:43+09:00",
+ "updatedAt": "2026-12-04T17:13:05+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -35,7 +35,7 @@
    "status": "live",
    "title": "Be 정상회담 (W.채현찌,달콤레나,너불,김진우,김뿡)",
    "start": "2026-12-04 15:26:26",
-   "category": "저스트 채팅"
+   "category": "더브 나이트 라이브"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -69,9 +69,9 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "어흥와찌",
+   "title": "수상한 종교 파헤치기",
    "start": "2026-12-04 16:00:10",
-   "category": "저스트 채팅"
+   "category": "노 리절트 파운드"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
