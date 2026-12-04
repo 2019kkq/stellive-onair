@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:35:26+09:00",
+ "updatedAt": "2026-12-04T16:02:48+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -50,10 +50,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "왔구나... 오늘이... 5챕",
-   "start": "2026-12-03 16:00:08",
-   "category": ""
+   "status": "live",
+   "title": "젠장 금요일!!!",
+   "start": "2026-12-04 16:00:53",
+   "category": "저스트 채팅"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "독수리잡쟈",
-   "start": "2026-12-02 15:59:11",
-   "category": ""
+   "status": "live",
+   "title": "어흥와찌",
+   "start": "2026-12-04 16:00:10",
+   "category": "저스트 채팅"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
