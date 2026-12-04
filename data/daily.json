@@ -12,6 +12,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나요 히요리",
+   "title": "금요일 ! ! · 방송 예정",
+   "start": "2026-12-04T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155997"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "아오쿠모 린",
    "title": "오늘 방송!",
    "start": "2026-12-04T20:00:00+09:00",
@@ -713,15 +722,6 @@
    "kind": "schedule"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "아카네 리제",
-   "title": "오느르은 · 방송 예정",
-   "start": "2026-11-28T17:20:06+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -742,5 +742,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-04T17:52:16+09:00"
+ "updatedAt": "2026-12-04T19:02:07+09:00"
 }
