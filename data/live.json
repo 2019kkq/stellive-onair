@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:22:41+09:00",
+ "updatedAt": "2026-12-04T21:28:15+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -32,10 +32,10 @@
    "category": "공응연식 공포 진단"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
+   "status": "live",
    "title": "Be 정상회담 (W.채현찌,달콤레나,너불,김진우,김뿡)",
-   "start": "2026-12-04 15:26:26",
-   "category": ""
+   "start": "2026-12-04 21:26:44",
+   "category": "더브 나이트 라이브"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
