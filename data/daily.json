@@ -12,11 +12,39 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송",
+   "start": "2026-12-04T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155896"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "오늘!! · 방송 예정",
    "start": "2026-12-04T16:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155848"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "휴방 공지 !!!!!",
+   "start": "2026-12-04T16:20:23+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155893"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "네네코 마시로",
+   "title": "방송공지",
+   "start": "2026-12-04T16:20:16+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155891"
   },
   {
    "kind": "schedule",
@@ -694,33 +722,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149329"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "오늘은요오오오오징어 · 방송 예정",
-   "start": "2026-11-28T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149320"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘은!! · 방송 예정",
-   "start": "2026-11-28T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149312"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "11월 28일 방송 일정! + 아주르 프로밀리아 3일차!",
-   "start": "2026-11-28T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149228"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -741,5 +742,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-04T15:35:26+09:00"
+ "updatedAt": "2026-12-04T16:32:16+09:00"
 }

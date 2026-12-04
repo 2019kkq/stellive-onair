@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:02:48+09:00",
+ "updatedAt": "2026-12-04T16:32:16+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -80,10 +80,10 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "안뇽~?! 하세용?!",
-   "start": "2026-12-02 16:55:20",
-   "category": ""
+   "status": "live",
+   "title": "안정형 메리 키타 !",
+   "start": "2026-12-04 16:26:46",
+   "category": "저스트 채팅"
   }
  }
 }
