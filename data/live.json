@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T20:43:35+09:00",
+ "updatedAt": "2026-12-04T21:03:09+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "테라리아 2일차",
-   "start": "2026-12-03 20:39:59",
-   "category": ""
+   "status": "live",
+   "title": "오늘도 즐거운 테라리아 탐험! 3일차",
+   "start": "2026-12-04 20:53:40",
+   "category": "저스트 채팅"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -74,16 +74,16 @@
    "category": "노 리절트 파운드"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "🔴하나요 히...님의 라이브 시작",
-   "start": "2026-12-03 21:30:28",
-   "category": ""
+   "status": "live",
+   "title": "히나요 히요리(1300) / 상태이상",
+   "start": "2026-12-04 21:00:56",
+   "category": "저스트 채팅"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "안정형 메리 키타!",
    "start": "2026-12-04 16:26:46",
-   "category": "저스트 채팅"
+   "category": ""
   }
  }
 }
