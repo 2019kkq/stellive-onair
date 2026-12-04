@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:42:39+09:00",
+ "updatedAt": "2026-12-04T19:52:16+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -44,10 +44,10 @@
    "category": "슬레이 더 스파이어 2"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "불쾌함 없애기 권법",
-   "start": "2026-12-01 20:58:16",
-   "category": ""
+   "status": "live",
+   "title": "8시 왈츠앤잼 광고!",
+   "start": "2026-12-04 19:51:25",
+   "category": "저스트 채팅"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
