@@ -12,6 +12,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-04T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155848"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "금요일입니댯~! · 방송 예정",
    "start": "2026-12-04T16:00:00+09:00",
@@ -712,15 +721,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149228"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘노눙노능 · 방송 예정",
-   "start": "2026-11-28T14:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149197"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -741,5 +741,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-04T15:07:57+09:00"
+ "updatedAt": "2026-12-04T15:35:26+09:00"
 }
