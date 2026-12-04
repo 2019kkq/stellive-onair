@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:22:40+09:00",
+ "updatedAt": "2026-12-04T17:33:10+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,10 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "냥",
-   "start": "2026-12-03 16:14:57",
-   "category": ""
+   "status": "live",
+   "title": "오옹ㅇ0ㅇ0ㅇ0ㅇ0ㅇㅇ0ㅇ0ㅇ0ㅇ",
+   "start": "2026-12-04 17:25:34",
+   "category": "저스트 채팅"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -83,7 +83,7 @@
    "status": "live",
    "title": "안정형 메리 키타 !",
    "start": "2026-12-04 16:26:46",
-   "category": "저스트 채팅"
+   "category": "벅샷 룰렛"
   }
  }
 }
