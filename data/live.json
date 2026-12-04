@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:12:50+09:00",
+ "updatedAt": "2026-12-04T23:35:19+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -45,9 +45,9 @@
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
-   "title": "[광고] 왈츠앤잼, 웰메이드 신작 액션 어드벤처를 린과 함께!!",
+   "title": "잠깐 농사하기",
    "start": "2026-12-04 19:51:25",
-   "category": "왈츠앤잼"
+   "category": "마인크래프트"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "어흥",
    "start": "2026-12-04 16:00:10",
-   "category": "저스트 채팅"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
