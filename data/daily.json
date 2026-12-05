@@ -12,6 +12,33 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-05T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156855"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "머야카페앱 ui바겻다머임 오늘은여 · 방송 예정",
+   "start": "2026-12-05T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156852"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "안뇽 오늘은 5시 나나앙",
+   "start": "2026-12-05T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156844"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 5일 방송 일정!",
    "start": "2026-12-05T16:00:00+09:00",
@@ -696,33 +723,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150496"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방소옹 · 방송 예정",
-   "start": "2026-11-29T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150521"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "토요일 ! ! · 방송 예정",
-   "start": "2026-11-28T20:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149200"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "으앙 · 방송 예정",
-   "start": "2026-11-28T20:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149668"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -743,5 +743,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-05T14:41:51+09:00"
+ "updatedAt": "2026-12-05T15:05:38+09:00"
 }

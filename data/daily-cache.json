@@ -1863,6 +1863,54 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156778"
    }
+  },
+  "1156855": {
+   "menuId": 251,
+   "written": "2026-12-05T15:03:48+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-05T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156855"
+   }
+  },
+  "1156854": {
+   "menuId": 152,
+   "written": "2026-12-05T15:03:46+09:00",
+   "readable": false,
+   "record": null
+  },
+  "1156852": {
+   "menuId": 250,
+   "written": "2026-12-05T15:03:26+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "머야카페앱 ui바겻다머임 오늘은여 · 방송 예정",
+    "start": "2026-12-05T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156852"
+   }
+  },
+  "1156844": {
+   "menuId": 252,
+   "written": "2026-12-05T14:57:19+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "안뇽 오늘은 5시 나나앙",
+    "start": "2026-12-05T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156844"
+   }
   }
  }
 }
