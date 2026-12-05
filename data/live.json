@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T02:15:33+09:00",
+ "updatedAt": "2026-12-06T02:35:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -29,7 +29,7 @@
    "status": "live",
    "title": "부기랑 봇뜌우우우우",
    "start": "2026-12-05 20:01:19",
-   "category": "리그 오브 레전드"
+   "category": "저스트 채팅"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -75,9 +75,9 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "소리지르지 않습니다",
+   "title": "리그오브레전드하나요",
    "start": "2026-12-05 21:00:19",
-   "category": "돈 스크림"
+   "category": "리그 오브 레전드"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
