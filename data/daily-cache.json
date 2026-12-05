@@ -1960,6 +1960,26 @@
    "written": "2026-12-05T17:06:44+09:00",
    "readable": false,
    "record": null
+  },
+  "1157063": {
+   "menuId": 151,
+   "written": "2026-12-05T18:22:56+09:00",
+   "readable": false,
+   "record": null
+  },
+  "1157060": {
+   "menuId": 431,
+   "written": "2026-12-05T18:20:38+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "토요일 ! ! · 방송 예정",
+    "start": "2026-12-05T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157060"
+   }
   }
  }
 }
