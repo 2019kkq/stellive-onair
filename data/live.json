@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T23:39:25+09:00",
+ "updatedAt": "2026-12-06T00:20:44+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "테라리아 4일차! 오늘은 붉은 지역(이름 까먹음) 탐험가기!",
    "start": "2026-12-05 15:57:33",
-   "category": "테라리아"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -50,10 +50,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "아니 청소겜인줄알았는데 자꾸 눈물자극함 뭐임 이거",
    "start": "2026-12-05 17:00:36",
-   "category": "리나의 청소 이야기"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -69,7 +69,7 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "리썰! 컴퍼니! w.타비선배, 부키선배, 린선배, 리제선배",
+   "title": "리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배",
    "start": "2026-12-05 17:59:37",
    "category": "리썰 컴퍼니"
   },
