@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:02:07+09:00",
+ "updatedAt": "2026-12-05T17:22:29+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,10 +14,10 @@
    "category": "테라리아"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "숨겨왓던 나의 모습",
-   "start": "2026-12-03 18:30:43",
-   "category": ""
+   "status": "live",
+   "title": "받들어라. 그리고 찬양해라",
+   "start": "2026-12-05 17:11:27",
+   "category": "저스트 채팅"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -63,7 +63,7 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세욧",
+   "title": "IQ 진단 해보겠습니다",
    "start": "2026-12-05 15:51:20",
    "category": "저스트 채팅"
   },
