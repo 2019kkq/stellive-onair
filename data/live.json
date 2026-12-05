@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:40:44+09:00",
+ "updatedAt": "2026-12-05T15:52:21+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -62,10 +62,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "스껄 !!!!!!",
-   "start": "2026-12-03 15:31:41",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세욧",
+   "start": "2026-12-05 15:51:20",
+   "category": "저스트 채팅"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
