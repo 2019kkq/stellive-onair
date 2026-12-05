@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T20:39:19+09:00",
+ "updatedAt": "2026-12-05T21:00:27+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -27,9 +27,9 @@
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
-   "title": ".",
+   "title": "리솝 승선을 요청합니다!!! (w. 부키,타비,랑,린)",
    "start": "2026-12-05 20:01:19",
-   "category": "저스트 채팅"
+   "category": "리썰 컴퍼니"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -74,10 +74,10 @@
    "category": "리썰 컴퍼니"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "흐으어어어엇",
-   "start": "2026-12-04 21:16:42",
-   "category": ""
+   "status": "live",
+   "title": "토요리 하요링!!!",
+   "start": "2026-12-05 21:00:19",
+   "category": "저스트 채팅"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
