@@ -46,6 +46,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156844"
   },
   {
+   "kind": "notice",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "휴방 · 오제 열심히 노래불럿으니까",
+   "start": "2026-12-05T16:08:31+09:00",
+   "minutes": null,
+   "category": "방송 취소",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156911"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "사키하네 후야",
@@ -714,15 +724,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150588"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송은 !!!!",
-   "start": "2026-11-29T16:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150543"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -743,5 +744,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-05T15:40:44+09:00"
+ "updatedAt": "2026-12-05T16:32:34+09:00"
 }

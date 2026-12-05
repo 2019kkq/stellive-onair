@@ -1939,6 +1939,21 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156865"
    }
+  },
+  "1156911": {
+   "menuId": 253,
+   "written": "2026-12-05T16:08:31+09:00",
+   "readable": true,
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "휴방 · 오제 열심히 노래불럿으니까",
+    "start": "2026-12-05T16:08:31+09:00",
+    "minutes": null,
+    "category": "방송 취소",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156911"
+   }
   }
  }
 }
