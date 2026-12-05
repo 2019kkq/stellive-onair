@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T01:22:20+09:00",
+ "updatedAt": "2026-12-06T02:15:33+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배",
    "start": "2026-12-05 17:59:37",
-   "category": "리썰 컴퍼니"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
