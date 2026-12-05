@@ -3,6 +3,42 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-05T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156778"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 5일 방송 일정!",
+   "start": "2026-12-05T16:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156806"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!!",
+   "start": "2026-12-05T15:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156803"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "네네코 마시로",
+   "title": "오늘 내일 · 방송 예정",
+   "start": "2026-12-05T14:06:11+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156793"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 4일 방송 일정!",
    "start": "2026-12-04T21:00:00+09:00",
@@ -687,41 +723,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149668"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "나리야. · 방송 예정",
-   "start": "2026-11-28T20:07:57+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149712"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-11-28T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149434"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "8시입니다!!",
-   "start": "2026-11-28T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149471"
-  },
-  {
-   "name": "아오쿠모 린",
-   "title": "신의상 공개 방송",
-   "start": "2026-11-28T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://x.com/StelLive_kr/status/2124699504943497658",
-   "kind": "schedule"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -742,5 +743,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-04T19:02:07+09:00"
+ "updatedAt": "2026-12-05T14:41:51+09:00"
 }
