@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:52:40+09:00",
+ "updatedAt": "2026-12-05T18:00:27+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -51,9 +51,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "공포를 치료해줄 사람 어디 없나",
+   "title": "공응연식이뭔데?",
    "start": "2026-12-05 17:00:36",
-   "category": "저스트 채팅"
+   "category": "공응연식 공포 진단"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": "저스트 채팅"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "어흥",
-   "start": "2026-12-04 16:00:10",
-   "category": ""
+   "status": "live",
+   "title": "랑이와찌~~~~~~~~~~~",
+   "start": "2026-12-05 17:59:37",
+   "category": "저스트 채팅"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
