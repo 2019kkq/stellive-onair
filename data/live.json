@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T16:58:53+09:00",
+ "updatedAt": "2026-12-05T17:02:07+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -50,10 +50,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "오늘도 어김없이",
-   "start": "2026-12-04 16:00:53",
-   "category": ""
+   "status": "live",
+   "title": "공포를 치료해줄 사람 어디 없나",
+   "start": "2026-12-05 17:00:36",
+   "category": "저스트 채팅"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
