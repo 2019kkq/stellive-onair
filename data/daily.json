@@ -30,6 +30,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "코가네 랑",
+   "title": "오눌 합방이떠용!!!! · 방송 예정",
+   "start": "2026-12-05T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156865"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나코 나나",
    "title": "안뇽 오늘은 5시 나나앙",
    "start": "2026-12-05T17:00:00+09:00",
@@ -714,15 +723,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150543"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘의 방송입니다.",
-   "start": "2026-11-29T16:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150496"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -743,5 +743,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-05T15:05:38+09:00"
+ "updatedAt": "2026-12-05T15:40:44+09:00"
 }

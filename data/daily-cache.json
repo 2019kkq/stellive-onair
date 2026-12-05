@@ -1911,6 +1911,34 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156844"
    }
+  },
+  "1156874": {
+   "menuId": 429,
+   "written": "2026-12-05T15:27:00+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오늘 방숭 공지 !!!!! · 방송 예정",
+    "start": "2026-12-05T15:27:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156874"
+   }
+  },
+  "1156865": {
+   "menuId": 430,
+   "written": "2026-12-05T15:18:54+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오눌 합방이떠용!!!! · 방송 예정",
+    "start": "2026-12-05T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156865"
+   }
   }
  }
 }
