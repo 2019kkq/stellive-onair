@@ -438,6 +438,69 @@ html:not([data-bg]) body::before {
 }
 @container screen-layout (max-width: 690px) { .catTag { font-size: .75rem; padding: .04rem .45rem; } }
 
+/* 10-2. 방송 일정 탭: 방송 예정 / 오늘 휴방 구역 --------------------------- */
+/* 예정 방송 목록 아래에 오늘 쉬는 멤버를 차분한 회색·연보라 톤의 별도 구역으로
+   모아 둔다. 예정 카드(흰 카드)와 색·모양이 달라 목록이 섞여 보이지 않는다. */
+.schedBlock { margin-bottom: 1.35rem; }
+.schedBlock > .subhead { gap: .6rem; }
+.schedBlock .records { margin-top: .75rem; }
+.schedBlock .empty { margin-top: .6rem; }
+.panel.offPanel {
+  margin: 0 0 1.15rem;
+  padding: 1.05rem 1.15rem 1rem;
+  background: linear-gradient(120deg, #f8f6fb, #f1eef8);
+  border: 1px solid #e2dcee;
+  box-shadow: none;
+}
+.panel.offPanel > .subhead { gap: .6rem; }
+.offLead { margin: .2rem 0 .6rem; font-size: .875rem; line-height: 1.55; color: var(--ink-4); }
+.offList { display: grid; }
+.offRow {
+  display: grid; grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: .7rem; align-items: start;
+  padding: .7rem 0; border-top: 1px solid #e8e3f1;
+}
+.offRow:first-child { border-top: 0; padding-top: .15rem; }
+.offRow:last-child { padding-bottom: .1rem; }
+.offRow .avatar { width: 2.5rem; height: 2.5rem; }
+.offBody { min-width: 0; }
+.offName { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .45rem; margin-bottom: .1rem; }
+.offName b { font-size: .9375rem; font-weight: 750; line-height: 1.4; letter-spacing: -.012em; color: var(--ink-2); }
+.offBadge {
+  display: inline-flex; align-items: center;
+  padding: .05rem .5rem; border-radius: 999px;
+  background: #e9e5f2; border: 1px solid #d9d2e7; color: #5f5770;
+  font-size: .75rem; font-weight: 750; line-height: 1.5; white-space: nowrap;
+}
+.offBody .cardlink {
+  font-size: .9375rem; line-height: 1.5;
+  color: var(--ink-3); text-decoration: underline; text-underline-offset: .2em;
+}
+.offBody .cardlink:hover { color: var(--ink-2); }
+.offTime { display: block; margin-top: .12rem; font-size: .8125rem; line-height: 1.45; color: var(--ink-4); }
+.offMark { margin-right: .35rem; font-style: normal; color: #8f86ab; }
+html[data-mode="dark"] .offMark { color: #9c93b8; }
+@container screen-layout (max-width: 690px) {
+  .panel.offPanel { padding: .95rem 1.05rem .9rem; }
+  .offLead { font-size: .8125rem; }
+  .offRow { grid-template-columns: 2.25rem minmax(0, 1fr); gap: .6rem; }
+  .offRow .avatar { width: 2.25rem; height: 2.25rem; }
+  .offName b { font-size: .875rem; }
+  .offBody .cardlink { font-size: .875rem; }
+  .offBadge { font-size: .6875rem; }
+}
+html[data-mode="dark"] .panel.offPanel {
+  background: linear-gradient(120deg, #1e1d29, #222132);
+  border-color: #38344a;
+}
+html[data-mode="dark"] .offRow { border-top-color: #302d3d; }
+html[data-mode="dark"] .offName b { color: #d8d1e8; }
+html[data-mode="dark"] .offBadge { background: #2c2b38; border-color: #46434f; color: #c0bccb; }
+html[data-mode="dark"] .offLead,
+html[data-mode="dark"] .offTime { color: #9a92ad; }
+html[data-mode="dark"] .offBody .cardlink { color: #c5b9e0; }
+html[data-mode="dark"] .offBody .cardlink:hover { color: #ddd3f2; }
+
 /* 12. 다크 모드 --------------------------------------------------------------
    data-mode="dark" 하나로 색을 바꾼다. 흰 카드·패널·입력창·필터·파스텔 버튼·
    기수 배지까지 어두운 바탕에서 또렷하게 읽히도록 짝을 맞춰 둔다. */
@@ -1452,6 +1515,31 @@ function notices(){
  const empty='<p class="note">표시할 공식 공지가 없어요.</p>';
  return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+(rows.join('')||empty)+'</section>';
 }
+// 방송 일정 탭의 한 줄(예정 방송·방송 기록이 같은 모양을 쓴다).
+function recordRow(e,schedule){
+ const m=members.find(x=>x.name===e.name);
+ return '<article class="record">'+(m?avatar(m):'')+'<div><small>'+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+fmt(e.start)+' '+(schedule?'예정':(e.published?'게시':'시작')+' · '+lengthText(e.minutes))+'</small></div>'+recordLink(e,schedule)+'</article>';
+}
+// KST 기준 날짜 키(YYYY-MM-DD). 해외 시간대에서 열어도 한국 날짜로 센다.
+const dayKey=x=>{const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date(x));const at=t=>parts.find(p=>p.type===t).value;return at('year')+'-'+at('month')+'-'+at('day')};
+/* 오늘(KST) 휴방으로 올라온 멤버. 한 멤버가 여러 글을 올렸으면 최신 글만,
+   지금 치지직에서 방송 중인 멤버는 휴방이 아니므로 뺀다. */
+function offToday(){
+ const today=dayKey(Date.now()),byName=new Map();
+ for(const e of saved){
+  if(e.kind!=='notice'||e.category!=='휴방'||dayKey(e.start)!==today)continue;
+  const m=members.find(x=>x.name===e.name);
+  if(m&&states[m.id]?.status==='live')continue;
+  const kept=byName.get(e.name);
+  if(!kept||date(kept.start)<date(e.start))byName.set(e.name,e);
+ }
+ return [...byName.values()].sort((a,b)=>date(b.start)-date(a.start));
+}
+function offPanel(list){
+ if(!list.length)return '';  // 오늘 휴방이 없으면 빈 상자를 띄우지 않는다
+ const rows=list.map(e=>{const m=members.find(x=>x.name===e.name);return '<article class="offRow">'+(m?avatar(m):'')+'<div class="offBody"><div class="offName"><b>'+esc(e.name)+'</b><span class="offBadge">휴방</span></div>'+link(e.url,esc(e.title))+'<small class="offTime">'+fmt(e.start,{hour:'2-digit',minute:'2-digit'})+' 게시</small></div></article>'}).join('');
+ return '<section class="panel offPanel" aria-labelledby="offHeading"><div class="subhead"><h2 id="offHeading"><span class="offMark" aria-hidden="true">☾</span>오늘 휴방</h2><span class="noticeCount">'+list.length+'명</span></div><p class="offLead">오늘은 방송을 쉬어가는 멤버예요.</p><div class="offList">'+rows+'</div></section>';
+}
 function showSide(){
  const next=upcoming()[0];
  $('aside').innerHTML='<div class="panel schedule"><div class="subhead"><h2>다가오는 방송</h2><span aria-hidden="true">✧</span></div>'+(next?'<div class="event"><span class="date">'+fmt(next.start,{month:'long',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit'})+'</span><h3>'+esc(next.name)+' · '+esc(next.title)+'</h3>'+link(next.url,'공식 공지 보기')+'</div>':'<p class="note">등록된 방송 예고가 없어요.</p>')+'</div><div class="panel"><div class="subhead"><h2>최근 방송 기록</h2></div>'+records().slice(0,4).map(e=>{const m=members.find(m=>m.name===e.name);return '<a class="tinyrow" href="'+esc(e.url)+'" target="_blank" rel="noopener">'+(m?avatar(m):'')+'<span><b>'+esc(e.name)+'</b><small>'+fmt(e.start,{month:'numeric',day:'numeric'})+' '+(e.published?'게시':'방송')+'</small></span><time>'+lengthText(e.minutes)+'</time></a>'}).join('')+'<button data-page="archive" class="sideall">방송 기록 전체 보기</button></div>';
@@ -1478,12 +1566,18 @@ function body(){
  }else{
  delete $('content').dataset.cards;
  const schedule=page==='schedule',all=(schedule?upcoming():records()).filter(e=>(!archiveMember||e.name===archiveMember)&&(!query||(e.title+e.name).includes(query)));
- const arr=schedule?all:all.slice(0,40);
- const chzzkMore=!schedule&&arr.length?chzzkMoreLink():'';
- const missingThumb=!schedule&&arr.some(e=>{const u=replayUrl(e.url);return u&&!(e.thumbnailImageUrl||replayData.thumbnails[u])});
- $('content').innerHTML=arr.length?'<div class="records">'+arr.map(e=>{const m=members.find(m=>m.name===e.name);return '<article class="record">'+(m?avatar(m):'')+'<div><small>'+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+fmt(e.start)+' '+(schedule?'예정':(e.published?'게시':'시작')+' · '+lengthText(e.minutes))+'</small></div>'+recordLink(e,schedule)+'</article>'}).join('')+'</div>'+chzzkMore:'<div class="empty">'+(schedule?'조건에 맞는 방송 예고가 없어요.':'일치하는 방송 기록이 없어요.')+'</div>';
- $('note').textContent=schedule?'공식 공지에서 확인한 일정만 표시해요. 일정은 변경될 수 있어요.':archiveBusy?'방송 기록을 불러오고 있어요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.';
- if (missingThumb) $('note').textContent += ' 썸네일이 없는 기록은 다시보기·채널 링크만 표시돼요.';
+ if(schedule){
+  const off=offToday().filter(e=>(!archiveMember||e.name===archiveMember)&&(!query||(e.title+e.name).includes(query)));
+  $('content').innerHTML='<section class="schedBlock" aria-labelledby="schedHeading"><div class="subhead"><h2 id="schedHeading">방송 예정</h2><span class="noticeCount">'+all.length+'건</span></div>'+(all.length?'<div class="records">'+all.map(e=>recordRow(e,true)).join('')+'</div>':'<div class="empty">조건에 맞는 방송 예고가 없어요.</div>')+'</section>'+offPanel(off);
+  $('note').textContent='공식 공지에서 확인한 일정만 표시해요. 일정은 변경될 수 있어요.';
+ }else{
+  const arr=all.slice(0,40);
+  const chzzkMore=arr.length?chzzkMoreLink():'';
+  const missingThumb=arr.some(e=>{const u=replayUrl(e.url);return u&&!(e.thumbnailImageUrl||replayData.thumbnails[u])});
+  $('content').innerHTML=arr.length?'<div class="records">'+arr.map(e=>recordRow(e,false)).join('')+'</div>'+chzzkMore:'<div class="empty">일치하는 방송 기록이 없어요.</div>';
+  $('note').textContent=archiveBusy?'방송 기록을 불러오고 있어요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.';
+  if (missingThumb) $('note').textContent += ' 썸네일이 없는 기록은 다시보기·채널 링크만 표시돼요.';
+ }
  }
  showSide();
  if(page==='schedule')$('content').insertAdjacentHTML('beforeend',notices());else $('aside').insertAdjacentHTML('afterbegin',notices());
@@ -1491,7 +1585,7 @@ function body(){
 function render(){
  page=['archive','schedule'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'예정된 방송'}[page];
+ $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정'}[page];
  $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷'}[page];
  $('refresh').hidden=page==='schedule';
  $('controls').innerHTML=page==='live'?'<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>':'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="방송 검색" placeholder="멤버 또는 방송 검색" value="'+esc(query)+'"></div>';
