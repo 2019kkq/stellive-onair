@@ -174,15 +174,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156806"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-12-05T15:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156803"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -453,5 +444,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-07T02:09:26+09:00"
+ "updatedAt": "2026-12-07T03:44:28+09:00"
 }
