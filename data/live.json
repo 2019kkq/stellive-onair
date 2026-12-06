@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:49:06+09:00",
+ "updatedAt": "2026-12-06T15:46:41+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -80,10 +80,10 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "돌아온 노인(형) 코래방 !",
-   "start": "2026-12-05 18:57:26",
-   "category": ""
+   "status": "live",
+   "title": "목에 저주 크리티컬 떴다",
+   "start": "2026-12-06 15:23:11",
+   "category": "저스트 채팅"
   }
  }
 }
