@@ -21,6 +21,8 @@
 | `scripts/update_videos.py` | 새 다시보기만 `data/videos.json`에 추가 |
 | `scripts/update_daily.py` | 네이버 카페(공지사항·멤버 게시판)에서 공지와 방송 일정을 모아 `data/daily.json` 갱신 |
 | `scripts/actions/update-data.yml` | 위 스크립트를 10분마다 실행하는 워크플로. **아래 설명대로 한 번 옮겨 붙여야 동작합니다.** |
+| `api/live.js` | Vercel 서버리스 함수. `GET /api/live` 로 14명 방송 상태를 그때그때 치지직에서 직접 조회 |
+| `vercel.json` | 위 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
 
 ## 데이터가 갱신되는 방식
 
@@ -52,6 +54,16 @@ GitHub Pages는 정적 호스팅이라 브라우저가 치지직 API를 직접 �
 ```bash
 python3 scripts/update_live.py && git commit -am "방송 상태 갱신" && git push
 ```
+
+## Vercel 배포 (실시간)
+
+Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` 가 서버리스 함수로 돌아
+`GET /api/live` 요청마다 14개 채널의 `live-detail` 을 병렬로 조회합니다.
+응답은 `data/live.json` 과 똑같은 구조(`updatedAt` + `channels`)이고 `Cache-Control: no-store` 라서,
+사이트에서 새로고침을 누르거나 화면으로 돌아오면 1초 안에 최신 상태로 바뀝니다.
+
+`index.html` 은 `./api/live` 를 먼저 시도하고, 없거나 실패하면(예: GitHub Pages) `./data/live.json` 으로 조용히 대체합니다.
+그래서 두 주소 모두에서 사이트가 그대로 동작합니다.
 
 ## 로컬에서 보기
 
