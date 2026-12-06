@@ -1586,7 +1586,7 @@ const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
 /* 방송 중 경과 시간(3시간 8분)은 매분 달라진다. 그래서 카드 전체를 다시 그리는 대신 이 글자만 고친다. */
 function refreshElapsed(){
  const now=Date.now();
- document.querySelectorAll('#content .elapsed').forEach(el=>{const t=date(el.dataset.start);if(Number.isFinite(t))el.textContent=lengthText(Math.max(0,Math.floor((now-t)/60000)))});
+ document.querySelectorAll('#content .elapsed').forEach(el=>{const t=+date(el.dataset.start);if(Number.isFinite(t))el.textContent=lengthText(Math.max(0,Math.floor((now-t)/60000)))});
 }
 function notices(){
  const items=saved.filter(e=>e.kind==='notice'&&noticeOfficial(e)&&!['방송 취소','휴방'].includes(e.category)).sort((a,b)=>date(b.start)-date(a.start));
