@@ -124,10 +124,12 @@ async function channelVideos(member, stored) {
     );
 
     // videoNo 기준으로 합친다(이미 있는 기록의 시작 시각·썸네일은 그대로 둔다).
+    // 치지직 영상이 아닌 기록(스텔라북 일기처럼 videoNo 가 없는 줄)도 버리지 않고 그대로 남긴다.
     const byKey = new Map();
     for (const row of base) {
-      const key = videoKey(row.url);
-      if (key) byKey.set(key, row);
+      const key =
+        videoKey(row.url) || 'row|' + (row.url || '') + '|' + (row.start || '') + '|' + (row.title || '');
+      if (!byKey.has(key)) byKey.set(key, row);
     }
     for (const video of list) {
       const key = String(video.videoNo);
