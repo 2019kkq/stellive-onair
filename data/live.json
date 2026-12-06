@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-06T20:07:25+09:00",
+ "updatedAt": "2026-12-06T20:36:04+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "4기생 기강 잡기 vs랑",
    "start": "2026-12-06 11:05:22",
    "category": "세계 게임전집 51",
-   "viewers": 5938,
+   "viewers": 6272,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22602873/record/62591918/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -38,7 +38,7 @@
    "title": "[광고] 너무 너무 너무 너무 기대하던 쁘띠플래닛 !!!!!!!!!!!!!! 레쭈고입니닷 !!!!! (W. 린 부키)",
    "start": "2026-12-06 16:44:27",
    "category": "쁘띠플래닛",
-   "viewers": 3471,
+   "viewers": 3584,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22607489/record/62624370/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -46,7 +46,7 @@
    "title": "[광고] 쁘띠플래닛 버스 탑승 성공!! w.타비, 린",
    "start": "2026-12-06 18:00:51",
    "category": "쁘띠플래닛",
-   "viewers": 3052,
+   "viewers": 3236,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22608855/record/62626659/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
@@ -54,7 +54,7 @@
    "title": "[광고] 쁘띠플래닛 타비선배와 부키와 함께 힐링하기!!!!",
    "start": "2026-12-06 18:48:51",
    "category": "쁘띠플래닛",
-   "viewers": 2321,
+   "viewers": 2594,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22609786/record/62627993/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
@@ -62,7 +62,7 @@
    "title": "일요일을 어떻게 보내야 할까",
    "start": "2026-12-06 19:11:06",
    "category": "음악/노래",
-   "viewers": 5085,
+   "viewers": 6734,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22610545/record/62628967/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -70,7 +70,7 @@
    "title": "안냥 우중충한 하늘아",
    "start": "2026-12-06 15:59:23",
    "category": "마인크래프트",
-   "viewers": 4030,
+   "viewers": 4199,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22606790/record/62621888/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
@@ -84,7 +84,7 @@
    "title": "유니선배와 계급장 떼고 승부하라",
    "start": "2026-12-06 16:57:26",
    "category": "세계 게임전집 51",
-   "viewers": 3742,
+   "viewers": 4245,
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22607686/record/62624813/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -94,12 +94,10 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "목에 저주 크리티컬 떴다",
    "start": "2026-12-06 15:23:11",
-   "category": "저스트 채팅",
-   "viewers": 7515,
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22606230/record/62618924/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
