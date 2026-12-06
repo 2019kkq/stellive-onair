@@ -1,8 +1,8 @@
 /**
  * 스텔라 온에어 실시간 방송 현황 API (Vercel Serverless Function)
  *
- * GET /api/live → { updatedAt, channels: { [치지직 채널 id]: { status, title, start, category, viewers?, thumbnail? } } }
- * viewers(시청자 수)와 thumbnail(방송 화면)은 방송 중일 때만 들어간다.
+ * GET /api/live → { updatedAt, channels: { [치지직 채널 id]: { status, title, start, category, thumbnail? } } }
+ * thumbnail(방송 화면)은 방송 중일 때만 들어간다.
  *
  * Vercel 은 서버에서 실행되므로 브라우저의 CORS/403 제약 없이 치지직 API 를 직접 조회한다.
  * 응답 구조는 data/live.json(GitHub Actions 가 5분마다 굽는 스냅샷)과 100% 같게 맞춰,
@@ -103,9 +103,7 @@ async function channelState(member) {
       category: live ? categoryLabel(content.liveCategoryValue) : '',
     };
     if (live) {
-      // 방송 중일 때만 시청자 수와 방송 화면 썸네일을 남긴다(오프라인이면 두 필드 모두 없음).
-      const viewers = Number(content.concurrentUserCount);
-      if (Number.isFinite(viewers) && viewers >= 0) state.viewers = Math.round(viewers);
+      // 방송 중일 때만 방송 화면 썸네일을 남긴다(오프라인이면 필드 없음).
       const thumb = thumbUrl(content);
       if (thumb) state.thumbnail = thumb;
     }
