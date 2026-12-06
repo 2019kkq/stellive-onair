@@ -1664,7 +1664,7 @@ function body(){
  const key=full.replace(/(<span class="elapsed"[^>]*>)[^<]*/g,'$1');
  if($('content').dataset.key!==key){$('content').innerHTML=full;$('content').dataset.key=key}
  refreshElapsed();
- setHTML($('aside'),page==='schedule'?'':notices()+showSide());
+ setHTML($('aside'),(page==='schedule'?'':notices())+showSide());
 }
 function render(){
  page=['archive','schedule'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
