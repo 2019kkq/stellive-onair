@@ -183,15 +183,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156803"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "네네코 마시로",
-   "title": "오늘 내일 · 방송 예정",
-   "start": "2026-12-05T14:06:11+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156793"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -462,5 +453,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-06T21:31:23+09:00"
+ "updatedAt": "2026-12-07T02:09:26+09:00"
 }
