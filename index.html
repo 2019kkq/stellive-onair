@@ -1694,7 +1694,7 @@ async function loadLive(){
 async function fetchArchiveData(){
  // 1) Vercel 배포: /api/videos 가 서버에서 치지직 다시보기를 직접 조회한다(최대 60초 CDN 캐시).
  try{
-  const r=await fetch('./api/videos?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(9000)});
+  const r=await fetch('./api/videos',{cache:'no-store',signal:AbortSignal.timeout(9000)});
   if(r.ok){
    const d=await r.json();
    if(d&&members.some(m=>Array.isArray(d[m.id])&&d[m.id].length)){archiveRealtime=true;return d}
