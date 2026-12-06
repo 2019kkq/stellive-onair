@@ -110,42 +110,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157060"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘!! · 방송 예정",
-   "start": "2026-12-05T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156778"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-05T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156855"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "머야카페앱 ui바겻다머임 오늘은여 · 방송 예정",
-   "start": "2026-12-05T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156852"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오눌 합방이떠용!!!! · 방송 예정",
-   "start": "2026-12-05T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156865"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "유즈하 리코",
@@ -426,5 +390,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-07T05:30:53+09:00"
+ "updatedAt": "2026-12-07T07:19:32+09:00"
 }
