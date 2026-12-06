@@ -16,7 +16,7 @@
 | `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각·카테고리) + `updatedAt` |
 | `data/videos.json` | 멤버별 최근 다시보기 기록(썸네일·길이·링크) |
 | `data/daily.json` | 공식 공지·방송 일정 기록 + `updatedAt` (카페에서 자동 수집, 공지사항 글은 `official: true`) |
-| `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(같은 글을 다시 읽지 않도록) |
+| `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(판정에 쓴 제목·본문과 `ruleVersion` 포함, 같은 글을 다시 읽지 않도록) |
 | `scripts/update_live.py` | 치지직에서 방송 상태를 받아 `data/live.json` 갱신 |
 | `scripts/update_videos.py` | 새 다시보기만 `data/videos.json`에 추가 |
 | `scripts/update_daily.py` | 네이버 카페(공지사항·멤버 게시판)에서 공지와 방송 일정을 모아 `data/daily.json` 갱신 |
@@ -73,6 +73,36 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 요청 한 번에 본문을 확인하는 글은 20건까지로 제한합니다. 일부 게시판이 실패해도 나머지로 응답하고,
 전부 실패하면 마지막 스냅샷만 `no-store` 로 돌려줍니다.
 `index.html` 은 `./api/daily` 를 먼저 시도하고, 없거나 실패하면 `./data/daily.json` 으로 조용히 대체합니다.
+
+### 글 판정 규칙
+
+카페 글을 `휴방`(=`kind: notice`, `category: 휴방`) · `방송 예고`(=`kind: schedule`) · 버림 셋 중 하나로 나눕니다.
+같은 규칙이 `scripts/update_daily.py` 와 `api/daily.js` 두 곳에 들어 있고, 두 곳의 결과가 같아야 합니다.
+
+- **휴방**: 제목이 휴방·결방을 말하거나, 본문이 오늘 방송을 쉰다고 하면서 방송 시각이 없을 때.
+  지난 날의 휴방을 되짚는 말(`목요일이 휴방이였어요`)이나 다른 날로 범위를 좁힌 말(`내일은 휴방`)은
+  오늘의 휴방이 아니고, 같은 글이 `금요일 방송은 있습니닷`처럼 방송이 있다고 하면 휴방 글이 아닙니다.
+- **방송 예고**: 시각을 찾았을 때는 `방송`류 낱말이나 `만나요`·`올게요` 같은 앞으로의 말이 함께 있어야 하고,
+  시각이 없을 때는 제목이 `오늘`·`일정`을 말하거나 본문이 방송과 만나자는 말을 함께 할 때만 작성 시각으로 싣습니다.
+  `오늘`·`이따`만 있는 일상 글, 지난 방송을 되짚는 일기·후기 글(`다녀와서`, `봤어요`)은 넣지 않습니다.
+- **버림**: 위에 해당하지 않는 일상·후기·구인 글.
+
+판정 규칙을 바꾸면 `scripts/update_daily.py` 의 `RULE_VERSION` 과 `api/daily.js` 의 `RULE_VERSION` 을 같이 올립니다.
+`data/daily-cache.json` 에는 판정에 쓴 제목·본문도 함께 남기므로, 버전이 다르면 카페를 다시 부르지 않고
+저장된 글로 판정만 다시 합니다(`python3 scripts/update_daily.py --rejudge`).
+
+### 판정 테스트
+
+```bash
+python3 scripts/tests/test_judge.py    # Python 쪽 판정
+node scripts/tests/test_judge.js       # api/daily.js 판정
+```
+
+두 테스트는 같은 `scripts/tests/judge_cases.json` 을 읽습니다. 실제 카페 글과 오분류 사례가 들어 있고,
+`--json` 으로 넘기면 결과를 JSON 으로 찍어 서로 맞춰 볼 수 있습니다.
+
+    python3 scripts/tests/test_judge.py --json > /tmp/py.json
+    node scripts/tests/test_judge.js --json > /tmp/js.json
 
 ## 로컬에서 보기
 

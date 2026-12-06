@@ -9,6 +9,8 @@
 멤버 게시판 중 일부는 본문이 회원 공개라 401 이 오는데, 그때는 제목만으로 판단하고
 시각은 글 작성 시각을 쓴다. 본문을 한 번 확인한 글은 data/daily-cache.json 에 판정을 남겨
 다음 실행에서 다시 부르지 않는다(카페에 반복 요청을 보내지 않기 위해서).
+캐시에는 판정에 쓴 제목·본문도 함께 남기므로, 판정 규칙(RULE_VERSION)이 바뀌면
+카페를 다시 부르지 않고 저장된 글로 판정만 다시 할 수 있다.
 """
 import argparse
 import html
@@ -54,6 +56,7 @@ MEMBER_MENUS = {
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
+RULE_VERSION = 2          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
 MAX_AGE_DAYS = 3          # 이 기간 안에 올라온 글만 새로 판정한다
 MAX_BODY_PER_RUN = 12     # 한 번에 본문을 확인하는 새 글 수 (카페 부담 제한)
 MAX_RECORDS = 80          # daily.json 에 남기는 최대 레코드 수
@@ -63,10 +66,31 @@ CACHE_MAX_AGE_DAYS = 45   # 캐시에 남기는 판정의 수명
 CACHE_MAX_ITEMS = 800
 DELAY_SECONDS = 0.7       # 요청 간 지연
 
-CANCEL_KEYWORDS = ("휴방", "결방", "방송없", "방송취소", "방송을취소", "쉬어갑니다", "쉬는날")
-PLAN_KEYWORDS = ("방송", "방숑", "방소", "방성", "방쥐", "방공", "라이브", "일정", "합방", "생방",
-                 "오늘", "오눌", "오느", "오뉼", "오뉴", "오누", "오능",
-                 "이따", "곧 ", "만나", "봅시다", "봐요", "올게", "올께", "옵니", "켤게", "켜요")
+# ---- 판정 낱말. 띄어쓰기를 지운 글(flat)에서 찾는다.
+# 휴방·결방 문구. '쉬어갑니다'·'쉬는날'처럼 방송을 쉰다는 말도 같은 뜻으로 본다.
+CANCEL_WORDS = ("휴방", "휴뱅", "결방", "방송없", "방송을쉬", "방송쉼", "방송쉽",
+                "쉬어갑니다", "쉬는날")
+# 지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')은 오늘의 휴방이 아니다.
+CANCEL_PAST_RE = re.compile(
+    r"(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)")
+# 다른 날로 범위를 좁힌 휴방('내일은 휴방')은 오늘의 취소가 아니다.
+CANCEL_OTHER_DAY_RE = re.compile(
+    r"(?:어제|어저께|그저께|지난|저번|전날|내일|명일|모레|다음날)[^.\n!?]{0,12}(?:휴방|휴뱅|결방|방송없)")
+# '오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 글은 휴방 글이 아니다.
+BROADCAST_ON_RE = re.compile(
+    r"(?:방송|방숑|방소|방성|생방|합방)(?:은|는|도|이|가)?(?:있|합니다|해요|할게|할께|하겠|킬|켤|켜|올)")
+FUTURE_DAY_WORDS = ("내일", "명일", "모레", "어제", "지난", "저번", "다음날")
+
+# 방송 예고임을 분명히 하는 말
+BROADCAST_WORDS = ("방송", "방숑", "방숭", "방소", "방성", "방쥐", "방공", "합방", "생방", "라이브",
+                   "스페", "치지직", "커버곡", "신의상")
+# 곧 만나자는 말. 시각을 못 찾아도 예고로 볼 수 있는 표현이다.
+FUTURE_CUES = ("와요", "와용", "와욧", "올게", "올께", "올거", "오께", "오겟", "오겠", "옵니",
+               "만나", "만날", "만납", "만냐", "보쟈", "보자", "봐요", "봐용", "봅시다", "뵙",
+               "켤게", "킬게", "켜요", "켜서", "켜야", "걸게", "걸께")
+# 지난 방송을 되짚는 일기·후기 글. 앞으로 할 말이 없으면 예고로 넣지 않는다.
+REVIEW_WORDS = ("다녀왔", "다녀와서", "다녀온", "끝났", "방송했", "방송을했", "봤어요", "봤다",
+                "재밌었", "재밋었", "수고했", "고생했", "잘봤", "어제")
 
 TODAY_KEYWORDS = ("오늘", "오눌", "오느", "오뉼", "오뉴", "오누", "오능",
                   "방송공지", "방송일정", "일정")
@@ -157,7 +181,8 @@ def resolve_date(text, ref):
         return found, True
     if "모레" in text:
         return ref.date() + timedelta(days=2), True
-    if "내일" in text or "명일" in text:
+    if "내일" in text or ("명일" in text and "명일방주" not in text):
+        # '명일방주'(게임 이름)는 내일이 아니다.
         return ref.date() + timedelta(days=1), True
     return ref.date(), False
 
@@ -233,16 +258,38 @@ PINNED_NOTICES = [
 
 # ---------------------------------------------------------------- 분류
 def is_cancel(text):
-    """방송을 쉬거나 미루는 글인지. 굿즈·예약 취소 같은 다른 '취소'와 구분한다."""
+    """방송을 쉬거나 미루는 글인지. 굿즈·예약 취소 같은 다른 '취소'와 구분한다.
+
+    지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')이나 다른 날로 범위를 좁힌
+    말('내일은 휴방')은 오늘의 취소가 아니므로 빼고 본다.
+    """
     flat = text.replace(" ", "")
-    if any(kw in flat for kw in CANCEL_KEYWORDS):
+    scoped = CANCEL_OTHER_DAY_RE.sub(" ", flat)
+    scoped = CANCEL_PAST_RE.sub(" ", scoped)
+    if any(kw in scoped for kw in CANCEL_WORDS):
         return True
-    return "방송" in flat and ("취소" in flat or "연기" in flat)
+    return "방송" in scoped and ("취소" in scoped or "연기" in scoped)
 
 
-def looks_like_plan(text):
+def announces_broadcast(text):
+    """'오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 말이 있는지(내일·어제 방송은 뺀다)."""
     flat = text.replace(" ", "")
-    return any(kw.replace(" ", "") in flat for kw in PLAN_KEYWORDS)
+    for match in BROADCAST_ON_RE.finditer(flat):
+        before = flat[max(0, match.start() - 8):match.start()]
+        if any(word in before for word in FUTURE_DAY_WORDS):
+            continue
+        return True
+    return False
+
+
+def has_word(text, words):
+    flat = text.replace(" ", "")
+    return any(word in flat for word in words)
+
+
+def looks_like_review(text):
+    """지난 방송을 되짚는 일기·후기 글인지."""
+    return has_word(text, REVIEW_WORDS)
 
 
 NAME_CACHE = {}
@@ -316,7 +363,7 @@ def article_to_record(article, menu_id, member, members, readable, body, written
             "title": subject,
             "start": kst_iso(written),
             "minutes": None,
-            "category": "방송 취소" if is_cancel(text) else "일반",
+            "category": "휴방" if is_cancel(text) else "일반",
             "url": url,
         }
 
@@ -325,8 +372,10 @@ def article_to_record(article, menu_id, member, members, readable, body, written
         start = written
 
     # "오늘 6시 방송, 25일은 휴방" 처럼 한 글에 둘 다 있는 경우가 있어
-    # 제목이 휴방을 말하거나 방송 시각을 못 찾을 때만 취소 소식으로 본다.
-    cancel = is_cancel(subject) or (is_cancel(body) and start is None)
+    # 제목이 휴방을 말하거나, 본문이 오늘 휴방이라고 하면서 방송 시각도 없을 때만
+    # 취소 소식으로 본다. 다만 같은 본문이 오늘 방송은 있다고 하면 휴방 글이 아니다.
+    cancel = is_cancel(subject) or (
+        is_cancel(body) and start is None and not announces_broadcast(body))
     if cancel:
         return {
             "kind": "notice",
@@ -335,20 +384,26 @@ def article_to_record(article, menu_id, member, members, readable, body, written
             "title": cancel_title(subject),
             "start": kst_iso(written),
             "minutes": None,
-            "category": "방송 취소",
+            "category": "휴방",
             "url": url,
         }
 
-    if not readable:
-        # 회원 공개 글은 본문을 볼 수 없다. 제목만으로 방송 예고임이 분명할 때만 남긴다.
-        flat = subject.replace(" ", "")
-        if start is None and not any(kw in flat for kw in TODAY_KEYWORDS):
-            return None
-
-    if start is None and not looks_like_plan(text):
-        return None
+    # 방송 예고로 싣는 조건:
+    #  - 시각을 찾았으면 방송을 말하는 낱말이나 앞으로 만나자는 말이 함께 있어야 한다.
+    #  - 시각을 못 찾았으면(회원 공개 글 포함) 제목이 오늘·일정을 말하거나 본문이 방송과
+    #    만나자는 말을 함께 할 때만 작성 시각으로 싣는다.
+    # '오늘'만 있는 일상 글이 예고로 잡히지 않도록, 시각만으로는 예고로 보지 않는다.
+    title_plan = has_word(subject, TODAY_KEYWORDS)
+    body_plan = has_word(text, BROADCAST_WORDS) and has_word(text, FUTURE_CUES)
     if start is None:
+        if not (title_plan or body_plan):
+            return None
         start = written
+    elif not (has_word(text, BROADCAST_WORDS) or has_word(text, FUTURE_CUES)):
+        return None
+    if looks_like_review(text) and not (has_word(text, FUTURE_CUES) or announces_broadcast(text)):
+        # 지난 방송을 되짚는 일기·후기 글은 예고가 아니다.
+        return None
     return {
         "kind": "schedule",
         "official": official,
@@ -405,6 +460,8 @@ def collect(members, cache, budget, verbose=False):
             "menuId": menu_id,
             "written": kst_iso(written),
             "readable": readable,
+            "subject": clean_title(item.get("subject") or ""),
+            "body": body if readable else "",
             "record": record,
         }
         added += 1
@@ -412,6 +469,37 @@ def collect(members, cache, budget, verbose=False):
             label = "제외" if record is None else "%s %s" % (record["kind"], record["start"])
             print("  %-9s %s | %s" % (key, label, clean_title(item.get("subject") or "")[:40]))
     return added, errors
+
+
+def rejudge_cache(cache, members):
+    """저장된 제목·본문으로 캐시의 판정만 다시 한다(카페를 다시 부르지 않는다).
+
+    판정 규칙(RULE_VERSION)을 바꿔도 이미 판정한 글이 옛 규칙에 머물지 않게 한다.
+    (rejudged, skipped) 를 돌려준다. 본문을 볼 수 있는 글인데 저장된 본문이 없으면
+    판정 근거가 없으므로 건드리지 않고 skipped 로 센다.
+    """
+    rejudged = skipped = 0
+    for key, entry in cache.items():
+        subject = entry.get("subject")
+        if not subject:
+            skipped += 1
+            continue
+        try:
+            written = datetime.fromisoformat(entry.get("written"))
+            menu_id = int(entry.get("menuId"))
+        except (TypeError, ValueError):
+            skipped += 1
+            continue
+        readable = bool(entry.get("readable"))
+        body = entry.get("body") or ""
+        if readable and not body:
+            skipped += 1
+            continue
+        member = next((n for n, mid in MEMBER_MENUS.items() if mid == menu_id), None)
+        entry["record"] = article_to_record(
+            {"articleId": key, "subject": subject}, menu_id, member, members, readable, body, written)
+        rejudged += 1
+    return rejudged, skipped
 
 
 def trim_cache(cache, now):
@@ -481,11 +569,18 @@ def is_same_event(record, other):
     return len(shared) >= 2
 
 
-def merge_records(existing, from_cache, pinned=()):
+def cafe_article_id(url):
+    match = re.search(r"[?&]articleid=(\d+)", url or "")
+    return match.group(1) if match else None
+
+
+def merge_records(existing, from_cache, pinned=(), cache_ids=()):
     """기존 레코드를 남기고 중복을 덜어낸 뒤 최신순으로 자른다.
 
     같은 글(주소+시작 시각)은 한 번만 싣고, 자동 수집분이 이미 있는 소식과
     겹치면(다른 출처) 사람이 정리해 둔 기존 레코드를 그대로 둔다.
+    다만 캐시에 새 판정이 있는 카페 글은 그 판정을 따르므로 기존 레코드를 버리고
+    새 판정을 싣는다(판정 규칙이 바뀜 뒤 daily.json 이 옛 판정에 머무르지 않게).
     pinned 로 넘긴 고정 공지는 새로 더하고, 레코드 수를 자를 때도 남긴다.
     """
     kept = []
@@ -493,6 +588,9 @@ def merge_records(existing, from_cache, pinned=()):
     for record in existing:
         url = record.get("url")
         if not url:
+            continue
+        article_id = cafe_article_id(url)
+        if article_id and article_id in cache_ids:
             continue
         key = (url, record.get("start"))
         if key in seen:
@@ -539,6 +637,8 @@ def main():
     parser = argparse.ArgumentParser(description="카페 공지·일정 수집")
     parser.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않고 결과만 출력")
     parser.add_argument("--verbose", action="store_true", help="글별 판정을 모두 출력")
+    parser.add_argument("--rejudge", action="store_true",
+                        help="카페를 새로 부르지 않고 캐시에 저장된 글로 판정만 다시 한다")
     args = parser.parse_args()
 
     members = [m["name"] for m in load_json(os.path.join(ROOT, "data", "members.json"), [])]
@@ -547,14 +647,22 @@ def main():
 
     daily = load_json(DAILY_PATH, {"records": [], "updatedAt": None})
     existing = daily.get("records") if isinstance(daily.get("records"), list) else []
-    cache = load_json(CACHE_PATH, {}).get("articles") or {}
+    cache_doc = load_json(CACHE_PATH, {})
+    cache = cache_doc.get("articles") or {}
     now = datetime.now(KST)
 
-    added, errors = collect(members, cache, MAX_BODY_PER_RUN, args.verbose)
+    # 판정 규칙이 바뀌었으면(또는 --rejudge) 저장된 글로 판정만 다시 한다.
+    if args.rejudge or cache_doc.get("ruleVersion") != RULE_VERSION:
+        rejudged, skipped = rejudge_cache(cache, members)
+        print("판정 다시 함 %d건(본문 없어 건너뜀 %d)" % (rejudged, skipped))
+
+    added, errors = 0, 0
+    if not args.rejudge:
+        added, errors = collect(members, cache, MAX_BODY_PER_RUN, args.verbose)
     cache = trim_cache(cache, now)
 
     generated = fresh_records([entry["record"] for entry in cache.values()], now)
-    records = merge_records(existing, generated, PINNED_NOTICES)
+    records = merge_records(existing, generated, PINNED_NOTICES, cache_ids=set(cache))
 
     notices = sum(1 for r in records if r.get("kind") == "notice")
     schedules = sum(1 for r in records if r.get("kind") == "schedule")
@@ -579,7 +687,7 @@ def main():
         json.dump(payload, fp, ensure_ascii=False, indent=1)
         fp.write("\n")
     with open(CACHE_PATH, "w", encoding="utf-8") as fp:
-        json.dump({"articles": cache}, fp, ensure_ascii=False, indent=1)
+        json.dump({"ruleVersion": RULE_VERSION, "articles": cache}, fp, ensure_ascii=False, indent=1)
         fp.write("\n")
     print("daily.json 갱신 — %s" % ("변경 있음" if changed else "변경 없음"))
 

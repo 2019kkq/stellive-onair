@@ -1374,7 +1374,7 @@ function card(m){
 }
 const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
 function notices(){
- const items=saved.filter(e=>e.kind==='notice'&&noticeOfficial(e)&&e.category!=='방송 취소').sort((a,b)=>date(b.start)-date(a.start));
+ const items=saved.filter(e=>e.kind==='notice'&&noticeOfficial(e)&&!['방송 취소','휴방'].includes(e.category)).sort((a,b)=>date(b.start)-date(a.start));
  const rows=items.slice(0,page==='schedule'?12:6).map(e=>'<article class="event noticeRow"><img class="avatar officialLogo" src="./art/stellive-logo.webp?v=1" alt="스텔라이브 공식 로고"><div><small>'+fmt(e.start,{year:'numeric',month:'numeric',day:'numeric'})+' 게시 · 스텔라이브</small><div>'+link(e.url,esc(e.title))+'</div></div></article>');
  const empty='<p class="note">표시할 공식 공지가 없어요.</p>';
  return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+(rows.join('')||empty)+'</section>';

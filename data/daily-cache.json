@@ -1,4 +1,5 @@
 {
+ "ruleVersion": 2,
  "articles": {
   "1149376": {
    "menuId": 251,
@@ -12,7 +13,9 @@
     "start": "2026-11-28T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149376"
-   }
+   },
+   "subject": "신의상 공개!",
+   "body": "오후 7시에 신의상 공개가 있습니다!!!! \n 그리고 후에 오후 9시에 \n 후야, 나나, 요리님과 더빙게임을 \n 진행할 예정입니다~~ \n 좀 이따 많이 놀러와줘요 쿠리미들!!"
   },
   "1149361": {
    "menuId": 134,
@@ -26,7 +29,9 @@
     "start": "2026-11-28T16:11:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149361"
-   }
+   },
+   "subject": "오느르 방송 공쥐 !!!!",
+   "body": ""
   },
   "1149329": {
    "menuId": 253,
@@ -40,13 +45,17 @@
     "start": "2026-11-28T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149329"
-   }
+   },
+   "subject": "오늘 방송ㅎ융",
+   "body": "알지요오오?! 4시이🥱"
   },
   "1149321": {
    "menuId": 149,
    "written": "2026-11-28T15:33:46+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "히나의 비밀스러운 설문조사",
+   "body": ""
   },
   "1149320": {
    "menuId": 250,
@@ -60,7 +69,9 @@
     "start": "2026-11-28T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149320"
-   }
+   },
+   "subject": "오늘은요오오오오징어",
+   "body": "4시쯤에 오께 \n 7시에 린 신의상 공개 있때요오오~!!! \n 글서 이나리랑 떠들다가 카페좀보까싶쇼! \n 겜추게 적어주면 것도 좀 봐볼까나싶쇼! \n 이따볼까나싶쇼!"
   },
   "1149312": {
    "menuId": 432,
@@ -74,19 +85,25 @@
     "start": "2026-11-28T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149312"
-   }
+   },
+   "subject": "오늘은!!",
+   "body": "4시에 올께요오!! \n 조금 이따 봐용😚✨"
   },
   "1149296": {
    "menuId": 149,
    "written": "2026-11-28T15:02:14+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "나여",
+   "body": ""
   },
   "1149248": {
    "menuId": 152,
    "written": "2026-11-28T13:46:16+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "하잇 ! 따비임미댯 !",
+   "body": ""
   },
   "1149228": {
    "menuId": 382,
@@ -100,7 +117,9 @@
     "start": "2026-11-28T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149228"
-   }
+   },
+   "subject": "11월 28일 방송 일정! + 아주르 프로밀리아 3일차!",
+   "body": "오늘은 아주르 프로모션의 마지막날입니다! \n 이제는 혼자 즐길 때가 온 것이군... \n 보스 레이드 같은것도 좀 해보고 싶어서 레벨링을 하고싶네요 \n 멀티 맛을 보고싶다! \n https://nexon.link/1k4 \n Azur Promilia (KRW) \n nexon.link\n 오늘의 방송은 오후 4시부터 시작합니다! \n 중간에 린 신의상 공개가 있기 때문에 프로모션이 끝나면 그거 보고 좀 쉬다가 합방때 돌아올게요 \n 9시에 후야 나나 린 히요리 더빙게임 합방이 있습니다! \n 오늘도 잘 부탁합니다 바쿠씨!"
   },
   "1149200": {
    "menuId": 431,
@@ -114,7 +133,9 @@
     "start": "2026-11-28T20:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149200"
-   }
+   },
+   "subject": "토요일 ! !",
+   "body": "저녁 8:30 방송입니다!👻 \n 그리고 오늘은 더빙께임 합방이 있어요!! \n swag 맞구.. 조금 쉬었다가!! \n 할일 잘 하구!! 든든히 먹구 올께요!!! \n 도리도 밥무 마이무!!🦉"
   },
   "1149197": {
    "menuId": 430,
@@ -128,13 +149,17 @@
     "start": "2026-11-28T14:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149197"
-   }
+   },
+   "subject": "오늘노눙노능",
+   "body": "2시에 보쟈아아아 \n 잠깨야해 -_- \n 일어나라 정랑이!!!!!!!!!"
   },
   "1148540": {
    "menuId": 134,
    "written": "2026-11-27T19:28:33+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "유니 방송 체팅 관리자 구함니당 ~!!!!",
+   "body": ""
   },
   "1148356": {
    "menuId": 250,
@@ -148,7 +173,9 @@
     "start": "2026-11-27T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148356"
-   }
+   },
+   "subject": "오오오오오오오늘은",
+   "body": "8시쯤에 만납찌다 \n 9시에 멤버들이랑 증바람같이 하기루 햇서요!!! \n 자지마 졸지마 뷰키야 버텨"
   },
   "1148343": {
    "menuId": 251,
@@ -162,7 +189,9 @@
     "start": "2026-11-27T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148343"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 9시쯤에 와요! \n 증칼 5인큐 멤버들이랑 \n 함께합니닷~ \n 좀 이따 봐용 쿠리미들!"
   },
   "1148327": {
    "menuId": 130,
@@ -177,7 +206,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327"
-   }
+   },
+   "subject": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
+   "body": "안녕하세요, 파스텔 여러분! \n 스텔라이브 1기생 아야츠노 유니 님이 주제가를 맡은 라프텔 신작 애니메이션 \n 《호랑이 들어와요 2》의 오프닝곡 ‘자그만 기적 (A Tiny Miracle)’의 뮤비가 공개되었습니다! \n 모든 음원 사이트에서도 감상하실 수 있으니, 파스텔 여러분의 많은 관심과 사랑 부탁드립니다! \n • 본편 공개일 정보 \n 2026년 12월 3일(목) 카툰네트워크 선방영 \n 2026년 12월 4일(금) 라프텔 공개 \n 음원 들으러 가기🎧 :: https://music.auroramuz.com/album/Z2B1FB8A2 \n MV🎥 :: https://youtu.be/rq6dxdofw5c"
   },
   "1148277": {
    "menuId": 253,
@@ -191,7 +222,9 @@
     "start": "2026-11-27T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148277"
-   }
+   },
+   "subject": "오늘 방소옹!!",
+   "body": "8시에 올게욯!!! \n 사장님 3D끝나구 만나요오옹 헤헤💚😘"
   },
   "1148273": {
    "menuId": 432,
@@ -205,7 +238,9 @@
     "start": "2026-11-27T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148273"
-   }
+   },
+   "subject": "오늘!!",
+   "body": "8시에 올께요오 \n 좀 이따 봐요오😆✨✨"
   },
   "1148270": {
    "menuId": 429,
@@ -219,7 +254,9 @@
     "start": "2026-11-27T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148270"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "8:00 에 만냐요 !!! 🩷 \n 원래 어제 앙빅 할까 하구 얘기했눈데 \n 오늘 일정상 앙빅은 다음으루 미뤄야 할듯 해요오 !! \n 이땨 봅시댜 ㅎ.ㅎ 👅"
   },
   "1148258": {
    "menuId": 430,
@@ -233,7 +270,9 @@
     "start": "2026-11-27T15:31:59+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148258"
-   }
+   },
+   "subject": "오느룬 스페에서 만나쟈",
+   "body": "크우아ㅏ아앙 \n 시간이 너무너무 애매하다🥺🥺 \n 너무 아쉽디만..~~~ \n 오늘은 이따 밤에 저나갈게에 \n 이따버쟝⭐️🫶🏻 \n 미아내애"
   },
   "1148227": {
    "menuId": 134,
@@ -247,13 +286,17 @@
     "start": "2026-11-27T14:28:40+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148227"
-   }
+   },
+   "subject": "오늘 잛",
+   "body": ""
   },
   "1148222": {
    "menuId": 152,
    "written": "2026-11-27T14:19:45+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "따비임미댜",
+   "body": ""
   },
   "1148196": {
    "menuId": 382,
@@ -267,7 +310,9 @@
     "start": "2026-11-27T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148196"
-   }
+   },
+   "subject": "11월 27일 방송 일정! + 아주르 프로밀리아 2일차",
+   "body": "프로모션 2일차입니다! \n 오늘도 같이 열심히 푹먹해봐욧! \n https://nexon.link/1k4 \n Azur Promilia (KRW) \n nexon.link\n 오후 4시부터 프로모션인데, 앞 타임에 개인 스케쥴이 있어서 \n 4시 전에는 꼭 오도록 하겠습니다!! \n 3시~4시 사이에 올 것 같아요ㅠㅠ 예상 시간 텀이 길어서 미안해요! \n 오늘도 화이티이잉!!"
   },
   "1148184": {
    "menuId": 431,
@@ -281,7 +326,9 @@
     "start": "2026-11-27T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148184"
-   }
+   },
+   "subject": "금요일 ! !",
+   "body": "오눌은! 저녁 9시 방송 입니다 \n 방금 약 먹엇으니 쫌더 자구.. \n 할일도 잘 하구 올께요!! \n 얼른 싹 낫구싶다아.. \n 도리!!! 남은 오후 잘 보내구 \n 이따 또 만나요!!🦉🌸"
   },
   "1148175": {
    "menuId": 130,
@@ -296,7 +343,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175"
-   }
+   },
+   "subject": "[아주르 프로밀리아] 시라유키 히나 - ‘별빛 걸음(Starlight Step)’ 발매",
+   "body": "안녕하세요, 파스텔 여러분! \n 스텔라이브 2기생 시라유키 히나님께서 참여한 \n ‘아주르 프로밀리아’의 한국 OST ‘별빛 걸음(Starlight Step)’ 이 발매되었습니다! \n 파스텔 여러분의 많은 관심과 사랑 부탁드립니다. \n 감사합니다! \n 풀버전 Lyric Video: https://nexon.link/11v \n 디지털 음원 링크: https://nexon.link/11y \n Youtube : https://youtu.be/P59bE-v1Txo"
   },
   "1149434": {
    "menuId": 429,
@@ -310,13 +359,17 @@
     "start": "2026-11-28T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149434"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "8:00 에 만나요 🐷🫧 \n 이따 부쟈 🩷"
   },
   "1147633": {
    "menuId": 151,
    "written": "2026-11-26T18:01:42+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "오ㅜ웅응",
+   "body": ""
   },
   "1147619": {
    "menuId": 251,
@@ -330,13 +383,17 @@
     "start": "2026-11-26T22:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147619"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오늘 목이 많이 아파지긴 했지만 \n 짧게라도 오려구 합니다 ㅠㅠ \n 오후 10시에 와서 잔잔하게 마크하면서 \n 소리안지르고!!!! 같이 얘기해욧~ \n 좀 이따 봐요 쿠리미들!"
   },
   "1147615": {
    "menuId": 250,
    "written": "2026-11-26T17:33:55+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "나리야.",
+   "body": "뿌키 여섯시 \n 병원다냐와써요 \n 껄껄껄껄 \n 쉴까했는데 구냥 이나리랑 편히 놀러오게~!!!"
   },
   "1147544": {
    "menuId": 253,
@@ -349,9 +406,11 @@
     "title": "오늘 휴방입니다아!!",
     "start": "2026-11-26T15:59:25+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147544"
-   }
+   },
+   "subject": "오늘 휴방입니다아!!",
+   "body": "오늘은 쉬고오 \n 내일 만나요오!!! \n 치코 사랑해ㅐ \n 잘 보내구 밥도 잘 챙겨머고엉💚"
   },
   "1147526": {
    "menuId": 429,
@@ -365,13 +424,17 @@
     "start": "2026-11-26T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147526"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "4:30 !!! 에 만나욧 🩷 \n 크크크크"
   },
   "1147525": {
    "menuId": 150,
    "written": "2026-11-26T15:03:01+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "채팅 매니저 구인 공지!!",
+   "body": ""
   },
   "1147519": {
    "menuId": 252,
@@ -384,9 +447,11 @@
     "title": "휴방공지입니다",
     "start": "2026-11-26T14:55:08+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147519"
-   }
+   },
+   "subject": "휴방공지입니다",
+   "body": "안녕하세요 나나입니다 \n 이제 좀 정신이 차려져서 글을 남깁니다. \n 최근 계속 새벽에 위에 통증이 느껴지다가 새벽에 깨서 토를하는 증상이 한 3일 동안 이어졌었는데요. \n 오늘 아침에 아무래도 담즙을 토한 것 같아서 아무래도 휴식이 필요할 것 같습니다.. 면역력이 약해진건지 스트레스를 받아선지 잘 모르겠습니다. 식습관이 문제라기에는 계속 최근에만 연속으로 이러는 것보니 원인은 다른 게 맞는 것 같아요. \n 원래는 금요일에 개인적인 일이 있어 휴방이었는데, 아무래도 오늘 내일은 정말 죽먹고 약먹고 쉬는게 나을 것 같아요. 오늘 아침 9시까지 화장실에 살았습니다 아직도 위가 너무 아파요. 못움직이겠었는데 이제야 슬슬 일어나봅니다. \n 따라서 오늘내일은 휴방입니다. \n 토요일날 뵙겠습니다. 걱정시켜드려서 죄송해요"
   },
   "1147516": {
    "menuId": 134,
@@ -400,7 +465,9 @@
     "start": "2026-11-26T14:52:22+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147516"
-   }
+   },
+   "subject": "오늘 방송 는 요 !!! 아르냥 !!!",
+   "body": ""
   },
   "1147507": {
    "menuId": 432,
@@ -413,9 +480,11 @@
     "title": "휴방 · 단추추야ㅠㅠㅜㅜㅠㅜㅜ",
     "start": "2026-11-26T14:36:21+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147507"
-   }
+   },
+   "subject": "단추추야ㅠㅠㅜㅜㅠㅜㅜ",
+   "body": "오늘은 휴방이에요오 \n 단추도 푹 쉬고 내일 만나요오☺️💛💛"
   },
   "1147496": {
    "menuId": 430,
@@ -429,7 +498,9 @@
     "start": "2026-11-26T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147496"
-   }
+   },
+   "subject": "오늘 방송",
+   "body": "오늘은요~~~~ \n 4:30에 오겟습니다아아앙 \n 이따보쟈아아아"
   },
   "1147481": {
    "menuId": 150,
@@ -443,13 +514,17 @@
     "start": "2026-11-26T13:30:28+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147481"
-   }
+   },
+   "subject": "방송공지",
+   "body": ""
   },
   "1147454": {
    "menuId": 152,
    "written": "2026-11-26T12:10:52+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "안녕하세요!!!",
+   "body": ""
   },
   "1147441": {
    "menuId": 431,
@@ -463,19 +538,25 @@
     "start": "2026-11-26T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147441"
-   }
+   },
+   "subject": "목요일 ! ! !",
+   "body": "병원도 들리구!! 약도 받았습니다아 \n 걱정끼쳐 미안해요🥺 \n 오늘은!!! 저녁 9시 방송에서 만나요!! \n 어제보다 마니 좋아졌구! 이제 약도 먹으니까아 \n 밥 잘먹구 푹 쉬구 최대한 나아져서 올께요👻 \n 조은 목요일 보내구!! 이따 바요 여러분💌"
   },
   "1147331": {
    "menuId": 430,
    "written": "2026-11-26T05:56:18+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "띵동",
+   "body": "후후훗"
   },
   "1147274": {
    "menuId": 251,
    "written": "2026-11-26T00:48:33+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "30만 기념 게임 공유! (made by 린동부) + 파일 내 공지 필독",
+   "body": "깻잎님 일러스트 \n 쿠모린~ \n 예전에 제가 플레이 했던 30만 기념 컨텐츠 게임을 \n 여러분도 플레이 하실 수 있게끔 공유를 하려고 합니다! \n 꼭 혼자 플레이 하는 용도로만 부탁드리고 싶고 \n 파일 안에 있는 READ ME 문서를 꼭꼭 읽어주신 후에 \n 플레이 부탁드리는 바입니다!! \n (2차 배포 및 공유 절대 금지) \n 플레이하고 제가 찾지 못한 게임의 요소들도 찾게 된다면 \n 후기에 남겨주면 린이 즐겁게 보러 갈게요!! \n 린과 함께 하고 있는 쿠리미들 모두 고맙습니다!💙 \n https://drive.google.com/file/d/1_plg1McHv8z4KDIbGjdfgKwNOVHrE_pl/view?usp=sharing \n Made My Way Ver1.1.zip \n drive.google.com"
   },
   "1147052": {
    "menuId": 431,
@@ -488,9 +569,11 @@
     "title": "휴방 · 수요일 . . !",
     "start": "2026-11-25T21:47:57+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
-   }
+   },
+   "subject": "수요일 . . !",
+   "body": "어제 춥게 일정을 다녀온건지 \n 감기기운이 있습니다아… \n 약먹구 상태를 보려다가 잠들었네요.. \n 기다려 주셨는데 미안해요 ㅠㅡㅠ \n 이번주 남은 요일을 위해서! 수요일 휴방 후에 \n 내일은 좋은 컨디션으로 올께요!!! \n 오늘은 X에서 회복일기로 만나요 도리..!!!🦉💌 \n 모두 추은 겨울 꼭!!! 건강 조심이에요🥹"
   },
   "1147019": {
    "menuId": 382,
@@ -504,19 +587,25 @@
     "start": "2026-11-26T14:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147019"
-   }
+   },
+   "subject": "11월 26일 방송 일정! + 아주르 프로밀리아 프로모션",
+   "body": "내일 일정이 아주아주 빠른 시간이라 미리 공지를 씁니다! \n 많이 기대하고 있던 아주르 프로밀리아가 드디어 나옵니다! \n 오후 2시부터 감사하게도!!!!!!!!!! 아주르 프로밀리아 프로모션이 있기 때문에 \n 1시 30분 쯤에 방송을 킬 예정이에요. \n 오전에 수업이 있어가지구 조금 늦을 수 있습니다... \n 후야랑 같이 프로밀리아 대륙 탐 해보실 분들은 아래의 링크로! \n https://nexon.link/1k4 \n Azur Promilia (KRW) \n nexon.link\n 잘 부탁 드립니다!! \n 완전 기대주우우우웅 \n 내일 오후 1시 30분에 만나요 바쿠씨"
   },
   "1146815": {
    "menuId": 151,
    "written": "2026-11-25T18:02:37+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "ㅠ운은",
+   "body": ""
   },
   "1146805": {
    "menuId": 149,
    "written": "2026-11-25T17:50:35+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "나여",
+   "body": ""
   },
   "1146793": {
    "menuId": 253,
@@ -527,10 +616,12 @@
     "official": false,
     "name": "유즈하 리코",
     "title": "오늘 방송! [광고]",
-    "start": "2026-11-26T07:00:00+09:00",
+    "start": "2026-11-25T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146793"
-   }
+   },
+   "subject": "오늘 방송! [광고]",
+   "body": "오늘 방송은 7시에 할게요!! \n 8시에 엔드필드 광고 방송이 있어요!! \n 어쩌다보니 벌써 두 번째 엔드필드 광고 방송을 하게됐네요 ㅎㅎ \n 리코랑 좀따 놀아요! \n https://akendfield.gryphline.com/d27t/p302wksn \n 명일방주: 엔드필드 - 변경을 넘어 최전방으로 \n \"명일방주: 엔드필드\"는 GRYPHLINE에서 퍼블리싱하는 실시간 3D 전략 RPG 게임입니다.\n akendfield.gryphline.com"
   },
   "1146785": {
    "menuId": 250,
@@ -544,7 +635,9 @@
     "start": "2026-11-25T18:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146785"
-   }
+   },
+   "subject": "오느르으으으은",
+   "body": "6시반쯤에 오께요 \n 몸 조심햐 다들.."
   },
   "1146784": {
    "menuId": 251,
@@ -558,7 +651,9 @@
     "start": "2026-11-25T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1146784"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 8시에 와요! \n 요즘 너무 추워서 구런가 목이 살짝 아프네욧 우우 \n 오늘은 약먹고 자야게써요 ㅠㅠ \n 쿠리미들도 목 따뜻하게 하고 다녀요!! \n 구러면 좀 이따 봐요 쿠리미들~"
   },
   "1150649": {
    "menuId": 250,
@@ -572,7 +667,9 @@
     "start": "2026-11-29T18:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150649"
-   }
+   },
+   "subject": "오늘은오늘은오늘은오늘는오늩는오늘느",
+   "body": "6시에 오께요이 \n 이따봅디다"
   },
   "1150588": {
    "menuId": 252,
@@ -586,7 +683,9 @@
     "start": "2026-11-29T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150588"
-   }
+   },
+   "subject": "4시 30분에 올게용~ 곧!",
+   "body": "금방오게따"
   },
   "1150554": {
    "menuId": 382,
@@ -600,7 +699,9 @@
     "start": "2026-11-29T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150554"
-   }
+   },
+   "subject": "11월 29일 방송 일정!",
+   "body": "오늘 방송은 조금 여유롭게 시작합니다~ \n 오후 7시 쯤에 시작하려고해요! \n 뭐 할지는 아직 정하진 않았지만 좀 피곤해서 편안한 게임이 하고싶습니댜... \n 그리고 30일은 휴방입니당! \n 이따 보아요 바쿠씨!! \n 조금만 더 누워 있을게용..."
   },
   "1150543": {
    "menuId": 429,
@@ -614,7 +715,9 @@
     "start": "2026-11-29T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150543"
-   }
+   },
+   "subject": "오눌 방송은 !!!!",
+   "body": "4:30 에 만냐요 🫧🐷 \n 곧 보쟈요 ㅎ.ㅎ"
   },
   "1150521": {
    "menuId": 253,
@@ -628,7 +731,9 @@
     "start": "2026-11-29T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150521"
-   }
+   },
+   "subject": "오늘 방소옹",
+   "body": "4시에 킬게요오!!! \n 좀따만나요옹"
   },
   "1150514": {
    "menuId": 432,
@@ -642,7 +747,9 @@
     "start": "2026-11-29T17:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150514"
-   }
+   },
+   "subject": "커버곡 나온닷 꺄하!!!!!!!!!!!!!!!!!",
+   "body": "5시 30분에 올께요오 \n 6시 공개애애!!!"
   },
   "1150496": {
    "menuId": 430,
@@ -656,7 +763,9 @@
     "start": "2026-11-29T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150496"
-   }
+   },
+   "subject": "오늘의 방송입니다.",
+   "body": "4:30 입니다. \n 올 수 있는 한 최대한 빨리 오겠습니다. \n 감사합니다. \n 이따뵙죠."
   },
   "1150388": {
    "menuId": 431,
@@ -670,31 +779,41 @@
     "start": "2026-11-29T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150388"
-   }
+   },
+   "subject": "일요일 ! !",
+   "body": "오느른 저녁 9시 방송!! 입니다아 \n 자다 깬김에 공지드리러 왔어요! \n 허엇 어제 이시간쯤 병원다녀와서.. 눈이 떠졋나?!? \n 쫌 더 자구나서! 요리부 준비랑 할일 잘 하구 올께요!! \n 일요일 따듯하게 보내구!! 이따 바요 도리이👋💗"
   },
   "1150224": {
    "menuId": 152,
    "written": "2026-11-29T02:56:02+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.11.28",
+   "body": ""
   },
   "1150056": {
    "menuId": 134,
    "written": "2026-11-29T00:26:42+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "유니모닝그",
+   "body": ""
   },
   "1149791": {
    "menuId": 250,
    "written": "2026-11-28T20:55:19+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "원해요????????????????????????",
+   "body": "뿌키 BK건설 리턴 원해요?????????????????"
   },
   "1149780": {
    "menuId": 149,
    "written": "2026-11-28T20:49:31+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "나 왓어.........",
+   "body": ""
   },
   "1149712": {
    "menuId": 250,
@@ -708,13 +827,17 @@
     "start": "2026-11-28T20:07:57+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149712"
-   }
+   },
+   "subject": "나리야.",
+   "body": "저녁방송은 업꼬! \n 이따 저나걸게요 \n 밥머거야겟따 뇸뇸뇸뇸뇸"
   },
   "1149689": {
    "menuId": 151,
    "written": "2026-11-28T20:00:49+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "곧ㅇㄷ",
+   "body": ""
   },
   "1149668": {
    "menuId": 382,
@@ -728,7 +851,9 @@
     "start": "2026-11-28T20:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149668"
-   }
+   },
+   "subject": "으앙",
+   "body": "8시 30분에는 켜고 싶었는데 \n 밥이... 언제 올까요... \n 9시 합방 전에는 오겠습니다...ㅠㅠ"
   },
   "1149471": {
    "menuId": 252,
@@ -742,7 +867,9 @@
     "start": "2026-11-28T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149471"
-   }
+   },
+   "subject": "8시입니다!!",
+   "body": "아니 공지가 안올라갔자나??? \n 오늘은 9시에 린 후야 나나 히요리 \n 덥 나이트 합방입니댜~ \n 잼밌겠다 8시에 얼게용"
   },
   "1149453": {
    "menuId": 151,
@@ -756,7 +883,9 @@
     "start": "2026-11-28T17:20:06+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
-   }
+   },
+   "subject": "오느르은",
+   "body": ""
   },
   "1150698": {
    "menuId": 251,
@@ -770,7 +899,9 @@
     "start": "2026-11-29T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150698"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 8시에 와요! \n 좀 이따 봐용 쿠리미들~"
   },
   "1150712": {
    "menuId": 149,
@@ -784,7 +915,9 @@
     "start": "2026-11-29T18:05:58+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150712"
-   }
+   },
+   "subject": "오늘은 아주르 프로밀리아!!!!!!!!!!!!",
+   "body": ""
   },
   "1150731": {
    "menuId": 152,
@@ -798,7 +931,9 @@
     "start": "2026-11-29T18:29:36+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150731"
-   }
+   },
+   "subject": "오늘 방송은 !",
+   "body": ""
   },
   "1150774": {
    "menuId": 130,
@@ -813,13 +948,17 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774"
-   }
+   },
+   "subject": "12.20 Coming Soon!",
+   "body": "2026.12.20 19:00 \n ??? ????? ????????? \n Coming Soon!"
   },
   "1151282": {
    "menuId": 152,
    "written": "2026-11-30T01:39:07+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.11.29",
+   "body": ""
   },
   "1151509": {
    "menuId": 431,
@@ -833,7 +972,9 @@
     "start": "2026-11-30T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151509"
-   }
+   },
+   "subject": "월요일 ! !",
+   "body": "오늘은! 오후 9시 방송 입니다! \n 월요일 하루도 화잇팅!!! 그리구 \n 11월의 마지막날도 같이 보내요오👻 \n 미리 공지를 쓰구 자요… 흐업😴 \n 이따 다시 만나요 도리!!"
   },
   "1151516": {
    "menuId": 151,
@@ -847,7 +988,9 @@
     "start": "2026-11-30T09:51:02+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151516"
-   }
+   },
+   "subject": "며칯ㄹ일정",
+   "body": ""
   },
   "1151570": {
    "menuId": 130,
@@ -862,7 +1005,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151570"
-   }
+   },
+   "subject": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
+   "body": ""
   },
   "1151631": {
    "menuId": 152,
@@ -875,9 +1020,11 @@
     "title": "오늘은 휴방임미댜 !",
     "start": "2026-11-30T14:59:39+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151631"
-   }
+   },
+   "subject": "오늘은 휴방임미댜 !",
+   "body": ""
   },
   "1151651": {
    "menuId": 253,
@@ -891,7 +1038,9 @@
     "start": "2026-11-30T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151651"
-   }
+   },
+   "subject": "오늘 방송",
+   "body": "오늘은!! 4시 30분에 켜서 같이 커버곡 공개할게요오!! \n 6시에는 저번에 말했던 더빙 합방이 있어요!! \n 재밌게 봐주셨으면 좋겠습니댜😆 \n 조금있다가 봐요오!"
   },
   "1151666": {
    "menuId": 252,
@@ -905,7 +1054,9 @@
     "start": "2026-11-30T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151666"
-   }
+   },
+   "subject": "마마재3챕터 4시30분에옵니다",
+   "body": "오늘 마마재 이어서 3챕터 갑니다~!!! \n 생활패턴을 좀 고쳐야하는데 큰일이네여 \n 지금 밥하고 있어서 맛있게 묵고 좀 이따 뵙겠습니다잉 \n 뭉밍망몽"
   },
   "1151698": {
    "menuId": 429,
@@ -919,7 +1070,9 @@
     "start": "2026-11-30T17:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151698"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "5:00 에 만냐요 \n 곧 보쟈구 크크 🩷🐷"
   },
   "1151738": {
    "menuId": 250,
@@ -933,7 +1086,9 @@
     "start": "2026-11-30T18:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151738"
-   }
+   },
+   "subject": "오느른부키요 급히합류한더빙",
+   "body": "오늘은 6시에 뿌키가 \n 더빙겜해요 \n 리코랑 김뿡님 장마군님 부키요 \n 더붘다크할때 급하게 연락항게 이거지롱요 \n 5시반쯤에 오께용잉ㅇㅇ"
   },
   "1151756": {
    "menuId": 430,
@@ -947,7 +1102,9 @@
     "start": "2026-11-30T17:07:13+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151756"
-   }
+   },
+   "subject": "휴......",
+   "body": "방이에요 \n 🥺 \n 벌써 11월의 마지막날이라니... \n 이따가 스페로 만나쟈아아아 \n 시간은 X에서 알려주께 \n 이번주도 홧탱~~~~야‼️ \n 🫶🏻🫶🏻🫶🏻"
   },
   "1151742": {
    "menuId": 130,
@@ -962,7 +1119,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
-   }
+   },
+   "subject": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
+   "body": "안녕하세요. 스텔라이브입니다. \n 아야츠노 유니의 롯데칠성음료 밀키스 제품과의 콜라보레이션과 관련하여 안내드립니다. \n 지난 6월 X에 업로드된 게시물에 대해 롯데칠성음료로부터 해당 게시물의 내용이 제품 브랜드의 방향성과 부합하지 않아 브랜드 이미지를 훼손할 우려가 있다는 점과 사전에 협의되지 않은 상표 사용에 대한 문제 제기 및 게시물 삭제 요청을 받은 바 있습니다. \n 이에 따라 해당 게시물에 대한 삭제 조치가 이루어졌음을 알려드립니다. \n 롯데칠성음료 및 팬 여러분께 심려를 끼쳐 드린 점에 대해 사과드립니다. \n 스텔라이브는 앞으로도 관련 법령을 준수하고 타인의 권리를 존중하며 보호하는 데 소홀함이 없도록 하겠습니다. \n 감사합니다."
   },
   "1151763": {
    "menuId": 134,
@@ -976,7 +1135,9 @@
     "start": "2026-11-30T17:12:52+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151763"
-   }
+   },
+   "subject": "오늘 방송 공지",
+   "body": ""
   },
   "1151761": {
    "menuId": 432,
@@ -989,15 +1150,19 @@
     "title": "휴방 · 단추추 ㅜㅠㅜㅜㅠㅜㅠㅜ 흐엉유ㅜㅠㅠ",
     "start": "2026-11-30T17:12:03+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151761"
-   }
+   },
+   "subject": "단추추 ㅜㅠㅜㅜㅠㅜㅠㅜ 흐엉유ㅜㅠㅠ",
+   "body": "오늘은 휴방이에요우... \n 월요일인데 열심히 보내구 내일 봐요오!! \n 💛💛💛"
   },
   "1151805": {
    "menuId": 152,
    "written": "2026-11-30T17:42:07+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "🥨타비 방송 규칙 공지🥨",
+   "body": ""
   },
   "1151816": {
    "menuId": 130,
@@ -1012,7 +1177,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816"
-   }
+   },
+   "subject": "소속 아티스트 권익 보호 및 법적 대응 관련 안내",
+   "body": ""
   },
   "1151875": {
    "menuId": 251,
@@ -1026,7 +1193,9 @@
     "start": "2026-11-30T22:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151875"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 10시~10시반쯤 올 것 같아욧 \n 늦은 시간이지만 \n 잠깐이라두 오도록 할게요!! \n 좀 이따 봐용 쿠리미들~"
   },
   "1151980": {
    "menuId": 431,
@@ -1040,7 +1209,9 @@
     "start": "2026-11-30T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151980"
-   }
+   },
+   "subject": "+ 오늘 방송시간 ! !",
+   "body": "오후 9시 > 오후 9시반 입니다!! \n 바로 마무리할 일들이 있어서 공지드려요!! 미안해욥..!!🥲 \n 얼른 잘 끝내구서! 생방으로 올께요🔥 \n 이따 보아요 도리!!"
   },
   "1152191": {
    "menuId": 149,
@@ -1054,7 +1225,9 @@
     "start": "2026-11-30T23:13:39+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152191"
-   }
+   },
+   "subject": "오늘",
+   "body": ""
   },
   "1152597": {
    "menuId": 130,
@@ -1069,7 +1242,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
-   }
+   },
+   "subject": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
+   "body": "올겨울, 스텔라이브와 함께하는 따뜻한 크리스마스 파티! \n 다가오는 크리스마스를 맞이하여 스텔라이브와 픽시브가 함께 일러스트 공모전을 개최합니다! \n 이번 공모전에서는 대상 상금 100만 원을 비롯해 다양한 특별상과 상품이 마련되어 있으며, 참가자 전원에게 스페셜 디지털 화집을 제공합니다. \n 공모 기간 \n 2026년 12월 1일 ~ 12월 31일 \n 공모전 상세 안내 \n [ https://www.pixiv.net/contest/stellivexmas2026 ] \n 모집 테마 및 시상 내역, 참여 방법 등 자세한 내용은 픽시브 공모전 페이지를 통해 확인해 주세요. \n 누구나 참여할 수 있는 공모전으로, 부담 없이 즐기실 수 있는 스페셜 부문도 마련되어 있으니 파스텔 여러분의 많은 관심과 참여 부탁드립니다!"
   },
   "1152618": {
    "menuId": 130,
@@ -1084,7 +1259,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152618"
-   }
+   },
+   "subject": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
+   "body": "안녕하세요, 파스텔 여러분! \n 어느새 추운 겨울이 찾아오고, 설레는 크리스마스가 다가오고 있습니다.✨ \n 스텔라들과 크리스마스를 만끽할 수 있도록 준비한 \n <Our Little Christmas> 크리스마스 기념 한정 굿즈 판매가 시작되었습니다! 🎁 \n [판매 페이지] \n 스텔라이브 스토어 페이지 바로가기 \n [판매 상품] \n 2026 Our Little Christmas 오너먼트 아크릴 키링 \n 2026 Our Little Christmas 담요 \n 2026 Our Little Christmas 씰 스티커 \n 2026 Our Little Christmas 프래그런스 태그 \n 2026 Our Little Christmas 수면 양말 \n 2026 Our Little Christmas 캔뱃지 \n 2026 Our Little Christmas 아크릴 캔뱃지 스탠드 \n 2026 Our Little Christmas 머그&플레이트 세트 \n 2026 Our Little Christmas 팝업 카드 \n [판매 일정] \n 2026년 12월 1일 (화) 12시 정오부터 2027년 1월 1일 (금) 23시 59분까지 \n [예상 배송 일정] \n 2027년 4월 중으로 순차 출고 예정 \n [멤버십 무료 배송 혜택 안내] \n <파스텔 7기> 멤버십 가입자 대상 무료 배송 혜택이 제공됩니다. \n 파스텔 여러분의 많은 관심 부탁드립니다! \n 감사합니다🎄"
   },
   "1152668": {
    "menuId": 430,
@@ -1098,7 +1275,9 @@
     "start": "2026-12-01T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152668"
-   }
+   },
+   "subject": "12월이당~~~~>.<",
+   "body": "오늘 방송은요오오 \n 4:00에 오겟습니다아아 \n 이따 보쟈아아 \n 😝🥰🧡"
   },
   "1152698": {
    "menuId": 432,
@@ -1112,7 +1291,9 @@
     "start": "2026-12-01T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152698"
-   }
+   },
+   "subject": "오늘!!",
+   "body": "4시 30분에 오께용 \n 좀 이따 봐요오😚💛"
   },
   "1152725": {
    "menuId": 253,
@@ -1125,15 +1306,19 @@
     "title": "오늘 휴방!!",
     "start": "2026-12-01T15:17:08+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152725"
-   }
+   },
+   "subject": "오늘 휴방!!",
+   "body": "리코는 오늘 휴방입니다!! \n 푸우욱 쉬구우 내일만나요옹 \n 아 참고로 내일은 저녁방송일거에요 \n 오전에 일정이 있어서!! 🥺 \n 내일 만나요올💚 \n 치코 맛있는것도 많이 챙겨머거"
   },
   "1152728": {
    "menuId": 134,
    "written": "2026-12-01T15:21:27+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "아르냥이만 봐",
+   "body": ""
   },
   "1152748": {
    "menuId": 130,
@@ -1148,13 +1333,17 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748"
-   }
+   },
+   "subject": "<STELLA MODE:ON> 굿즈 실물 사진 공개!",
+   "body": "파스텔 여러분, 안녕하세요! \n 여러 가지 색감의 축제가 열렸던 가을을 지나, 벌써 겨울이 찾아왔네요. \n 스텔라이브와 파스텔들의 열기로 가득했던 <STELLA MODE:ON>의 추억, 기억하고 계신가요? 💫 \n 현장에 오지 못한 파스텔 여러분을 위해, <STELLA MODE:ON> 굿즈의 실물 사진 을 공개합니다! \n <2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 판매는 12월 3일 목요일 자정까지! \n 팝업스토어에서 함께한 추억을 굿즈와 함께 오래 간직해 보세요 ✨ \n STELLA MODE:ON 온라인 스토어 운영 안내 \n [판매 페이지] \n 스텔라이브 공식 팬딩 스토어 페이지 \n ※ 온라인 스토어 판매 품목은 위 판매 페이지에서 확인 가능합니다. \n ※ 온라인 스토어 구매 시, 별도의 구매 특전은 제공되지 않습니다. \n [판매 일정] \n 2026년 11월 3일 (화) 12시부터 \n 2026년 12월 3일 (목) 23시 59분까지 \n 추가로 궁금하신 사항은 팬딩 고객센터로 문의해 주세요. \n ※ 팬딩 앱 > 마이 > 고객 지원 > 고객센터 (앱/웹 동일) \n 파스텔 여러분의 많은 관심 부탁드립니다! \n 감사합니다. \n #스텔라이브 #굿즈"
   },
   "1152766": {
    "menuId": 152,
    "written": "2026-12-01T16:22:06+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "안녕하세여 따비입미다 !!",
+   "body": ""
   },
   "1152761": {
    "menuId": 382,
@@ -1167,9 +1356,11 @@
     "title": "12월 1일 휴방 일정",
     "start": "2026-12-01T16:16:53+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152761"
-   }
+   },
+   "subject": "12월 1일 휴방 일정",
+   "body": "컨디션 문제로 쉬어갑니다용... \n 11월의 마지막을 같이 못 놀아서 아쉬운데 12월의 시작 까지 같이 못 있어줘서 미안해요 \n 피로가 좀 누적이 되었는지 자꾸 텐션이 떨어지네요 \n 오늘 하루 푹 쉬고 내일 찾아오도록 하겠습니다!"
   },
   "1152864": {
    "menuId": 251,
@@ -1183,13 +1374,17 @@
     "start": "2026-12-01T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152864"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 9시에 와요! \n 열씨미 회의 즁 히히~ \n 좀 이따 봐요 쿠리미들!!"
   },
   "1152855": {
    "menuId": 253,
    "written": "2026-12-01T17:31:06+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "치코야",
+   "body": "바보"
   },
   "1152806": {
    "menuId": 149,
@@ -1203,7 +1398,9 @@
     "start": "2026-12-01T16:58:02+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152806"
-   }
+   },
+   "subject": "오느릉요",
+   "body": ""
   },
   "1152884": {
    "menuId": 151,
@@ -1217,7 +1414,9 @@
     "start": "2026-12-01T18:01:36+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884"
-   }
+   },
+   "subject": "오누ㅜㅇ는",
+   "body": ""
   },
   "1152927": {
    "menuId": 250,
@@ -1230,9 +1429,11 @@
     "title": "휴 방 공 지!",
     "start": "2026-12-01T18:52:00+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152927"
-   }
+   },
+   "subject": "휴 방 공 지!",
+   "body": "오늘은 예정댜로 휴방임니다아아ㅏ \n 벌써 7시가 다 되어가는구만 \n 푹 쉬구 만나요"
   },
   "1153001": {
    "menuId": 431,
@@ -1246,7 +1447,9 @@
     "start": "2026-12-01T23:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153001"
-   }
+   },
+   "subject": "화요일은 . . ! !",
+   "body": "어제 말씀드린대루🥲 \n 오늘은 할일+요리부 정리하는 날..!! 휴방입니다 \n 대신! 조금 이따 \n 11시에 스페로 만나요!!👻 \n 저녁 잘 보내구 도리!! X에서 만나요💌"
   },
   "1153119": {
    "menuId": 429,
@@ -1259,9 +1462,11 @@
     "title": "너무나 늦은 휴방 공지 .....!!!",
     "start": "2026-12-01T22:05:53+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153119"
-   }
+   },
+   "subject": "너무나 늦은 휴방 공지 .....!!!",
+   "body": "오눌 하루 넘 바뿌게 시작해서 휴방 공지가 너무나 늦었오요 .... 😳 😱 \n 남은 하루 잘 쉬구 내일 보아요 🩷"
   },
   "1153635": {
    "menuId": 130,
@@ -1276,13 +1481,17 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153635"
-   }
+   },
+   "subject": "카카오 이모티콘 '강지는 오늘도 땡깡지' 판매 종료 안내",
+   "body": "안녕하세요, 강도단 여러분! \n 현재 카카오 이모티콘에서 판매 중인 ‘강지는 오늘도 땡강지!’ 이모티콘의 판매가 \n 12월 3일 00시부로 종료될 예정입니다. \n 이모티콘을 개별 구매하신 분들께서는 판매 종료 이후에도 기존과 동일하게 사용하실 수 있으나, \n 이모티콘 플러스를 통해 이용 중이신 분들께서는 판매 종료 이후 사용이 불가한 점 안내드립니다. \n 구매를 희망하시는 분들께서는 판매 종료 일정을 참고해 주시기 바랍니다. \n 그동안 많은 관심과 사랑을 보내주신 강도단 여러분께 감사드립니다! \n ▶ 이모티콘 구매 링크 \n https://e.kakao.com/t/stubborn-gangji?t_obj=search"
   },
   "1153648": {
    "menuId": 382,
    "written": "2026-12-02T12:52:08+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "게임이 하고싶당...",
+   "body": "혹시 지금 켜서 게임 좀 해도 될까용... \n 헤헤 \n 시간이 너무 이른 시간인거 같아서 눈치 보는 중..."
   },
   "1153703": {
    "menuId": 430,
@@ -1296,7 +1505,9 @@
     "start": "2026-12-02T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153703"
-   }
+   },
+   "subject": "랑이 오늘의 방송",
+   "body": "4 \n 시 \n 에 \n 올 \n 겡 \n 요 \n ! \n 이 \n 따 \n 보 \n 쟈 \n > \n ㅁ \n < \n 🧡"
   },
   "1153699": {
    "menuId": 432,
@@ -1310,13 +1521,17 @@
     "start": "2026-12-02T17:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153699"
-   }
+   },
+   "subject": "오늘!!",
+   "body": "5시에 올께요오!! \n 좀 이따 봐요오><"
   },
   "1153698": {
    "menuId": 152,
    "written": "2026-12-02T14:45:38+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "하잉 땁2임미댜",
+   "body": ""
   },
   "1153690": {
    "menuId": 429,
@@ -1330,7 +1545,9 @@
     "start": "2026-12-02T15:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153690"
-   }
+   },
+   "subject": "오늘 방송운 !!!!",
+   "body": "3:30 에 봅시댜 !!! 🩷 \n 재밌게 놀아부쟈요 🔥"
   },
   "1153668": {
    "menuId": 134,
@@ -1344,7 +1561,9 @@
     "start": "2026-12-02T13:41:26+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668"
-   }
+   },
+   "subject": "오늘 유니유니는 ~~",
+   "body": ""
   },
   "1153714": {
    "menuId": 252,
@@ -1358,7 +1577,9 @@
     "start": "2026-12-02T17:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153714"
-   }
+   },
+   "subject": "오늘은 5시30분~!!!",
+   "body": "안뇽 나나예용 \n 오늘은 5시 30분에 옵니다~!! \n 오늘은 마마재가 아니라~!! \n 넥서스 아니마라고 호요버스 신작 베타테스트권을 받아서 한번 찍먹해보려구요 \n 어떤 느낌이려나 싶어서? ㅋㅋㅋㅋㅋㅋㅋㅋㅋ \n 같이 한번 찍먹해봅시다 \n 좀이따보아용용"
   },
   "1153769": {
    "menuId": 250,
@@ -1372,7 +1593,9 @@
     "start": "2026-12-03T17:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153769"
-   }
+   },
+   "subject": "오늘 부끼렁 놀자",
+   "body": "5시에 오께~!!! \n 날짜를 착각해서 일정이 오늘인쥴알앗는데 3일이엇서요 \n 더롱다크할래. \n 쩨발. \n 이따보자"
   },
   "1153802": {
    "menuId": 149,
@@ -1386,7 +1609,9 @@
     "start": "2026-12-02T16:54:34+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153802"
-   }
+   },
+   "subject": "오늘 고대하덩 합방",
+   "body": ""
   },
   "1153821": {
    "menuId": 382,
@@ -1400,7 +1625,9 @@
     "start": "2026-12-02T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153821"
-   }
+   },
+   "subject": "12월 2일 방송 일정!",
+   "body": "오늘은 뭔가 테라리아를 해보고싶은 날이에요 \n 갑자기 유튜브가 나에게 추천을 해 줘 버렸어... \n 방송은 오후 7시 부터 시작하겠습니다! \n 이따보아요옹"
   },
   "1153818": {
    "menuId": 151,
@@ -1414,7 +1641,9 @@
     "start": "2026-12-02T17:16:37+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153818"
-   }
+   },
+   "subject": "오누은",
+   "body": ""
   },
   "1153808": {
    "menuId": 431,
@@ -1427,9 +1656,11 @@
     "title": "휴방 · 수요일은 . . ! !",
     "start": "2026-12-02T17:06:07+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153808"
-   }
+   },
+   "subject": "수요일은 . . ! !",
+   "body": "휴방날! 입니다아🥹 \n 오늘 회사 일정도 잘 마치구 \n 밥도 든든히 먹고 \n 계단도 오르내리구…..😮 \n 목요일에 만나러 돌아올께요 도리!! \n 추우니까! 도리도 이동할때 따뜻하게 \n 감기조심이에요!!! 💗🔥"
   },
   "1153986": {
    "menuId": 253,
@@ -1443,19 +1674,25 @@
     "start": "2026-12-02T19:40:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153986"
-   }
+   },
+   "subject": "오늘 방송 공지 드디어",
+   "body": "저희 7시 40분에 만날까요? \n 야하~ \n 근데 방송 길게 못할것 같아서 \n 언넝 보러와야해요!! \n 좀따봐요옹!"
   },
   "1154576": {
    "menuId": 152,
    "written": "2026-12-03T01:50:03+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "지굼 따비 X계정 안보이는다는",
+   "body": ""
   },
   "1154498": {
    "menuId": 152,
    "written": "2026-12-03T01:12:44+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.12.02",
+   "body": ""
   },
   "1154827": {
    "menuId": 130,
@@ -1470,7 +1707,9 @@
     "minutes": null,
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827"
-   }
+   },
+   "subject": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 예약 판매 마감 임박 안내",
+   "body": "파스텔 여러분, 안녕하세요! \n 스텔라이브와 파스텔 여러분의 열기로 가득했던 <STELLA MODE:ON> 팝업스토어의 굿즈 온라인 판매가 오늘 종료됩니다. \n 아직 구매하지 못하신 파스텔 여러분께서는 판매 종료 전 아래 페이지를 확인해 주세요! \n STELLA MODE:ON 온라인 스토어 운영 안내 \n [판매 페이지] \n 스텔라이브 공식 팬딩 스토어 페이지 \n ※ 온라인 스토어 판매 품목은 판매 페이지에서 확인하실 수 있습니다. \n ※ 온라인 스토어 구매 시 별도의 구매 특전은 제공되지 않습니다. \n [판매 일정] \n 2026년 11월 3일(화) 12시부터 \n 2026년 12월 3일(목) 23시 59분까지 \n 추가로 궁금하신 사항은 팬딩 고객센터로 문의해 주세요. \n ※ 팬딩 앱 > 마이 > 고객 지원 > 고객센터 (앱/웹 동일) \n STELLA MODE:ON에 보내주신 관심과 사랑에 감사드립니다."
   },
   "1154854": {
    "menuId": 432,
@@ -1483,9 +1722,11 @@
     "title": "휴방 · ㅜㅡㅠ 오늘 ㅠㅠㅠㅠ",
     "start": "2026-12-03T15:01:54+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154854"
-   }
+   },
+   "subject": "ㅜㅡㅠ 오늘 ㅠㅠㅠㅠ",
+   "body": "오늘은 휴방이에요오 \n 잘 보내구 내일 봐요오🥺💛💛"
   },
   "1154836": {
    "menuId": 250,
@@ -1498,9 +1739,11 @@
     "title": "휴방 · 공 지 방 휴",
     "start": "2026-12-03T14:28:43+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154836"
-   }
+   },
+   "subject": "공 지 방 휴",
+   "body": "일정이 있어서 휴방! \n 오늘 하루도 힘내구 \n 남은 금토일 재밌게 보내자 \n 피고내주겐네~~~ \n 마싯는거 먹어 내 밥풀"
   },
   "1154835": {
    "menuId": 252,
@@ -1514,13 +1757,17 @@
     "start": "2026-12-03T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154835"
-   }
+   },
+   "subject": "4시에 옵니댜아앙",
+   "body": "밥묵고~ \n 디져트 묵고~ \n 갈게영 \n 오늘은 마마재 고대로 갑니댜 \n 재밌겠다 기다렸다구 후후 \n 좀 이따 봐용🥰🥰"
   },
   "1154832": {
    "menuId": 152,
    "written": "2026-12-03T14:21:41+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "하잉하잉용",
+   "body": ""
   },
   "1154829": {
    "menuId": 429,
@@ -1534,13 +1781,17 @@
     "start": "2026-12-03T15:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154829"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "3:30 에 만나쟈요 🩷 \n 부부마마ㅏ아아 🐷"
   },
   "1154860": {
    "menuId": 152,
    "written": "2026-12-03T15:20:52+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "따비는 지굼",
+   "body": ""
   },
   "1154873": {
    "menuId": 134,
@@ -1554,7 +1805,9 @@
     "start": "2026-12-03T15:58:35+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873"
-   }
+   },
+   "subject": "오늘 방송은 ~~~~~><",
+   "body": ""
   },
   "1154898": {
    "menuId": 431,
@@ -1568,7 +1821,9 @@
     "start": "2026-12-03T21:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154898"
-   }
+   },
+   "subject": "목요일 ! !",
+   "body": "하요링!! 오늘의 방송은 \n 오후 9:30 입니다!! \n 회사일정 잘 마치구서 올께요 도리이!!! \n 우리 이따가 생방에서 만나요!!👻🎈"
   },
   "1154939": {
    "menuId": 253,
@@ -1582,13 +1837,17 @@
     "start": "2026-12-03T17:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154939"
-   }
+   },
+   "subject": "밥 드디어 먹었다!!",
+   "body": "5시 30분에 만날까요옹?"
   },
   "1154974": {
    "menuId": 149,
    "written": "2026-12-03T17:50:00+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "방청소 끝났따",
+   "body": ""
   },
   "1154994": {
    "menuId": 382,
@@ -1602,46 +1861,49 @@
     "start": "2026-12-03T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154994"
-   }
+   },
+   "subject": "12월 3일 방송 일정!",
+   "body": "7시에 오도록 하겠습니다 \n 으으 너무 피곤해서 조금만 자다 올래요... 켁!"
   },
   "1155307": {
    "menuId": 152,
    "written": "2026-12-03T22:17:04+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.12.03",
+   "body": ""
   },
   "1155560": {
    "menuId": 253,
    "written": "2026-12-04T00:53:50+09:00",
    "readable": true,
-   "record": null
+   "record": null,
+   "subject": "저녁밥",
+   "body": "갈치조림 ㅎㅎㅎㅎㅎㅎ \n 이거봐 내가 유일하게 먹을수있는 생선음식중 하나라고"
   },
   "1155555": {
    "menuId": 430,
    "written": "2026-12-04T00:43:10+09:00",
    "readable": true,
-   "record": {
-    "kind": "notice",
-    "official": false,
-    "name": "코가네 랑",
-    "title": "휴방 · 바보랑이",
-    "start": "2026-12-04T00:43:10+09:00",
-    "minutes": null,
-    "category": "방송 취소",
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155555"
-   }
+   "record": null,
+   "subject": "바보랑이",
+   "body": "오느른 휴방입니댜!!!! \n 이따가 저나걸고야 >ㅁ<//♡ \n 호치들 오늘도 좋은하루 보내🫶🏻 \n 를 올릴 예정이었어요... \n 사실은 올린줄 알았어요... \n 근데 스페하다가 쓰기만 하고 \n 올리지 않았다는 사실을 \n 알아버렸어요....... \n 오늘 랑이를 기다린 호치..... \n 미안합니다......ㅜㅜ \n 사죄의.................. \n (내일 방송에 이어서) \n + \n 금요일 방송은 있습니닷!!!! \n 목요일이 휴방이였어요오오오........."
   },
   "1155773": {
    "menuId": 134,
    "written": "2026-12-04T12:18:36+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "공쥐쥐",
+   "body": ""
   },
   "1155820": {
    "menuId": 152,
    "written": "2026-12-04T14:13:05+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "안녕하시고",
+   "body": ""
   },
   "1155818": {
    "menuId": 430,
@@ -1655,7 +1917,9 @@
     "start": "2026-12-04T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155818"
-   }
+   },
+   "subject": "금요일입니댯~!",
+   "body": "4:00 \n 에 만나쟈 호치야🧡 \n 랑이는 밥먹어야지이이이이이이 \n 후후후 \n 호치도 맛난 점심 먹었기를!!!!!!"
   },
   "1155834": {
    "menuId": 251,
@@ -1669,7 +1933,9 @@
     "start": "2026-12-04T20:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155834"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오늘은 오후 8시에 왈츠앤잼 이라는 \n 게임의 광고를 진행하게 되었습니다!! \n 귀여운 느낌의 게임이라 두근두근 하는 마음으로 \n 와보도록 할게요 ㅎ.ㅎ \n 우리 오후 8시쯤에 봐요 쿠리미들!!!"
   },
   "1155832": {
    "menuId": 252,
@@ -1683,7 +1949,9 @@
     "start": "2026-12-04T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155832"
-   }
+   },
+   "subject": "4시에 옼개용용",
+   "body": "지금 나나는 목욕물에 퐁당 빠져있어요 \n 왜 목욕물은 식는걸까 식지마라 목욕물 \n 좀 이따봅시다 오늘도 마마재예용"
   },
   "1155848": {
    "menuId": 432,
@@ -1697,7 +1965,9 @@
     "start": "2026-12-04T16:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155848"
-   }
+   },
+   "subject": "오늘!!",
+   "body": "4시 30분에 올께요오!! \n 좀 이따 봐요오-!!"
   },
   "1155896": {
    "menuId": 253,
@@ -1711,7 +1981,9 @@
     "start": "2026-12-04T17:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155896"
-   }
+   },
+   "subject": "오늘 방송",
+   "body": "5시에 킬게용"
   },
   "1155893": {
    "menuId": 429,
@@ -1724,9 +1996,11 @@
     "title": "휴방 공지 !!!!!",
     "start": "2026-12-04T16:20:23+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155893"
-   }
+   },
+   "subject": "휴방 공지 !!!!!",
+   "body": "오늘은 휴방입니당 !! 🫧🐷 \n 👻 다 주거따"
   },
   "1155891": {
    "menuId": 150,
@@ -1740,7 +2014,9 @@
     "start": "2026-12-04T16:20:16+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155891"
-   }
+   },
+   "subject": "방송공지",
+   "body": ""
   },
   "1155927": {
    "menuId": 250,
@@ -1754,13 +2030,17 @@
     "start": "2026-12-04T18:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155927"
-   }
+   },
+   "subject": "오늘방송",
+   "body": "6시입니쟈아!!!!! \n 이따보자 이나리야"
   },
   "1155981": {
    "menuId": 149,
    "written": "2026-12-04T17:51:32+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "히나 용양 중",
+   "body": ""
   },
   "1155974": {
    "menuId": 382,
@@ -1774,13 +2054,17 @@
     "start": "2026-12-04T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155974"
-   }
+   },
+   "subject": "12월 4일 방송 일정!",
+   "body": "오늘은 많이 늦습니당... \n 오후 9시쯤 되어서 켤 수 있을 것 같아요!! \n 크아악 힘내봅시다아앗"
   },
   "1156013": {
    "menuId": 151,
    "written": "2026-12-04T18:50:01+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "오어ㅜㄴ능",
+   "body": ""
   },
   "1155997": {
    "menuId": 431,
@@ -1794,19 +2078,25 @@
     "start": "2026-12-04T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155997"
-   }
+   },
+   "subject": "금요일 ! !",
+   "body": "오느른 어제 말씀드렷던 \n 오후 9시 방송 이에요 ! ! 👻 \n 이따 저녁밥을 먹구 돌아올께요 도리 \n 일하다 템포수면(?)을 해서 \n 멍할 수 있어요 도리이 \n 맛저 맛잇게 먹구 바요 ! 🦉✨"
   },
   "1156413": {
    "menuId": 152,
    "written": "2026-12-05T00:58:46+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.12.04",
+   "body": ""
   },
   "1156769": {
    "menuId": 149,
    "written": "2026-12-05T13:33:48+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "[히튜브 모집공고] 썸네일 / 쇼츠 / PV / 컨텐츠 담당자 9함",
+   "body": ""
   },
   "1156806": {
    "menuId": 382,
@@ -1820,7 +2110,9 @@
     "start": "2026-12-05T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156806"
-   }
+   },
+   "subject": "12월 5일 방송 일정!",
+   "body": "테라리아가 하고싶다!! \n 오늘의 방송은 오후 4시부터 시작합니다~ \n 후야는 새로운 지역을 탐험할 수 있을 것인가...!"
   },
   "1156803": {
    "menuId": 429,
@@ -1834,7 +2126,9 @@
     "start": "2026-12-05T15:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156803"
-   }
+   },
+   "subject": "오눌 방송 !!!!",
+   "body": "3:30 에 만냐요 ! \n ㅎ.ㅎ.ㅎ.ㅎ 🩷🫧"
   },
   "1156793": {
    "menuId": 150,
@@ -1848,7 +2142,9 @@
     "start": "2026-12-05T14:06:11+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156793"
-   }
+   },
+   "subject": "오늘 내일",
+   "body": ""
   },
   "1156778": {
    "menuId": 432,
@@ -1862,7 +2158,9 @@
     "start": "2026-12-05T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156778"
-   }
+   },
+   "subject": "오늘!!",
+   "body": "7시에 올께요오~~ \n 조금 이따 봐요오!!"
   },
   "1156855": {
    "menuId": 251,
@@ -1876,13 +2174,17 @@
     "start": "2026-12-05T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156855"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 7시쯤에 옵니다!! \n 놀랍게도 롤체가 아닌 리썰 컴퍼니를 \n 하러 오게되었슙니다! \n 오늘은 타비선배, 부키, 랑이랑 같이 \n 돈벌러 가볼게용~ \n 좀 이따 봐요 쿠리미들!"
   },
   "1156854": {
    "menuId": 152,
    "written": "2026-12-05T15:03:46+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "그래 타비님이시다",
+   "body": ""
   },
   "1156852": {
    "menuId": 250,
@@ -1896,7 +2198,9 @@
     "start": "2026-12-05T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156852"
-   }
+   },
+   "subject": "머야카페앱 ui바겻다머임 오늘은여",
+   "body": "마니 밀릴 줄 알았는데 리썰을 오늘 하게대써요!?!?!? \n 멤버는 땁 린 랑 붘 임미다! \n 7시에 해서 부끼는 6시쯤에 올게요오 \n 이따보쟈 나리씨 ㅡ \n 누굴 괴롭힐까 크크"
   },
   "1156844": {
    "menuId": 252,
@@ -1910,7 +2214,9 @@
     "start": "2026-12-05T17:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156844"
-   }
+   },
+   "subject": "안뇽 오늘은 5시 나나앙",
+   "body": "안뇽 나나에용 \n 오늘은 5시에 와욧 \n 오늘은 마마재가 아니라!!! \n 공포진단 게임 한번 해볼거에용 \n 그냥 단순히 공포게임이 싫거든요 근데 뭐랄까 \n 내가 뭘 무서워하는지 잘 알고 있으면 멋있을 것 같아서 예 그냥 한번 해보겠습니다 \n 좀있다봬용"
   },
   "1156874": {
    "menuId": 429,
@@ -1924,7 +2230,9 @@
     "start": "2026-12-05T15:27:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156874"
-   }
+   },
+   "subject": "오늘 방숭 공지 !!!!!",
+   "body": "컴퓨터에 갑자기 문제가 생겨서 \n 해결하고 와야할 것 같아요오 !!! 😱 \n 최대한 빨리 해결하고 오겠숩니댜 ... \n 쪼꼼만 기다려죠요 😳"
   },
   "1156865": {
    "menuId": 430,
@@ -1938,7 +2246,9 @@
     "start": "2026-12-05T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156865"
-   }
+   },
+   "subject": "오눌 합방이떠용!!!!",
+   "body": "오늘 7시에 리썰컴퍼니!!!!! \n 타비선배, 부키선배, 린선배와 함께합니닷 \n 우하하하하하하하 \n 사실 첨하는거라 마니 긴장되지만 \n 넘 재밌을거가타 >ㅁ<~~ \n 랑이는 6시에 오께요 \n 빨리 올 수 있으면 더 일찍 오께!!!!!!!!!! \n 이따보쟈 호치야 \n 🐯🧡🐻"
   },
   "1156911": {
    "menuId": 253,
@@ -1951,21 +2261,27 @@
     "title": "휴방 · 오제 열심히 노래불럿으니까",
     "start": "2026-12-05T16:08:31+09:00",
     "minutes": null,
-    "category": "방송 취소",
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156911"
-   }
+   },
+   "subject": "오제 열심히 노래불럿으니까",
+   "body": "오늘 휴방하께요오오 😘💚 \n 잘 쉬고 또 만나요오오오 \n 푸우욱 쉬었으면 좋겠어요옹 \n 리코는 오늘 말 안하고 가만히 밥이나 먹어야지 헤헤헿헤"
   },
   "1156997": {
    "menuId": 149,
    "written": "2026-12-05T17:06:44+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "여",
+   "body": ""
   },
   "1157063": {
    "menuId": 151,
    "written": "2026-12-05T18:22:56+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "어느느는",
+   "body": ""
   },
   "1157060": {
    "menuId": 431,
@@ -1979,25 +2295,33 @@
     "start": "2026-12-05T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157060"
-   }
+   },
+   "subject": "토요일 ! !",
+   "body": "오늘은!!! 오후 9시 방송 입니다!! \n 할일도 하고.. 밥 먹구.. \n 청소도 하구…. \n 도리 만나러 올께요!!!🦉💗 \n 여러분 모두 저녁무! 마이무!!"
   },
   "1157467": {
    "menuId": 134,
    "written": "2026-12-06T00:05:42+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "유니모닝 공쥐 임니다 !!",
+   "body": ""
   },
   "1157568": {
    "menuId": 152,
    "written": "2026-12-06T01:18:40+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "2026.12.05",
+   "body": ""
   },
   "1157896": {
    "menuId": 152,
    "written": "2026-12-06T13:47:55+09:00",
    "readable": false,
-   "record": null
+   "record": null,
+   "subject": "땁입미댜",
+   "body": ""
   },
   "1157964": {
    "menuId": 431,
@@ -2011,7 +2335,9 @@
     "start": "2026-12-06T20:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157964"
-   }
+   },
+   "subject": "일요일 ! !",
+   "body": "오늘은!! \n 토아와 합방! ASMR이 있어요!!👻🪦 \n 시간은 오후 8:30~9:00사이 예정입니다!! \n (세팅에 따라 조금 달라질 수 있어서 \n 이따 다시 또 시간 공지 드리겟습니다!) \n 밤에 만나요 여러부운..💗!"
   },
   "1157952": {
    "menuId": 430,
@@ -2025,7 +2351,9 @@
     "start": "2026-12-06T18:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157952"
-   }
+   },
+   "subject": "오늘 방송이용",
+   "body": "&으앙 \n 밥머그니까.... 짱졸려... \n ㅋㅋ큐ㅠㅠㅠㅠ \n 열심히 잠깨는즁!!! \n 세수하고 양치하구...🫧 \n 오늘은 6시에 합빙이 이쪄요 \n 5시에 오께용!!!!!"
   },
   "1157946": {
    "menuId": 253,
@@ -2039,7 +2367,9 @@
     "start": "2026-12-06T16:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157946"
-   }
+   },
+   "subject": "오늘 방송",
+   "body": "4시에 키께요옹"
   },
   "1157938": {
    "menuId": 429,
@@ -2053,7 +2383,9 @@
     "start": "2026-12-06T20:30:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157938"
-   }
+   },
+   "subject": "토요리 asmr 합방 !!!",
+   "body": "오늘 오래 기다려주신 asmr 합방은 \n 8:30 - 9:00 사이가 될 것 같숩니댜 !!! \n 셋팅 상황에 따라 달라질 수 있어서 \n 한번 더 공지해드리께요 ! \n 이따보쟈 부마얌 🐷🫧"
   },
   "1157925": {
    "menuId": 432,
@@ -2067,7 +2399,9 @@
     "start": "2026-12-06T15:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157925"
-   }
+   },
+   "subject": "오늘!!!",
+   "body": "3시 반에 올께요오!! \n 짧게라도 인사하구 싶어용🥺"
   },
   "1158122": {
    "menuId": 252,
@@ -2081,7 +2415,9 @@
     "start": "2026-12-06T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158122"
-   }
+   },
+   "subject": "오늘은 노래가 좀 하고싶어요",
+   "body": "7시에 오겠숩니다 \n 그냥 노래 연습하고 싶어서 \n 오늘은 그걸루!!!"
   },
   "1158115": {
    "menuId": 250,
@@ -2095,7 +2431,9 @@
     "start": "2026-12-06T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158115"
-   }
+   },
+   "subject": "오늘은 쁘띠플래닛!!",
+   "body": "오늘은 7시에 쁘띠플래닛 광고가 있슴니다! \n with. 따비선배, 린! \n 부키는 6시쯤에 오께요 \n 드디어 버스탄다~!!!!! \n 야호 \n 쁘띠플래닛 레츠고 \n https://hoyo.link/U0mlPh1mP \n Petit Planet Official Website - Official Launch on December 4 \n Petit Planet Official Website - Official Launch on December 4\n hoyo.link"
   },
   "1158081": {
    "menuId": 251,
@@ -2109,7 +2447,9 @@
     "start": "2026-12-06T19:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158081"
-   }
+   },
+   "subject": "오늘 방송!",
+   "body": "오후 7시쯤에 옵니다! \n 오늘은 타비선배와 부키와 함께 \n 쁘띠플래닛 광고를 \n 진행할 예정입니다!! \n 따땃하게 힐링해보아요 우리~ \n 좀 이따 봐요 쿠리미들!!"
   }
  }
 }

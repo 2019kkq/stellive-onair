@@ -51,6 +51,7 @@ const UA =
   '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 const MAX_AGE_DAYS = 3; // 이 기간 안에 올라온 글만 새로 판정한다
+const RULE_VERSION = 2; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
 const MAX_BODY_PER_RUN = 20; // 요청 한 번에 본문을 확인하는 글 수 (카페 부담 제한)
 const MAX_RECORDS = 80; // data/daily.json 과 같은 상한
 const RETENTION_NOTICE_DAYS = 14;
@@ -61,10 +62,29 @@ const LIST_CONCURRENCY = 5;
 const BODY_CONCURRENCY = 5;
 const SOFT_DEADLINE_MS = 7000; // 이 시각을 넘으면 본문 조회를 그만둔다(함수 10초 제한 대비)
 
-const CANCEL_KEYWORDS = ['휴방', '결방', '방송없', '방송취소', '방송을취소', '쉬어갑니다', '쉬는날'];
-const PLAN_KEYWORDS = ['방송', '방숑', '방소', '방성', '방쥐', '방공', '라이브', '일정', '합방', '생방',
-  '오늘', '오눌', '오느', '오뉼', '오뉴', '오누', '오능',
-  '이따', '곧 ', '만나', '봅시다', '봐요', '올게', '올께', '옵니', '켤게', '켜요'];
+// ---- 판정 낱말. 띄어쓰기를 지운 글(flat)에서 찾는다. scripts/update_daily.py 와 같은 값.
+const CANCEL_WORDS = ['휴방', '휴뱅', '결방', '방송없', '방송을쉬', '방송쉼', '방송쉽', '쉬어갑니다', '쉬는날'];
+// 지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')은 오늘의 휴방이 아니다.
+const CANCEL_PAST_RE =
+  /(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)/g;
+// 다른 날로 범위를 좁힌 휴방('내일은 휴방')은 오늘의 취소가 아니다.
+const CANCEL_OTHER_DAY_RE =
+  /(?:어제|어저께|그저께|지난|저번|전날|내일|명일|모레|다음날)[^.\n!?]{0,12}(?:휴방|휴뱅|결방|방송없)/g;
+// '오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 글은 휴방 글이 아니다.
+const BROADCAST_ON_RE =
+  /(?:방송|방숑|방소|방성|생방|합방)(?:은|는|도|이|가)?(?:있|합니다|해요|할게|할께|하겠|킬|켤|켜|올)/g;
+const FUTURE_DAY_WORDS = ['내일', '명일', '모레', '어제', '지난', '저번', '다음날'];
+
+// 방송 예고임을 분명히 하는 말
+const BROADCAST_WORDS = ['방송', '방숑', '방숭', '방소', '방성', '방쥐', '방공', '합방', '생방', '라이브',
+  '스페', '치지직', '커버곡', '신의상'];
+// 곧 만나자는 말. 시각을 못 찾아도 예고로 볼 수 있는 표현이다.
+const FUTURE_CUES = ['와요', '와용', '와욧', '올게', '올께', '올거', '오께', '오겟', '오겠', '옵니',
+  '만나', '만날', '만납', '만냐', '보쟈', '보자', '봐요', '봐용', '봅시다', '뵙',
+  '켤게', '킬게', '켜요', '켜서', '켜야', '걸게', '걸께'];
+// 지난 방송을 되짚는 일기·후기 글. 앞으로 할 말이 없으면 예고로 넣지 않는다.
+const REVIEW_WORDS = ['다녀왔', '다녀와서', '다녀온', '끝났', '방송했', '방송을했', '봤어요', '봤다',
+  '재밌었', '재밋었', '수고했', '고생했', '잘봤', '어제'];
 const TODAY_KEYWORDS = ['오늘', '오눌', '오느', '오뉼', '오뉴', '오누', '오능', '방송공지', '방송일정', '일정'];
 
 const TAG_RE = /<[^>]+>/g;
@@ -192,7 +212,10 @@ function resolveDate(text, refMs) {
     return { day: found, pinned: true };
   }
   if (text.includes('모레')) return { day: dayFromIndex(kstDayIndex(refMs) + 2), pinned: true };
-  if (text.includes('내일') || text.includes('명일')) return { day: dayFromIndex(kstDayIndex(refMs) + 1), pinned: true };
+  // '명일방주'(게임 이름)는 내일이 아니다.
+  if (text.includes('내일') || (text.includes('명일') && !text.includes('명일방주'))) {
+    return { day: dayFromIndex(kstDayIndex(refMs) + 1), pinned: true };
+  }
   return { day: dayFromIndex(kstDayIndex(refMs)), pinned: false };
 }
 
@@ -253,14 +276,31 @@ function resolveStart(text, refMs) {
 
 // ---------------------------------------------------------------- 분류
 function isCancel(text) {
-  const flat = text.replace(/ /g, '');
-  if (CANCEL_KEYWORDS.some((kw) => flat.includes(kw))) return true;
-  return flat.includes('방송') && (flat.includes('취소') || flat.includes('연기'));
+  const flat = String(text || '').replace(/ /g, '');
+  const scoped = flat.replace(CANCEL_OTHER_DAY_RE, ' ').replace(CANCEL_PAST_RE, ' ');
+  if (CANCEL_WORDS.some((kw) => scoped.includes(kw))) return true;
+  return scoped.includes('방송') && (scoped.includes('취소') || scoped.includes('연기'));
 }
 
-function looksLikePlan(text) {
-  const flat = text.replace(/ /g, '');
-  return PLAN_KEYWORDS.some((kw) => flat.includes(kw.replace(/ /g, '')));
+/** '오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 말이 있는지(내일·어제 방송은 뺀다). */
+function announcesBroadcast(text) {
+  const flat = String(text || '').replace(/ /g, '');
+  for (const match of flat.matchAll(BROADCAST_ON_RE)) {
+    const before = flat.slice(Math.max(0, match.index - 8), match.index);
+    if (FUTURE_DAY_WORDS.some((word) => before.includes(word))) continue;
+    return true;
+  }
+  return false;
+}
+
+function hasWord(text, words) {
+  const flat = String(text || '').replace(/ /g, '');
+  return words.some((word) => flat.includes(word));
+}
+
+/** 지난 방송을 되짚는 일기·후기 글인지. */
+function looksLikeReview(text) {
+  return hasWord(text, REVIEW_WORDS);
 }
 
 function nameInText(text, members) {
@@ -305,7 +345,7 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
       title: subject,
       start: kstIso(writtenMs),
       minutes: null,
-      category: isCancel(text) ? '방송 취소' : '일반',
+      category: isCancel(text) ? '휴방' : '일반',
       url,
     };
   }
@@ -314,8 +354,9 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
   if (start !== null && start - writtenMs > 7 * DAY_MS) start = writtenMs; // 날짜를 잘못 읽은 경우
 
   // "오늘 6시 방송, 25일은 휴방" 처럼 한 글에 둘 다 있는 경우가 있어
-  // 제목이 휴방을 말하거나 방송 시각을 못 찾을 때만 취소 소식으로 본다.
-  const cancel = isCancel(subject) || (isCancel(body) && start === null);
+  // 제목이 휴방을 말하거나, 본문이 오늘 휴방이라고 하면서 방송 시각도 없을 때만
+  // 취소 소식으로 본다. 다만 같은 본문이 오늘 방송은 있다고 하면 휴방 글이 아니다.
+  const cancel = isCancel(subject) || (isCancel(body) && start === null && !announcesBroadcast(body));
   if (cancel) {
     return {
       kind: 'notice',
@@ -324,19 +365,25 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
       title: cancelTitle(subject),
       start: kstIso(writtenMs),
       minutes: null,
-      category: '방송 취소',
+      category: '휴방',
       url,
     };
   }
 
-  if (!readable) {
-    // 회원 공개 글은 본문을 볼 수 없다. 제목만으로 방송 예고임이 분명할 때만 남긴다.
-    const flat = subject.replace(/ /g, '');
-    if (start === null && !TODAY_KEYWORDS.some((kw) => flat.includes(kw))) return null;
+  // 방송 예고로 싣는 조건:
+  //  - 시각을 찾았으면 방송을 말하는 낱말이나 앞으로 만나자는 말이 함께 있어야 한다.
+  //  - 시각을 못 찾았으면(회원 공개 글 포함) 제목이 오늘·일정을 말하거나 본문이 방송과
+  //    만나자는 말을 함께 할 때만 작성 시각으로 싣는다.
+  // '오늘'만 있는 일상 글이 예고로 잡히지 않도록, 시각만으로는 예고로 보지 않는다.
+  const titlePlan = hasWord(subject, TODAY_KEYWORDS);
+  const bodyPlan = hasWord(text, BROADCAST_WORDS) && hasWord(text, FUTURE_CUES);
+  if (start === null) {
+    if (!(titlePlan || bodyPlan)) return null;
+    start = writtenMs;
+  } else if (!(hasWord(text, BROADCAST_WORDS) || hasWord(text, FUTURE_CUES))) {
+    return null;
   }
-
-  if (start === null && !looksLikePlan(text)) return null;
-  if (start === null) start = writtenMs;
+  if (looksLikeReview(text) && !(hasWord(text, FUTURE_CUES) || announcesBroadcast(text))) return null; // 일기·후기 글
   return {
     kind: 'schedule',
     official,
@@ -386,12 +433,15 @@ function isSameEvent(record, other) {
 }
 
 /** 기존 레코드를 남기고 중복을 덜어낸 뒤 최신순으로 자른다(update_daily.py 의 merge_records). */
-function mergeRecords(existing, fromCache, pinned) {
+function mergeRecords(existing, fromCache, pinned, cacheIds) {
   const kept = [];
   const seen = new Set();
   const keyOf = (r) => r.url + '|' + (r.start || '');
   for (const record of existing) {
     if (!record || !record.url) continue;
+    // 캐시에 새 판정이 있는 카페 글은 그 판정을 따른다(옛 판정에 머무르지 않게).
+    const articleId = articleIdOfUrl(record.url);
+    if (articleId && cacheIds && cacheIds.has(articleId)) continue;
     const key = keyOf(record);
     if (seen.has(key)) continue;
     seen.add(key);
@@ -511,7 +561,24 @@ function articleIdOfUrl(url) {
   return match ? match[1] : null;
 }
 
-module.exports = async function handler(req, res) {
+/** 저장된 제목·본문으로 캐시의 판정만 다시 한다(카페를 다시 부르지 않는다). */
+function rejudgeCache(cache, members) {
+  for (const key of Object.keys(cache)) {
+    const entry = cache[key];
+    if (!entry || !entry.subject) continue;
+    const writtenMs = parseIso(entry.written);
+    const menuId = Number(entry.menuId);
+    if (writtenMs === null || !Number.isFinite(menuId)) continue;
+    const readable = !!entry.readable;
+    const body = entry.body || '';
+    if (readable && !body) continue; // 본문이 없으면 다시 판정할 수 없다
+    const member = Object.keys(MEMBER_MENUS).find((name) => MEMBER_MENUS[name] === menuId) || null;
+    entry.record = articleToRecord(
+      { articleId: key, subject: entry.subject }, menuId, member, members, readable, body, writtenMs);
+  }
+}
+
+async function handler(req, res) {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   if (req.method && req.method !== 'GET' && req.method !== 'HEAD') {
     res.statusCode = 405;
@@ -526,6 +593,7 @@ module.exports = async function handler(req, res) {
 
   let existing = [];
   let cache = {};
+  let cacheRuleVersion = null;
   let members = [];
   try {
     const daily = loadBundled(() => require('../data/daily.json'), 'data/daily.json');
@@ -536,6 +604,7 @@ module.exports = async function handler(req, res) {
   try {
     const cacheDoc = loadBundled(() => require('../data/daily-cache.json'), 'data/daily-cache.json');
     if (cacheDoc && cacheDoc.articles && typeof cacheDoc.articles === 'object') cache = cacheDoc.articles;
+    if (cacheDoc) cacheRuleVersion = cacheDoc.ruleVersion;
   } catch (err) {
     console.warn('warn: data/daily-cache.json 없음 — %s', err && err.message);
   }
@@ -545,6 +614,8 @@ module.exports = async function handler(req, res) {
   } catch (err) {
     console.warn('warn: data/members.json 없음 — %s', err && err.message);
   }
+  // 번들된 캐시가 옛 규칙으로 판정된 것이면 저장된 글로 판정만 다시 한다(카페 재호출 없음).
+  if (cacheRuleVersion !== RULE_VERSION) rejudgeCache(cache, members);
 
   // 이미 daily.json 에 실린 글은 다시 판정하지 않는다(카페 요청 절약).
   const knownArticleIds = new Set();
@@ -610,7 +681,7 @@ module.exports = async function handler(req, res) {
     if (entry && entry.record) cachedRecords.push(entry.record);
   }
   const generated = freshRecords(cachedRecords.concat(fresh), nowMs);
-  const records = mergeRecords(existing, generated, PINNED_NOTICES);
+  const records = mergeRecords(existing, generated, PINNED_NOTICES, new Set(Object.keys(cache)));
 
   const payload = JSON.stringify({ records, updatedAt: kstIso(nowMs) });
   res.statusCode = 200;
@@ -624,4 +695,12 @@ module.exports = async function handler(req, res) {
   }
   res.setHeader('X-Daily-Count', String(records.length));
   res.end(payload);
-};
+}
+
+module.exports = handler;
+// scripts/tests/test_judge.js 가 판정 함수를 직접 불러 Python 쪽과 결과를 맞춰 본다.
+handler.articleToRecord = articleToRecord;
+handler.cleanText = cleanText;
+handler.resolveStart = resolveStart;
+handler.isCancel = isCancel;
+handler.ruleVersion = RULE_VERSION;
