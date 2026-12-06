@@ -426,14 +426,15 @@ function mergeRecords(existing, fromCache, pinned) {
 }
 
 // ---------------------------------------------------------------- 수집
-function loadBundled(relPath) {
-  // 배포본에 data/*.json 이 함께 번들된다(정적 require 로 추적됨).
+function loadBundled(loader, relPath) {
+  // 배포본에 data/*.json 이 함께 번들된다(정적 require 로 추적됨). require 경로가 변수면
+  // Vercel 의 파일 추적이 놓치므로, 호출하는 쪽에서 리터럴 require 를 넘긴다.
   try {
-    return require(relPath);
+    return loader();
   } catch (err) {
     const fs = require('fs');
     const path = require('path');
-    const raw = fs.readFileSync(path.join(process.cwd(), relPath.replace(/^\.\.\//, '')), 'utf8');
+    const raw = fs.readFileSync(path.join(process.cwd(), relPath), 'utf8');
     return JSON.parse(raw);
   }
 }
@@ -527,19 +528,19 @@ module.exports = async function handler(req, res) {
   let cache = {};
   let members = [];
   try {
-    const daily = loadBundled('../data/daily.json');
+    const daily = loadBundled(() => require('../data/daily.json'), 'data/daily.json');
     if (daily && Array.isArray(daily.records)) existing = daily.records;
   } catch (err) {
     console.warn('warn: data/daily.json 없음 — %s', err && err.message);
   }
   try {
-    const cacheDoc = loadBundled('../data/daily-cache.json');
+    const cacheDoc = loadBundled(() => require('../data/daily-cache.json'), 'data/daily-cache.json');
     if (cacheDoc && cacheDoc.articles && typeof cacheDoc.articles === 'object') cache = cacheDoc.articles;
   } catch (err) {
     console.warn('warn: data/daily-cache.json 없음 — %s', err && err.message);
   }
   try {
-    const list = loadBundled('../data/members.json');
+    const list = loadBundled(() => require('../data/members.json'), 'data/members.json');
     if (Array.isArray(list)) members = list.map((m) => m && m.name).filter(Boolean);
   } catch (err) {
     console.warn('warn: data/members.json 없음 — %s', err && err.message);

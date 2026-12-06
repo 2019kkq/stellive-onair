@@ -7,7 +7,8 @@
     },
     "api/daily.js": {
       "regions": ["icn1"],
-      "maxDuration": 10
+      "maxDuration": 10,
+      "includeFiles": "data/*.json"
     }
   }
 }
