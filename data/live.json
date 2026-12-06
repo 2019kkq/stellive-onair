@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-06T21:31:23+09:00",
+ "updatedAt": "2026-12-06T22:41:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "4기생 기강 잡기 vs랑",
    "start": "2026-12-06 11:05:22",
-   "category": "세계 게임전집 51",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22602873/record/62591918/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -74,17 +73,17 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "유니선배와 계급장 떼고 승부하라",
+   "title": "랑 이 우 승 ㅋ.ㅋ",
    "start": "2026-12-06 16:57:26",
-   "category": "세계 게임전집 51",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22607686/record/62624813/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "리그오브레전드하나요",
-   "start": "2026-12-06 21:30:52",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22614453/record/62633768/thumbnail/image_480.jpg"
+   "title": "토아 요리 ASMR 하나요",
+   "start": "2026-12-06 22:39:31",
+   "category": "ASMR",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22615915/record/62635403/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",

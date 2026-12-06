@@ -2499,6 +2499,30 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158351"
    }
+  },
+  "1158445": {
+   "menuId": 431,
+   "written": "2026-12-06T21:59:17+09:00",
+   "readable": true,
+   "subject": "긴급 공지 ! !",
+   "body": "여러분 !! \n 죄송하지만 현재 생방송 송출 오류가 있어서 \n 빠르게 해결하고 오겠습니다 !! \n 기다려 주셔서 감사합니다 !",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "긴급 공지 ! ! · 방송 예정",
+    "start": "2026-12-06T21:59:17+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158445"
+   }
+  },
+  "1158401": {
+   "menuId": 429,
+   "written": "2026-12-06T21:42:35+09:00",
+   "readable": true,
+   "subject": "긴급 공지 !!! 🚨",
+   "body": "요리 컴퓨터에 갑자기 송출 오류가 생겨서 \n 해결하고 다시 킬 수 있을 것 같아요 ! \n 오래 기다려주셨는데 죄송합니다 ㅜ.ㅜ \n 최대한 빨리 해결해올께요 !!! 🥰",
+   "record": null
   }
  }
 }
