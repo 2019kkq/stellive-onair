@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T17:02:07+09:00",
+ "updatedAt": "2026-12-06T17:55:54+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "한국에 왔는 유니 모닝",
+   "title": "4기생 기강 잡기 vs랑",
    "start": "2026-12-06 11:05:22",
-   "category": "전략적 팀 전투"
+   "category": "세계 게임전집 51"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -33,9 +33,9 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "오느른 !",
+   "title": "7시 쁘띠플래닛 광고 전 스텔 마끼끼 레고 !",
    "start": "2026-12-06 16:44:27",
-   "category": "저스트 채팅"
+   "category": "마인크래프트"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
