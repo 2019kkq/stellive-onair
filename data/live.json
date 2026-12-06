@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T15:46:41+09:00",
+ "updatedAt": "2026-12-06T17:02:07+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "한국에 왔는 유니 모닝",
    "start": "2026-12-06 11:05:22",
-   "category": "레이튼 교수와 악마의 상자 HD"
+   "category": "전략적 팀 전투"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -32,10 +32,10 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "리떨깜빠니 (w. 붘초딩, 랑초딩, 리아가)",
-   "start": "2026-12-05 16:30:13",
-   "category": ""
+   "status": "live",
+   "title": "오느른 !",
+   "start": "2026-12-06 16:44:27",
+   "category": "저스트 채팅"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -56,10 +56,10 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "힐링으로 노래 불러",
-   "start": "2026-12-04 16:39:06",
-   "category": ""
+   "status": "live",
+   "title": "안냥 우중충한 하늘아",
+   "start": "2026-12-06 15:59:23",
+   "category": "마인크래프트"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -68,10 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "리썰! 컴퍼니! w.타비선배, 부키선배, 리제선배",
-   "start": "2026-12-05 17:59:37",
-   "category": ""
+   "status": "live",
+   "title": "잠이 많은 호랑이에요...",
+   "start": "2026-12-06 16:57:26",
+   "category": "저스트 채팅"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -83,7 +83,7 @@
    "status": "live",
    "title": "목에 저주 크리티컬 떴다",
    "start": "2026-12-06 15:23:11",
-   "category": "저스트 채팅"
+   "category": "마인크래프트"
   }
  }
 }

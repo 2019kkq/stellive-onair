@@ -21,6 +21,33 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나코 나나",
+   "title": "오늘은 노래가 좀 하고싶어요 · 방송 예정",
+   "start": "2026-12-06T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158122"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "오늘은 쁘띠플래닛!! · 방송 예정",
+   "start": "2026-12-06T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158115"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-06T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158081"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "오늘 방송이용",
    "start": "2026-12-06T18:00:00+09:00",
@@ -696,34 +723,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151516"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "일요일 ! ! · 방송 예정",
-   "start": "2026-11-29T21:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150388"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-11-29T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150698"
-  },
-  {
-   "kind": "notice",
-   "official": true,
-   "name": "스텔라이브",
-   "title": "12.20 Coming Soon!",
-   "start": "2026-11-29T19:00:06+09:00",
-   "minutes": null,
-   "category": "일반",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -744,5 +743,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-06T15:46:41+09:00"
+ "updatedAt": "2026-12-06T17:02:16+09:00"
 }

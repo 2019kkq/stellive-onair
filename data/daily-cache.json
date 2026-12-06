@@ -2068,6 +2068,48 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157925"
    }
+  },
+  "1158122": {
+   "menuId": 252,
+   "written": "2026-12-06T16:55:52+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘은 노래가 좀 하고싶어요 · 방송 예정",
+    "start": "2026-12-06T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158122"
+   }
+  },
+  "1158115": {
+   "menuId": 250,
+   "written": "2026-12-06T16:45:54+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오늘은 쁘띠플래닛!! · 방송 예정",
+    "start": "2026-12-06T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158115"
+   }
+  },
+  "1158081": {
+   "menuId": 251,
+   "written": "2026-12-06T16:08:56+09:00",
+   "readable": true,
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-06T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158081"
+   }
   }
  }
 }
