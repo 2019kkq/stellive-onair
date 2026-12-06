@@ -4,6 +4,10 @@
     "api/live.js": {
       "regions": ["icn1"],
       "maxDuration": 10
+    },
+    "api/daily.js": {
+      "regions": ["icn1"],
+      "maxDuration": 10
     }
   }
 }

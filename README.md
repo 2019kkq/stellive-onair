@@ -22,7 +22,8 @@
 | `scripts/update_daily.py` | 네이버 카페(공지사항·멤버 게시판)에서 공지와 방송 일정을 모아 `data/daily.json` 갱신 |
 | `scripts/actions/update-data.yml` | 위 스크립트를 10분마다 실행하는 워크플로. **아래 설명대로 한 번 옮겨 붙여야 동작합니다.** |
 | `api/live.js` | Vercel 서버리스 함수. `GET /api/live` 로 14명 방송 상태를 그때그때 치지직에서 직접 조회 |
-| `vercel.json` | 위 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
+| `api/daily.js` | Vercel 서버리스 함수. `GET /api/daily` 로 카페 공지사항·멤버 게시판을 그때그때 직접 조회해 `data/daily.json` 과 같은 구조로 응답 |
+| `vercel.json` | 위 두 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
 
 ## 데이터가 갱신되는 방식
 
@@ -64,6 +65,14 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 
 `index.html` 은 `./api/live` 를 먼저 시도하고, 없거나 실패하면(예: GitHub Pages) `./data/live.json` 으로 조용히 대체합니다.
 그래서 두 주소 모두에서 사이트가 그대로 동작합니다.
+
+`api/daily.js` 는 같은 방식으로 카페 공지·예정 방송을 실시간으로 가져옵니다.
+`GET /api/daily` 요청마다 공지사항(`130`)과 멤버 게시판 14곳의 목록을 병렬로 읽고,
+아직 판정하지 않은 글만 본문을 확인해 `scripts/update_daily.py` 와 같은 규칙·같은 JSON(`records` + `updatedAt`)으로 돌려줍니다.
+카페 부담을 줄이려고 응답은 CDN 에 30초만 담아 두고(`s-maxage=30, stale-while-revalidate=60`),
+요청 한 번에 본문을 확인하는 글은 20건까지로 제한합니다. 일부 게시판이 실패해도 나머지로 응답하고,
+전부 실패하면 마지막 스냅샷만 `no-store` 로 돌려줍니다.
+`index.html` 은 `./api/daily` 를 먼저 시도하고, 없거나 실패하면 `./data/daily.json` 으로 조용히 대체합니다.
 
 ## 로컬에서 보기
 
