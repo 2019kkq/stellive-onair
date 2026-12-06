@@ -981,7 +981,8 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   right: max(1rem, env(safe-area-inset-right));
   bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
   z-index: 40;
-  display: inline-flex; align-items: center; justify-content: center;
+  display: none;                        /* 넓은 화면은 기존 그대로 두고 좁은 화면에서만 쓴다 */
+  align-items: center; justify-content: center;
   width: 2.75rem; height: 2.75rem; border-radius: 999px;
   border: 1px solid #ded6ee; background: #ffffffef; color: #5a4783;
   font-size: 1.0625rem; line-height: 1; font-weight: 700;
@@ -989,6 +990,7 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   opacity: 0; transform: translateY(.6rem); pointer-events: none;
   transition: opacity .18s ease, transform .18s ease;
 }
+@container screen-layout (max-width: 690px) { .toTop { display: inline-flex; } }
 .toTop.show { opacity: 1; transform: none; pointer-events: auto; }
 .toTop:active { transform: scale(.94); }
 html[data-mode="dark"] .toTop { background: #241f36f0; border-color: #3f3856; color: #d6c4ff; }
