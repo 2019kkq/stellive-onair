@@ -924,6 +924,75 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
 #aside .noticePanel .event a { line-height: 1.5; }
 .head h2 { letter-spacing: -.022em; }
 .genTitle, .schedule h3 { letter-spacing: -.02em; }
+
+/* ==========================================================================
+   17. 모바일 상단 바·필터 슬림 정리 (2026-12-06)
+   · 390px·360px에서 머리글 184px → 124px, 필터 줄 86px → 40px로 줄여
+     첫 화면에 방송 카드가 바로 보이게 한다. 데스크톱(1440px)은 손대지 않는다.
+   ========================================================================== */
+@container screen-layout (max-width: 690px) {
+  /* 화면 폭을 조금 더 쓴다 (92% → 94%) */
+  .bar, main, footer { width: 94%; }
+
+  /* 17-1. 머리글 — ① 브랜드·시계 ② 화면·배경 설정 ③ 탭 */
+  .bar { padding: .3rem 0 0; gap: .06rem .5rem; }
+  .brand { font-size: 1.1875rem; gap: .35rem; }
+  .brand i { font-size: 1.6rem; }
+  .bar .time { font-size: .75rem; }
+  .bar .barTools { order: 2; width: 100%; margin-left: 0; padding: 0; gap: .5rem; flex-wrap: nowrap; }
+  /* '화면 보기 / 배경' 글자는 좁은 화면에서 작은 앞머리로 줄인다 */
+  .view-picker { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; gap: .25rem; font-size: 0; }
+  .view-picker::before { flex: 0 0 auto; font-size: .6875rem; letter-spacing: -.02em; color: var(--ink-4); }
+  .view-picker:first-of-type::before { content: "화면"; }
+  .view-picker:last-of-type::before { content: "배경"; }
+  .view-picker select { flex: 1 1 auto; width: auto; min-width: 0; min-height: 2.5rem; padding: .15rem .3rem; font-size: .8125rem; border-radius: .55rem; }
+  .modeToggle { flex: 0 0 auto; min-height: 2.5rem; padding: .3rem .5rem; font-size: .8125rem; }
+  /* 탭: 화면 폭을 셋으로 나눠 엄지로 누르기 쉽게 (높이 44px) */
+  .bar nav { order: 3; width: 100%; height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .bar nav button { min-height: 2.75rem; padding: 0; font-size: .9375rem; }
+
+  /* 17-2. 첫 화면 배너 — 그림은 그대로 두고 글씨·여백만 압축 */
+  .hero { margin: .55rem 0 .85rem; border-radius: .9rem; }
+  .selectedTheme .heroText { padding: .65rem .85rem .75rem; }
+  .hero .tag { font-size: .6875rem; letter-spacing: .12em; }
+  .hero h1, .selectedTheme .heroText h1 { font-size: 1.375rem; line-height: 1.2; margin: .28rem 0 .25rem; }
+  .hero p { max-width: none; font-size: .8125rem; line-height: 1.45; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .selectedTheme .themeControl { margin-top: .5rem; gap: .4rem; font-size: .75rem; }
+  .themeControl select { min-height: 2.25rem; padding: .1rem .3rem; font-size: .8125rem; }
+  .heroLinks { margin-top: .45rem; gap: .2rem .8rem; }
+  .galleryLink, #artCredit { margin: 0; font-size: .8125rem; }
+
+  /* 17-3. 목록 제목줄·필터 — 두 줄을 한 줄로 */
+  .head { padding: .4rem .45rem .4rem .65rem; }
+  .head h2 { font-size: 1.1875rem; }
+  .quiet { min-height: 2.25rem; padding: .35rem .6rem; font-size: .8125rem; }
+  .filterbar { flex-wrap: nowrap; gap: .25rem; margin: .5rem 0 .55rem; }
+  .filters { flex: 0 1 auto; flex-wrap: nowrap; gap: .25rem; }
+  .pill { flex: 0 0 auto; white-space: nowrap; min-height: 2.5rem; padding: .3rem .45rem; font-size: .8125rem; }
+  .filterbar > select { flex: 0 1 auto; min-width: 6rem; max-width: 9.5rem; margin-left: auto; min-height: 2.5rem; padding: .2rem .3rem; font-size: .8125rem; }
+
+  /* 17-4. 손가락 터치 영역 — 즐겨찾기 별을 40px로 */
+  .card .icon { min-width: 2.5rem; min-height: 2.5rem; padding: .4rem; display: inline-flex; align-items: center; justify-content: center; }
+}
+
+/* 17-5. 맨 위로 버튼 — 한 화면 넘게 내려갔을 때만 작게 떠오른다 */
+.toTop {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.75rem; height: 2.75rem; border-radius: 999px;
+  border: 1px solid #ded6ee; background: #ffffffef; color: #5a4783;
+  font-size: 1.0625rem; line-height: 1; font-weight: 700;
+  box-shadow: 0 .5rem 1.4rem -.45rem #241d4d66;
+  opacity: 0; transform: translateY(.6rem); pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+}
+.toTop.show { opacity: 1; transform: none; pointer-events: auto; }
+.toTop:active { transform: scale(.94); }
+html[data-mode="dark"] .toTop { background: #241f36f0; border-color: #3f3856; color: #d6c4ff; }
+@media (prefers-reduced-motion: reduce) { .toTop { transition: none; } }
 </style><body><script>
 function applyView(value) {
   document.documentElement.dataset.view = ['phone', 'desktop'].includes(value) ? value : 'auto';
@@ -944,7 +1013,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -1688,5 +1757,17 @@ window.addEventListener('hashchange',navigate);
 document.addEventListener('visibilitychange',refreshVisible);
 window.addEventListener('pageshow',refreshVisible);
 window.addEventListener('online',refreshVisible);
+/* 맨 위로: 한 화면 넘게 내려갔을 때만 작게 떠오른다 */
+const toTopBtn = document.getElementById('toTop');
+if (toTopBtn) {
+  const syncToTop = () => toTopBtn.classList.toggle('show', window.scrollY > window.innerHeight * 0.9);
+  window.addEventListener('scroll', syncToTop, { passive: true });
+  window.addEventListener('resize', syncToTop, { passive: true });
+  toTopBtn.addEventListener('click', () => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+  syncToTop();
+}
 navigate();refreshVisible();setInterval(refreshVisible,60000);
 </script></body></html>
