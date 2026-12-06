@@ -2450,6 +2450,23 @@
    },
    "subject": "오늘 방송!",
    "body": "오후 7시쯤에 옵니다! \n 오늘은 타비선배와 부키와 함께 \n 쁘띠플래닛 광고를 \n 진행할 예정입니다!! \n 따땃하게 힐링해보아요 우리~ \n 좀 이따 봐요 쿠리미들!!"
+  },
+  "1158232": {
+   "menuId": 130,
+   "written": "2026-12-06T19:00:37+09:00",
+   "readable": true,
+   "subject": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
+   "body": "스텔라이브와 함께하는 우리들의 작은 크리스마스! \n OUR LITTLE CHRISTMAS \n 2026.12.20 19:00",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
+    "start": "2026-12-06T19:00:37+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158232"
+   }
   }
  }
 }

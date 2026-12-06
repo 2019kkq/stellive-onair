@@ -19,6 +19,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1157938"
   },
   {
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
+   "start": "2026-12-06T19:00:37+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158232"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "하나코 나나",
@@ -434,5 +444,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-06T18:44:34+09:00"
+ "updatedAt": "2026-12-06T19:41:50+09:00"
 }
