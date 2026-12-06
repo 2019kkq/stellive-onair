@@ -13,7 +13,7 @@
 | `index.html` | 사이트 전체(HTML/CSS/JS 한 파일). 모든 경로는 상대 경로(`./art`, `./data`)입니다. |
 | `art/` | 아바타 14종, 멤버별 배너 14종, `orbit`·`stellamode`·`christmas-2026`·`ensemble`·`gallery` 등 이미지 34개 |
 | `data/members.json` | 멤버 14명의 이름·치지직 채널 ID·슬러그·기수·공식 유튜브·X 주소 |
-| `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각·카테고리) + `updatedAt` |
+| `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각·카테고리, 방송 중이면 시청자 수·방송 화면 썸네일) + `updatedAt` |
 | `data/videos.json` | 멤버별 최근 다시보기 기록(썸네일·길이·링크) |
 | `data/daily.json` | 공식 공지·방송 일정 기록 + `updatedAt` (카페에서 자동 수집, 공지사항 글은 `official: true`) |
 | `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(판정에 쓴 제목·본문과 `ruleVersion` 포함, 같은 글을 다시 읽지 않도록) |
@@ -62,6 +62,9 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 `GET /api/live` 요청마다 14개 채널의 `live-detail` 을 병렬로 조회합니다.
 응답은 `data/live.json` 과 똑같은 구조(`updatedAt` + `channels`)이고 `Cache-Control: no-store` 라서,
 사이트에서 새로고침을 누르거나 화면으로 돌아오면 1초 안에 최신 상태로 바뀝니다.
+방송 중인 채널에는 `viewers`(동시 시청자 수, `concurrentUserCount`)와 `thumbnail`(방송 화면,
+`liveImageUrl`의 `{type}`을 `480`으로 바꾼 주소)이 함께 들어가고, 오프라인 채널에는 두 필드가 없습니다.
+`thumbnail`은 `liveImageUrl`이 비어 있으면 `defaultThumbnailImageUrl`로 대신합니다.
 
 `index.html` 은 `./api/live` 를 먼저 시도하고, 없거나 실패하면(예: GitHub Pages) `./data/live.json` 으로 조용히 대체합니다.
 그래서 두 주소 모두에서 사이트가 그대로 동작합니다.
@@ -122,6 +125,7 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
 - 공식 공지 칸은 `공지사항` 게시판의 스텔라이브 공식 글만 보여 줌(멤버 휴방·방송 예고 글은 넣지 않아 `전체 / 공식 / 휴방` 필터를 걷어냄). 수집기는 `official` 표시를 함께 남긴다
 - 멤버 카드에 공식 유튜브·X 바로가기 버튼 추가(주소는 스텔라이브 공식 프로필에서 확인)
 - 방송 중인 멤버 카드에 치지직 카테고리 태그 추가(게임명·저스트 채팅). `scripts/update_live.py`가 `live-detail`의 `liveCategoryValue`를 `category`로 저장하고, 빈 값이면 표시하지 않음
+- 방송 중인 카드에 16:9 실시간 방송 화면과 시청자 수 표시. `scripts/update_live.py`·`api/live.js`가 `live-detail`의 `concurrentUserCount`를 `viewers`, `liveImageUrl`(`{type}`→`480`)을 `thumbnail`로 방송 중일 때만 남기고, 카드에는 상태 줄에 `· 5,938명`이 붙는다. 그림 주소가 만료돼 열리지 않으면 그림 영역만 감추고 카드 정보는 그대로 둔다
 - 상단 바에 라이트/다크 모드 전환 버튼 추가. 선택은 `localStorage`(`stellaMode`)에 저장되고, 배경 막·카드·패널·입력창·필터·파스텔 플랫폼 버튼·기수 배지까지 다크 팔레트로 맞춤
 - 멤버 배너 그림 10명(유니·후야·히나·마시로·리제·타비·시부키·린·나나·리코)을 pixiewall.com의 4K/5K 일러스트로 교체(가로 1440×810 webp). 4기생 4명(토아·랑·히요리·메리)은 pixiewall에 단독 그림이 없어 기존 그림 유지
 - 시즈키 토아 배너를 제육감(COVER) 영상 썸네일(1280×720 webp)로 교체하고 ‘원본 작품’ 링크를 그 유튜브 영상으로 변경. 배너 이미지 주소에 버전 값을 붙여 브라우저 캐시를 비움

@@ -1,7 +1,8 @@
 /**
  * 스텔라 온에어 실시간 방송 현황 API (Vercel Serverless Function)
  *
- * GET /api/live → { updatedAt, channels: { [치지직 채널 id]: { status, title, start, category } } }
+ * GET /api/live → { updatedAt, channels: { [치지직 채널 id]: { status, title, start, category, viewers?, thumbnail? } } }
+ * viewers(시청자 수)와 thumbnail(방송 화면)은 방송 중일 때만 들어간다.
  *
  * Vercel 은 서버에서 실행되므로 브라우저의 CORS/403 제약 없이 치지직 API 를 직접 조회한다.
  * 응답 구조는 data/live.json(GitHub Actions 가 5분마다 굽는 스냅샷)과 100% 같게 맞춰,
@@ -71,6 +72,15 @@ function categoryLabel(value) {
   return v;
 }
 
+// 치지직 썸네일 주소의 {type} 자리에는 480·720 같은 크기가 들어간다.
+// 카드 폭(약 350px)에 고해상도 화면까지 감당하도록 480을 쓴다. 비어 있으면 기본 이미지를 쓴다.
+function thumbUrl(content) {
+  const raw =
+    (content.liveImageUrl || '').trim() || (content.defaultThumbnailImageUrl || '').trim();
+  if (!raw) return '';
+  return raw.replace('{type}', '480');
+}
+
 function nowKst() {
   const iso = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString();
   return iso.slice(0, 19) + '+09:00';
@@ -85,13 +95,21 @@ async function channelState(member) {
     const content = (data && data.content) || {};
     const status = content.status;
     const live = status === 'OPEN';
-    return {
+    const state = {
       status: live ? 'live' : status === 'CLOSE' || status === 'CLOSED' ? 'off' : 'unknown',
       title: (content.liveTitle || '').trim(),
       start: content.openDate || null,
       // 방송 중일 때만 카테고리(게임명·저스트 채팅 등)를 남긴다.
       category: live ? categoryLabel(content.liveCategoryValue) : '',
     };
+    if (live) {
+      // 방송 중일 때만 시청자 수와 방송 화면 썸네일을 남긴다(오프라인이면 두 필드 모두 없음).
+      const viewers = Number(content.concurrentUserCount);
+      if (Number.isFinite(viewers) && viewers >= 0) state.viewers = Math.round(viewers);
+      const thumb = thumbUrl(content);
+      if (thumb) state.thumbnail = thumb;
+    }
+    return state;
   } catch (err) {
     // 한 채널이 실패해도 나머지는 그대로 돌려주고, 이 채널만 '확인 필요'로 남긴다.
     console.warn('warn: %s (%s) %s', member.name, member.id, err && err.message);

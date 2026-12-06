@@ -38,6 +38,26 @@ def category_label(content):
     return value
 
 
+def thumb_url(content):
+    """치지직 썸네일 주소의 {type} 자리에 크기를 넣는다(카드 폭에 맞춰 480).
+
+    liveImageUrl 이 비어 있으면 defaultThumbnailImageUrl 로 대신한다.
+    """
+    raw = (content.get("liveImageUrl") or "").strip() or (content.get("defaultThumbnailImageUrl") or "").strip()
+    if not raw:
+        return ""
+    return raw.replace("{type}", "480")
+
+
+def viewers(content):
+    """concurrentUserCount 를 정수로. 값이 없거나 숫자가 아니면 None."""
+    try:
+        value = int(content.get("concurrentUserCount"))
+    except (TypeError, ValueError):
+        return None
+    return value if value >= 0 else None
+
+
 def main():
     members = json.load(open(os.path.join(ROOT, "data", "members.json"), encoding="utf-8"))
     path = os.path.join(ROOT, "data", "live.json")
@@ -63,6 +83,14 @@ def main():
                 # 방송 중일 때만 카테고리(게임명·저스트 채팅 등)를 남긴다.
                 "category": category_label(content) if live else "",
             }
+            if live:
+                # 방송 중일 때만 시청자 수와 방송 화면 썸네일을 남긴다(index.html·api/live.js 와 같은 규칙).
+                count = viewers(content)
+                if count is not None:
+                    channels[cid]["viewers"] = count
+                thumb = thumb_url(content)
+                if thumb:
+                    channels[cid]["thumbnail"] = thumb
         except Exception as exc:  # noqa: BLE001
             print("warn: %s (%s) %s" % (member["name"], member["slug"], exc))
             channels[cid] = previous.get(cid) or {"status": "unknown", "title": "", "start": None, "category": ""}
