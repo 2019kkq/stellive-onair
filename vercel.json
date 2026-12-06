@@ -9,6 +9,11 @@
       "regions": ["icn1"],
       "maxDuration": 10,
       "includeFiles": "data/*.json"
+    },
+    "api/videos.js": {
+      "regions": ["icn1"],
+      "maxDuration": 10,
+      "includeFiles": "data/*.json"
     }
   }
 }

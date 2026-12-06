@@ -1646,7 +1646,7 @@ function body(){
   const chzzkMore=arr.length?chzzkMoreLink():'';
   const missingThumb=arr.some(e=>{const u=replayUrl(e.url);return u&&!(e.thumbnailImageUrl||replayData.thumbnails[u])});
   $('content').innerHTML=arr.length?'<div class="records">'+arr.map(e=>recordRow(e,false)).join('')+'</div>'+chzzkMore:'<div class="empty">일치하는 방송 기록이 없어요.</div>';
-  $('note').textContent=archiveBusy?'방송 기록을 불러오고 있어요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.';
+  $('note').textContent=archiveBusy?'방송 기록을 불러오고 있어요.':(archiveRealtime?'치지직에서 방금 확인한 다시보기와 스텔라북 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.');
   if (missingThumb) $('note').textContent += ' 썸네일이 없는 기록은 다시보기·채널 링크만 표시돼요.';
  }
  }
@@ -1665,6 +1665,7 @@ function render(){
 const stamp=()=>'?_='+Math.floor(Date.now()/60000);
 // 실시간 소스(Vercel 서버리스 함수)에서 받았는지 — 안내 문구가 달라진다.
 let liveRealtime=false;
+let archiveRealtime=false;
 async function fetchLiveData(){
  // 1) Vercel 배포: /api/live 가 서버에서 치지직을 직접 조회한다. 새로고침하면 그 자리에서 최신 상태.
  try{
@@ -1690,13 +1691,26 @@ async function loadLive(){
  }catch{members.forEach(m=>{if(!states[m.id])states[m.id]={status:'unknown'}})}
  busy=false;body();
 }
+async function fetchArchiveData(){
+ // 1) Vercel 배포: /api/videos 가 서버에서 치지직 다시보기를 직접 조회한다(최대 60초 CDN 캐시).
+ try{
+  const r=await fetch('./api/videos?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(9000)});
+  if(r.ok){
+   const d=await r.json();
+   if(d&&members.some(m=>Array.isArray(d[m.id])&&d[m.id].length)){archiveRealtime=true;return d}
+  }
+ }catch{}
+ // 2) GitHub Pages 처럼 /api/videos 가 없는 곳: 미리 구워 둔 스냅샷으로 조용히 대체한다.
+ archiveRealtime=false;
+ const r=await fetch('./data/videos.json'+stamp(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
+ if(!r.ok)throw Error();
+ return r.json();
+}
 async function loadArchive(force=false){
  if(archiveBusy||(!force&&archiveChecked))return;
  archiveBusy=true;body();
  try{
-  const r=await fetch('./data/videos.json'+stamp(),{cache:'no-store',signal:AbortSignal.timeout(15000)});
-  if(!r.ok)throw Error();
-  const d=await r.json();
+  const d=await fetchArchiveData();
   members.forEach(m=>{const list=Array.isArray(d[m.id])?d[m.id]:[];fresh[m.id]=list.filter(v=>v&&v.start&&Number.isFinite(+date(v.start))).map(v=>({...v,name:m.name}))});
   archiveChecked=Date.now();
  }catch{}

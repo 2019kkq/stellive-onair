@@ -23,6 +23,7 @@
 | `scripts/actions/update-data.yml` | 위 스크립트를 10분마다 실행하는 워크플로. **아래 설명대로 한 번 옮겨 붙여야 동작합니다.** |
 | `api/live.js` | Vercel 서버리스 함수. `GET /api/live` 로 14명 방송 상태를 그때그때 치지직에서 직접 조회 |
 | `api/daily.js` | Vercel 서버리스 함수. `GET /api/daily` 로 카페 공지사항·멤버 게시판을 그때그때 직접 조회해 `data/daily.json` 과 같은 구조로 응답 |
+| `api/videos.js` | Vercel 서버리스 함수. `GET /api/videos` 로 14명 최근 다시보기를 그때그때 치지직에서 조회해 `data/videos.json` 과 같은 구조로 응답 |
 | `vercel.json` | 위 두 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
 
 ## 데이터가 갱신되는 방식
@@ -76,6 +77,14 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 요청 한 번에 본문을 확인하는 글은 20건까지로 제한합니다. 일부 게시판이 실패해도 나머지로 응답하고,
 전부 실패하면 마지막 스냅샷만 `no-store` 로 돌려줍니다.
 `index.html` 은 `./api/daily` 를 먼저 시도하고, 없거나 실패하면 `./data/daily.json` 으로 조용히 대체합니다.
+
+`api/videos.js` 는 다시보기를 실시간으로 가져옵니다. `GET /api/videos` 요청마다 14개 채널의
+최근 다시보기 20개(`videoType=REPLAY`)를 병렬로 조회하고, 함께 번들된 `data/videos.json` 과
+`videoNo` 기준으로 합쳐 멤버당 최대 60개를 최신순으로 돌려줍니다. 그래서 일부 채널이 실패해도
+그 멤버는 저장된 기록을 그대로 쓰고, 최근 20개 밖으로 밀린 옛 다시보기도 남습니다.
+응답은 `data/videos.json` 과 같은 구조(`{ [채널 id]: [...] }`)이고, CDN 에 60초만 담아 둡니다
+(`s-maxage=60, stale-while-revalidate=120`). 전 채널이 실패하면 스냅샷만 `no-store` 로 돌려줍니다.
+`index.html` 은 `./api/videos` 를 먼저 시도하고, 없거나 실패하면 `./data/videos.json` 으로 조용히 대체합니다.
 
 ### 글 판정 규칙
 
