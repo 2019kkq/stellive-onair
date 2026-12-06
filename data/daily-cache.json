@@ -2483,6 +2483,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158307"
    }
+  },
+  "1158351": {
+   "menuId": 431,
+   "written": "2026-12-06T21:17:30+09:00",
+   "readable": true,
+   "subject": "히요리x토아 합방 ! !",
+   "body": "곧 토아랑 합방이 있습니다! 흐억 \n 9:30에 만나요!!!👻🔥",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "히요리x토아 합방 ! ! · 방송 예정",
+    "start": "2026-12-06T21:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158351"
+   }
   }
  }
 }

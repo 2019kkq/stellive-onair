@@ -13,6 +13,15 @@
    "kind": "schedule",
    "official": false,
    "name": "하나요 히요리",
+   "title": "히요리x토아 합방 ! ! · 방송 예정",
+   "start": "2026-12-06T21:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158351"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
    "title": "일요일 ! ! · 방송 예정",
    "start": "2026-12-06T20:30:00+09:00",
    "minutes": null,
@@ -453,5 +462,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-06T20:36:04+09:00"
+ "updatedAt": "2026-12-06T21:31:23+09:00"
 }
