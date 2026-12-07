@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T21:39:10+09:00",
+ "updatedAt": "2026-12-07T23:04:19+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "유니유니가 와써",
+   "title": "인생 첫 야스오",
    "start": "2026-12-07 17:03:32",
-   "category": "전략적 팀 전투",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -17,7 +17,7 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "마르코프 설명회 감상하기",
+   "title": "고도의 유대감으로 스텔라이브 멤버들 뽑기",
    "start": "2026-12-07 18:56:28",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22625999/record/62650585/thumbnail/image_480.jpg"
@@ -31,9 +31,9 @@
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
-   "title": "마르코프 스타팅멤버의 설명회 도방",
+   "title": "기분탓인데기분탓인가?기분 아 기분탓게임",
    "start": "2026-12-07 20:02:51",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22628403/record/62653867/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -49,18 +49,16 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "훈수해도모름",
    "start": "2026-12-07 17:57:14",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22624785/record/62648724/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "마마재의 월요일이야.",
    "start": "2026-12-07 17:01:21",
-   "category": "마법소녀의 마녀재판",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22624057/record/62646912/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -70,9 +68,9 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "더빙 게임 막차타기 ㅎ,,ㅎ",
+   "title": "소통 해용 ㅎ.ㅎ",
    "start": "2026-12-07 18:07:57",
-   "category": "더브 나이트 라이브",
+   "category": "리프 잇 얼론",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22625137/record/62649213/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
