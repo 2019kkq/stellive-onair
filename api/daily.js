@@ -51,7 +51,7 @@ const UA =
   '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 const MAX_AGE_DAYS = 3; // 이 기간 안에 올라온 글만 새로 판정한다
-const RULE_VERSION = 2; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
+const RULE_VERSION = 3; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
 const MAX_BODY_PER_RUN = 20; // 요청 한 번에 본문을 확인하는 글 수 (카페 부담 제한)
 const MAX_RECORDS = 80; // data/daily.json 과 같은 상한
 const RETENTION_NOTICE_DAYS = 14;
@@ -64,6 +64,9 @@ const SOFT_DEADLINE_MS = 7000; // 이 시각을 넘으면 본문 조회를 그�
 
 // ---- 판정 낱말. 띄어쓰기를 지운 글(flat)에서 찾는다. scripts/update_daily.py 와 같은 값.
 const CANCEL_WORDS = ['휴방', '휴뱅', '결방', '방송없', '방송을쉬', '방송쉼', '방송쉽', '쉬어갑니다', '쉬는날'];
+// '휴바앙'·'휴배앵'·'휴바아앙'처럼 모음을 늘여 쓴 휴방 말투. 낱말 목록으로는 잡히지 않아
+// 판정 전에 '휴방'으로 되돌려 놓고 본다(다른 날·지난 날 범위 규칙도 그대로 적용되도록).
+const CANCEL_VARIANT_RE = /휴[바배아]+[앙앵]/;
 // 지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')은 오늘의 휴방이 아니다.
 const CANCEL_PAST_RE =
   /(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)/g;
@@ -276,7 +279,7 @@ function resolveStart(text, refMs) {
 
 // ---------------------------------------------------------------- 분류
 function isCancel(text) {
-  const flat = String(text || '').replace(/ /g, '');
+  const flat = String(text || '').replace(/ /g, '').replace(CANCEL_VARIANT_RE, '휴방');
   const scoped = flat.replace(CANCEL_OTHER_DAY_RE, ' ').replace(CANCEL_PAST_RE, ' ');
   if (CANCEL_WORDS.some((kw) => scoped.includes(kw))) return true;
   return scoped.includes('방송') && (scoped.includes('취소') || scoped.includes('연기'));
@@ -351,7 +354,13 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
   }
 
   let start = resolveStart(text, writtenMs);
-  if (start !== null && start - writtenMs > 7 * DAY_MS) start = writtenMs; // 날짜를 잘못 읽은 경우
+  // 본문에서 시각을 읽지 못해(회원 공개 글 포함) 글 작성 시각을 대신 쓴 일정은 '시간 미정'으로 남긴다.
+  // 사이트는 이런 일정을 시각이 지나도 오늘 밤까지 '방송 예정'에 남긴다.
+  let timeUnknown = start === null;
+  if (start !== null && start - writtenMs > 7 * DAY_MS) {
+    start = writtenMs; // 날짜를 잘못 읽은 경우
+    timeUnknown = true;
+  }
 
   // "오늘 6시 방송, 25일은 휴방" 처럼 한 글에 둘 다 있는 경우가 있어
   // 제목이 휴방을 말하거나, 본문이 오늘 휴방이라고 하면서 방송 시각도 없을 때만
@@ -384,7 +393,7 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
     return null;
   }
   if (looksLikeReview(text) && !(hasWord(text, FUTURE_CUES) || announcesBroadcast(text))) return null; // 일기·후기 글
-  return {
+  const record = {
     kind: 'schedule',
     official,
     name,
@@ -393,6 +402,8 @@ function articleToRecord(article, menuId, member, members, readable, body, writt
     minutes: null,
     url,
   };
+  if (timeUnknown) record.timeUnknown = true;
+  return record;
 }
 
 // ---------------------------------------------------------------- 레코드 정리

@@ -50,6 +50,7 @@ function main() {
       category: record.category === undefined ? null : record.category,
       title: record.title,
       start: record.start,
+      timeUnknown: record.timeUnknown === undefined ? null : record.timeUnknown,
     };
     const expect = caseItem.expect;
     let ok;

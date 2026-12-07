@@ -1,5 +1,5 @@
 {
- "ruleVersion": 2,
+ "ruleVersion": 3,
  "articles": {
   "1149376": {
    "menuId": 251,
@@ -28,7 +28,8 @@
     "title": "오느르 방송 공쥐 !!!!",
     "start": "2026-11-28T16:11:00+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149361"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149361",
+    "timeUnknown": true
    },
    "subject": "오느르 방송 공쥐 !!!!",
    "body": ""
@@ -269,7 +270,8 @@
     "title": "오느룬 스페에서 만나쟈 · 방송 예정",
     "start": "2026-11-27T15:31:59+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148258"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148258",
+    "timeUnknown": true
    },
    "subject": "오느룬 스페에서 만나쟈",
    "body": "크우아ㅏ아앙 \n 시간이 너무너무 애매하다🥺🥺 \n 너무 아쉽디만..~~~ \n 오늘은 이따 밤에 저나갈게에 \n 이따버쟝⭐️🫶🏻 \n 미아내애"
@@ -285,7 +287,8 @@
     "title": "오늘 잛 · 방송 예정",
     "start": "2026-11-27T14:28:40+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148227"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148227",
+    "timeUnknown": true
    },
    "subject": "오늘 잛",
    "body": ""
@@ -464,7 +467,8 @@
     "title": "오늘 방송 는 요 !!! 아르냥 !!!",
     "start": "2026-11-26T14:52:22+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147516"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147516",
+    "timeUnknown": true
    },
    "subject": "오늘 방송 는 요 !!! 아르냥 !!!",
    "body": ""
@@ -513,7 +517,8 @@
     "title": "방송공지",
     "start": "2026-11-26T13:30:28+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147481"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147481",
+    "timeUnknown": true
    },
    "subject": "방송공지",
    "body": ""
@@ -826,7 +831,8 @@
     "title": "나리야. · 방송 예정",
     "start": "2026-11-28T20:07:57+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149712"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149712",
+    "timeUnknown": true
    },
    "subject": "나리야.",
    "body": "저녁방송은 업꼬! \n 이따 저나걸게요 \n 밥머거야겟따 뇸뇸뇸뇸뇸"
@@ -882,7 +888,8 @@
     "title": "오느르은 · 방송 예정",
     "start": "2026-11-28T17:20:06+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1149453",
+    "timeUnknown": true
    },
    "subject": "오느르은",
    "body": ""
@@ -914,7 +921,8 @@
     "title": "오늘은 아주르 프로밀리아!!!!!!!!!!!! · 방송 예정",
     "start": "2026-11-29T18:05:58+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150712"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150712",
+    "timeUnknown": true
    },
    "subject": "오늘은 아주르 프로밀리아!!!!!!!!!!!!",
    "body": ""
@@ -930,7 +938,8 @@
     "title": "오늘 방송은 !",
     "start": "2026-11-29T18:29:36+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150731"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150731",
+    "timeUnknown": true
    },
    "subject": "오늘 방송은 !",
    "body": ""
@@ -987,7 +996,8 @@
     "title": "며칯ㄹ일정 · 방송 예정",
     "start": "2026-11-30T09:51:02+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151516"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151516",
+    "timeUnknown": true
    },
    "subject": "며칯ㄹ일정",
    "body": ""
@@ -1101,7 +1111,8 @@
     "title": "휴...... · 방송 예정",
     "start": "2026-11-30T17:07:13+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151756"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151756",
+    "timeUnknown": true
    },
    "subject": "휴......",
    "body": "방이에요 \n 🥺 \n 벌써 11월의 마지막날이라니... \n 이따가 스페로 만나쟈아아아 \n 시간은 X에서 알려주께 \n 이번주도 홧탱~~~~야‼️ \n 🫶🏻🫶🏻🫶🏻"
@@ -1134,7 +1145,8 @@
     "title": "오늘 방송 공지",
     "start": "2026-11-30T17:12:52+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151763"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151763",
+    "timeUnknown": true
    },
    "subject": "오늘 방송 공지",
    "body": ""
@@ -1224,7 +1236,8 @@
     "title": "오늘 · 방송 예정",
     "start": "2026-11-30T23:13:39+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152191"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152191",
+    "timeUnknown": true
    },
    "subject": "오늘",
    "body": ""
@@ -1397,7 +1410,8 @@
     "title": "오느릉요 · 방송 예정",
     "start": "2026-12-01T16:58:02+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152806"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152806",
+    "timeUnknown": true
    },
    "subject": "오느릉요",
    "body": ""
@@ -1413,7 +1427,8 @@
     "title": "오누ㅜㅇ는 · 방송 예정",
     "start": "2026-12-01T18:01:36+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152884",
+    "timeUnknown": true
    },
    "subject": "오누ㅜㅇ는",
    "body": ""
@@ -1560,7 +1575,8 @@
     "title": "오늘 유니유니는 ~~ · 방송 예정",
     "start": "2026-12-02T13:41:26+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153668",
+    "timeUnknown": true
    },
    "subject": "오늘 유니유니는 ~~",
    "body": ""
@@ -1608,7 +1624,8 @@
     "title": "오늘 고대하덩 합방 · 방송 예정",
     "start": "2026-12-02T16:54:34+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153802"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153802",
+    "timeUnknown": true
    },
    "subject": "오늘 고대하덩 합방",
    "body": ""
@@ -1640,7 +1657,8 @@
     "title": "오누은 · 방송 예정",
     "start": "2026-12-02T17:16:37+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153818"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153818",
+    "timeUnknown": true
    },
    "subject": "오누은",
    "body": ""
@@ -1804,7 +1822,8 @@
     "title": "오늘 방송은 ~~~~~><",
     "start": "2026-12-03T15:58:35+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154873",
+    "timeUnknown": true
    },
    "subject": "오늘 방송은 ~~~~~><",
    "body": ""
@@ -2013,7 +2032,8 @@
     "title": "방송공지",
     "start": "2026-12-04T16:20:16+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155891"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1155891",
+    "timeUnknown": true
    },
    "subject": "방송공지",
    "body": ""
@@ -2141,7 +2161,8 @@
     "title": "오늘 내일 · 방송 예정",
     "start": "2026-12-05T14:06:11+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156793"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156793",
+    "timeUnknown": true
    },
    "subject": "오늘 내일",
    "body": ""
@@ -2229,7 +2250,8 @@
     "title": "오늘 방숭 공지 !!!!! · 방송 예정",
     "start": "2026-12-05T15:27:00+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156874"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1156874",
+    "timeUnknown": true
    },
    "subject": "오늘 방숭 공지 !!!!!",
    "body": "컴퓨터에 갑자기 문제가 생겨서 \n 해결하고 와야할 것 같아요오 !!! 😱 \n 최대한 빨리 해결하고 오겠숩니댜 ... \n 쪼꼼만 기다려죠요 😳"
@@ -2513,7 +2535,8 @@
     "title": "긴급 공지 ! ! · 방송 예정",
     "start": "2026-12-06T21:59:17+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158445"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158445",
+    "timeUnknown": true
    }
   },
   "1158401": {
@@ -2605,12 +2628,13 @@
    "subject": "오늘 휴바앙",
    "body": "어제 말씀 드렸던것처럼 오늘은 휴방입니다!! \n 일정 잘 소화하구 올게요!! \n 저희 내일 만나요 치코💚 \n 밥도 마싯게 먹구요!! \n 리코 생각도 좀 하구요오오!!",
    "record": {
-    "kind": "schedule",
+    "kind": "notice",
     "official": false,
     "name": "유즈하 리코",
-    "title": "오늘 휴바앙 · 방송 예정",
+    "title": "휴방 · 오늘 휴바앙",
     "start": "2026-12-07T16:09:58+09:00",
     "minutes": null,
+    "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159068"
    }
   },
@@ -2651,7 +2675,8 @@
     "title": "오누ㅜ은 · 방송 예정",
     "start": "2026-12-07T17:44:12+09:00",
     "minutes": null,
-    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159151"
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159151",
+    "timeUnknown": true
    }
   },
   "1159122": {

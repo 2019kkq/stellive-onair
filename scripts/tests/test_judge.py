@@ -66,6 +66,7 @@ def main():
             "category": record.get("category"),
             "title": record["title"],
             "start": record["start"],
+            "timeUnknown": record.get("timeUnknown"),
         }
         expect = case["expect"]
         if expect is None:

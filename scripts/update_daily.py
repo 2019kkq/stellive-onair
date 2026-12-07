@@ -56,7 +56,7 @@ MEMBER_MENUS = {
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
-RULE_VERSION = 2          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
+RULE_VERSION = 3          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
 MAX_AGE_DAYS = 3          # 이 기간 안에 올라온 글만 새로 판정한다
 MAX_BODY_PER_RUN = 12     # 한 번에 본문을 확인하는 새 글 수 (카페 부담 제한)
 MAX_RECORDS = 80          # daily.json 에 남기는 최대 레코드 수
@@ -70,6 +70,9 @@ DELAY_SECONDS = 0.7       # 요청 간 지연
 # 휴방·결방 문구. '쉬어갑니다'·'쉬는날'처럼 방송을 쉰다는 말도 같은 뜻으로 본다.
 CANCEL_WORDS = ("휴방", "휴뱅", "결방", "방송없", "방송을쉬", "방송쉼", "방송쉽",
                 "쉬어갑니다", "쉬는날")
+# '휴바앙'·'휴배앵'·'휴바아앙'처럼 모음을 늘여 쓴 휴방 말투. 낱말 목록으로는 잡히지 않아
+# 판정 전에 '휴방'으로 되돌려 놓고 본다(다른 날·지난 날 범위 규칙도 그대로 적용되도록).
+CANCEL_VARIANT_RE = re.compile(r"휴[바배아]+[앙앵]")
 # 지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')은 오늘의 휴방이 아니다.
 CANCEL_PAST_RE = re.compile(
     r"(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)")
@@ -263,7 +266,7 @@ def is_cancel(text):
     지난 날의 휴방을 되짚는 말('목요일이 휴방이였어요')이나 다른 날로 범위를 좁힌
     말('내일은 휴방')은 오늘의 취소가 아니므로 빼고 본다.
     """
-    flat = text.replace(" ", "")
+    flat = CANCEL_VARIANT_RE.sub("휴방", text.replace(" ", ""))
     scoped = CANCEL_OTHER_DAY_RE.sub(" ", flat)
     scoped = CANCEL_PAST_RE.sub(" ", scoped)
     if any(kw in scoped for kw in CANCEL_WORDS):
@@ -368,8 +371,12 @@ def article_to_record(article, menu_id, member, members, readable, body, written
         }
 
     start = resolve_start(text, written)
+    # 본문에서 시각을 읽지 못해(회원 공개 글 포함) 글 작성 시각을 대신 쓴 일정은 '시간 미정'으로 남긴다.
+    # 사이트는 이런 일정을 시각이 지나도 오늘 밤까지 '방송 예정'에 남긴다.
+    time_unknown = start is None
     if start is not None and start - written > timedelta(days=7):  # 날짜를 잘못 읽은 경우
         start = written
+        time_unknown = True
 
     # "오늘 6시 방송, 25일은 휴방" 처럼 한 글에 둘 다 있는 경우가 있어
     # 제목이 휴방을 말하거나, 본문이 오늘 휴방이라고 하면서 방송 시각도 없을 때만
@@ -404,7 +411,7 @@ def article_to_record(article, menu_id, member, members, readable, body, written
     if looks_like_review(text) and not (has_word(text, FUTURE_CUES) or announces_broadcast(text)):
         # 지난 방송을 되짚는 일기·후기 글은 예고가 아니다.
         return None
-    return {
+    record = {
         "kind": "schedule",
         "official": official,
         "name": name,
@@ -413,6 +420,9 @@ def article_to_record(article, menu_id, member, members, readable, body, written
         "minutes": None,
         "url": url,
     }
+    if time_unknown:
+        record["timeUnknown"] = True
+    return record
 
 
 def collect(members, cache, budget, verbose=False):

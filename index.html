@@ -1481,7 +1481,15 @@ const LIVE_REFRESH_MS=60000,SIDE_REFRESH_MS=180000;
 let lastLiveAt=0;
 try{favorites=new Set(JSON.parse(localStorage.stellaFavorites||'[]'))}catch{}
 const historical=()=>saved.filter(e=>e.kind==='history');
-const upcoming=()=>saved.filter(e=>e.kind==='schedule'&&date(e.start)>Date.now()).sort((a,b)=>date(a.start)-date(b.start));
+/* 시각을 못 읽어 작성 시각으로 대신한 일정(timeUnknown)은 그 시각이 지나도 오늘 밤까지
+   '방송 예정'에 남긴다. 단 그 멤버가 이미 치지직에서 방송 중이면 예정이 아니므로 뺀다. */
+const pendingTime=e=>{
+ if(e.kind!=='schedule'||e.timeUnknown!==true)return false;
+ if(dayKey(e.start)!==dayKey(Date.now()))return false;
+ const m=members.find(x=>x.name===e.name);
+ return !(m&&states[m.id]?.status==='live');
+};
+const upcoming=()=>saved.filter(e=>e.kind==='schedule'&&(date(e.start)>Date.now()||pendingTime(e))).sort((a,b)=>date(a.start)-date(b.start));
 function records(){
  const videos = new Map();
  const unmatched = new Map();
@@ -1597,7 +1605,8 @@ function notices(){
 // 방송 일정 탭의 한 줄(예정 방송·방송 기록이 같은 모양을 쓴다).
 function recordRow(e,schedule){
  const m=members.find(x=>x.name===e.name);
- return '<article class="record">'+(m?avatar(m):'')+'<div><small>'+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+fmt(e.start)+' '+(schedule?'예정':(e.published?'게시':'시작')+' · '+lengthText(e.minutes))+'</small></div>'+recordLink(e,schedule)+'</article>';
+ const when=schedule?(e.timeUnknown?'오늘 예정 · 시간 미정':fmt(e.start)+' 예정'):fmt(e.start)+' '+(e.published?'게시':'시작')+' · '+lengthText(e.minutes);
+ return '<article class="record">'+(m?avatar(m):'')+'<div><small>'+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+when+'</small></div>'+recordLink(e,schedule)+'</article>';
 }
 // KST 기준 날짜 키(YYYY-MM-DD). 해외 시간대에서 열어도 한국 날짜로 센다.
 const dayKey=x=>{const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date(x));const at=t=>parts.find(p=>p.type===t).value;return at('year')+'-'+at('month')+'-'+at('day')};
@@ -1621,7 +1630,7 @@ function offPanel(list){
 }
 function showSide(){
  const next=upcoming()[0];
- return '<div class="panel schedule"><div class="subhead"><h2>다가오는 방송</h2><span aria-hidden="true">✧</span></div>'+(next?'<div class="event"><span class="date">'+fmt(next.start,{month:'long',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit'})+'</span><h3>'+esc(next.name)+' · '+esc(next.title)+'</h3>'+link(next.url,'공식 공지 보기')+'</div>':'<p class="note">등록된 방송 예고가 없어요.</p>')+'</div><div class="panel"><div class="subhead"><h2>최근 방송 기록</h2></div>'+records().slice(0,4).map(e=>{const m=members.find(m=>m.name===e.name);return '<a class="tinyrow" href="'+esc(e.url)+'" target="_blank" rel="noopener">'+(m?avatar(m):'')+'<span><b>'+esc(e.name)+'</b><small>'+fmt(e.start,{month:'numeric',day:'numeric'})+' '+(e.published?'게시':'방송')+'</small></span><time>'+lengthText(e.minutes)+'</time></a>'}).join('')+'<button data-page="archive" class="sideall">방송 기록 전체 보기</button></div>';
+ return '<div class="panel schedule"><div class="subhead"><h2>다가오는 방송</h2><span aria-hidden="true">✧</span></div>'+(next?'<div class="event"><span class="date">'+fmt(next.start,{month:'long',day:'numeric',weekday:'short'})+(next.timeUnknown?' · 시간 미정':' '+fmt(next.start,{hour:'2-digit',minute:'2-digit'}))+'</span><h3>'+esc(next.name)+' · '+esc(next.title)+'</h3>'+link(next.url,'공식 공지 보기')+'</div>':'<p class="note">등록된 방송 예고가 없어요.</p>')+'</div><div class="panel"><div class="subhead"><h2>최근 방송 기록</h2></div>'+records().slice(0,4).map(e=>{const m=members.find(m=>m.name===e.name);return '<a class="tinyrow" href="'+esc(e.url)+'" target="_blank" rel="noopener">'+(m?avatar(m):'')+'<span><b>'+esc(e.name)+'</b><small>'+fmt(e.start,{month:'numeric',day:'numeric'})+' '+(e.published?'게시':'방송')+'</small></span><time>'+lengthText(e.minutes)+'</time></a>'}).join('')+'<button data-page="archive" class="sideall">방송 기록 전체 보기</button></div>';
 }
 function chzzkMoreLink(){
  const m=archiveMember?members.find(x=>x.name===archiveMember):null;
