@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:29:00+09:00",
+ "updatedAt": "2026-12-08T03:28:52+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -62,11 +62,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "소통 해용 ㅎ.ㅎ",
    "start": "2026-12-07 18:07:57",
-   "category": "리프 잇 얼론",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22625137/record/62649213/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
@@ -76,7 +75,7 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "월요일 합방하나요?(w.랑)",
+   "title": "여자친구를 소개하나요",
    "start": "2026-12-07 19:58:22",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22627878/record/62653244/thumbnail/image_480.jpg"
