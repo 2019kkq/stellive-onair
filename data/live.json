@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T19:27:49+09:00",
+ "updatedAt": "2026-12-07T20:37:36+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -17,22 +17,24 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "어떻게 사람이",
+   "title": "마르코프 설명회 감상하기",
    "start": "2026-12-07 18:56:28",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22625999/record/62650585/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "호호이~",
-   "start": "2026-12-04 17:25:34",
-   "category": ""
+   "status": "live",
+   "title": "+ㅁ+",
+   "start": "2026-12-07 20:15:07",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22628830/record/62654508/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "부기랑 봇뜌우우우우",
-   "start": "2026-12-05 20:01:19",
-   "category": ""
+   "status": "live",
+   "title": "마르코프 스타팅멤버의 설명회 도방",
+   "start": "2026-12-07 20:02:51",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22628403/record/62653867/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -68,23 +70,24 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "부마얌 ,,,,, ㅎ",
+   "title": "더빙 게임 막차타기 ㅎ,,ㅎ",
    "start": "2026-12-07 18:07:57",
-   "category": "저스트 채팅",
+   "category": "더브 나이트 라이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22625137/record/62649213/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "절대음감 호랑이",
+   "title": "요리랑 랑이랑",
    "start": "2026-12-07 15:29:10",
-   "category": "트롬본 챔프",
+   "category": "캐리 더 글래스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "빵토아와 뿌레드의 협동",
-   "start": "2026-12-06 22:39:31",
-   "category": ""
+   "status": "live",
+   "title": "월요일 합방하나요?(w.랑)",
+   "start": "2026-12-07 19:58:22",
+   "category": "캐리 더 글래스",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22627878/record/62653244/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
