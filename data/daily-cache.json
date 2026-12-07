@@ -2531,6 +2531,23 @@
    "subject": "2026. 12. 06.",
    "body": "",
    "record": null
+  },
+  "1158980": {
+   "menuId": 130,
+   "written": "2026-12-07T12:01:24+09:00",
+   "readable": true,
+   "subject": "스텔라이브 클리셰 하나코 나나 신의상 공개!",
+   "body": "안녕하세요, 파스텔 여러분! \n 스텔라이브 클리셰 하나코 나나님의 새로운 의상이 공개됩니다! \n 과연 어떤 신의상일지! '나나의 신의상 예측 게시판'을 통해 여러분의 창의력을 뽐내 주세요! \n 나나님의 새로운 모습을 많은 관심과 사랑으로 함께해 주시기 바랍니다! \n 하나코 나나 신의상 공개 \n 12월 12일 오후 7시 \n 하나코 나나 치지직 채널 : \n https://chzzk.naver.com/4d812b586ff63f8a2946e64fa860bbf5",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "하나코 나나",
+    "title": "스텔라이브 클리셰 하나코 나나 신의상 공개!",
+    "start": "2026-12-07T12:01:24+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980"
+   }
   }
  }
 }

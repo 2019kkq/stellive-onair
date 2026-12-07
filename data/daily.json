@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": true,
+   "name": "하나코 나나",
+   "title": "스텔라이브 클리셰 하나코 나나 신의상 공개!",
+   "start": "2026-12-07T12:01:24+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "시즈키 토아",
@@ -381,5 +391,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-07T09:58:05+09:00"
+ "updatedAt": "2026-12-07T12:29:01+09:00"
 }
