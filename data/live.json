@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T18:06:44+09:00",
+ "updatedAt": "2026-12-07T19:27:49+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "유니유니가 와써",
    "start": "2026-12-07 17:03:32",
-   "category": "저스트 채팅",
+   "category": "뱀파이어 서바이버즈",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -16,10 +16,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22624376/record/62647428/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "진짜 공겜시작",
-   "start": "2026-12-05 17:11:27",
-   "category": ""
+   "status": "live",
+   "title": "어떻게 사람이",
+   "start": "2026-12-07 18:56:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22625999/record/62650585/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -47,9 +48,9 @@
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
-   "title": "99% 당첨",
+   "title": "훈수해도모름",
    "start": "2026-12-07 17:57:14",
-   "category": "저스트 채팅",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22624785/record/62648724/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
@@ -66,16 +67,17 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
+   "status": "live",
    "title": "부마얌 ,,,,, ㅎ",
-   "start": "2026-12-07 17:54:53",
-   "category": ""
+   "start": "2026-12-07 18:07:57",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22625137/record/62649213/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "안무서움",
+   "title": "절대음감 호랑이",
    "start": "2026-12-07 15:29:10",
-   "category": "고시원",
+   "category": "트롬본 챔프",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
