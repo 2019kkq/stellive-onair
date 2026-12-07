@@ -51,7 +51,7 @@ const UA =
   '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 const MAX_AGE_DAYS = 3; // 이 기간 안에 올라온 글만 새로 판정한다
-const RULE_VERSION = 3; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
+const RULE_VERSION = 4; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
 const MAX_BODY_PER_RUN = 20; // 요청 한 번에 본문을 확인하는 글 수 (카페 부담 제한)
 const MAX_RECORDS = 80; // data/daily.json 과 같은 상한
 const RETENTION_NOTICE_DAYS = 14;
@@ -71,8 +71,13 @@ const CANCEL_VARIANT_RE = /휴[바배아]+[앙앵]/;
 const CANCEL_PAST_RE =
   /(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)/g;
 // 다른 날로 범위를 좁힌 휴방('내일은 휴방')은 오늘의 취소가 아니다.
+// 다만 같은 문장이 '어제 말씀드렸던것처럼 오늘은 휴방'처럼 오늘을 가리키면 오늘의 휴방이다.
 const CANCEL_OTHER_DAY_RE =
   /(?:어제|어저께|그저께|지난|저번|전날|내일|명일|모레|다음날)[^.\n!?]{0,12}(?:휴방|휴뱅|결방|방송없)/g;
+const TODAY_IN_SPAN_RE = /오늘|오눌|오느|오뉼|오뉴|오누|오능/;
+function dropOtherDayCancel(flat) {
+  return flat.replace(CANCEL_OTHER_DAY_RE, (span) => (TODAY_IN_SPAN_RE.test(span) ? span : ' '));
+}
 // '오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 글은 휴방 글이 아니다.
 const BROADCAST_ON_RE =
   /(?:방송|방숑|방소|방성|생방|합방)(?:은|는|도|이|가)?(?:있|합니다|해요|할게|할께|하겠|킬|켤|켜|올)/g;
@@ -280,7 +285,7 @@ function resolveStart(text, refMs) {
 // ---------------------------------------------------------------- 분류
 function isCancel(text) {
   const flat = String(text || '').replace(/ /g, '').replace(CANCEL_VARIANT_RE, '휴방');
-  const scoped = flat.replace(CANCEL_OTHER_DAY_RE, ' ').replace(CANCEL_PAST_RE, ' ');
+  const scoped = dropOtherDayCancel(flat).replace(CANCEL_PAST_RE, ' ');
   if (CANCEL_WORDS.some((kw) => scoped.includes(kw))) return true;
   return scoped.includes('방송') && (scoped.includes('취소') || scoped.includes('연기'));
 }

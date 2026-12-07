@@ -56,7 +56,7 @@ MEMBER_MENUS = {
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
-RULE_VERSION = 3          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
+RULE_VERSION = 4          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
 MAX_AGE_DAYS = 3          # 이 기간 안에 올라온 글만 새로 판정한다
 MAX_BODY_PER_RUN = 12     # 한 번에 본문을 확인하는 새 글 수 (카페 부담 제한)
 MAX_RECORDS = 80          # daily.json 에 남기는 최대 레코드 수
@@ -77,8 +77,15 @@ CANCEL_VARIANT_RE = re.compile(r"휴[바배아]+[앙앵]")
 CANCEL_PAST_RE = re.compile(
     r"(?:휴방|휴뱅|결방|방송없)(?:이|은|는|도)?(?:였|이였|이었|였어|였습니다|였는데|했|해써|했어|했습니다)")
 # 다른 날로 범위를 좁힌 휴방('내일은 휴방')은 오늘의 취소가 아니다.
+# 다만 같은 문장이 '어제 말씀드렸던것처럼 오늘은 휴방'처럼 오늘을 가리키면 오늘의 휴방이다.
 CANCEL_OTHER_DAY_RE = re.compile(
     r"(?:어제|어저께|그저께|지난|저번|전날|내일|명일|모레|다음날)[^.\n!?]{0,12}(?:휴방|휴뱅|결방|방송없)")
+TODAY_IN_SPAN_RE = re.compile(r"오늘|오눌|오느|오뉼|오뉴|오누|오능")
+
+
+def drop_other_day_cancel(flat):
+    return CANCEL_OTHER_DAY_RE.sub(
+        lambda m: m.group(0) if TODAY_IN_SPAN_RE.search(m.group(0)) else " ", flat)
 # '오늘 방송은 있습니다'처럼 방송이 있다고 밝힌 글은 휴방 글이 아니다.
 BROADCAST_ON_RE = re.compile(
     r"(?:방송|방숑|방소|방성|생방|합방)(?:은|는|도|이|가)?(?:있|합니다|해요|할게|할께|하겠|킬|켤|켜|올)")
@@ -267,7 +274,7 @@ def is_cancel(text):
     말('내일은 휴방')은 오늘의 취소가 아니므로 빼고 본다.
     """
     flat = CANCEL_VARIANT_RE.sub("휴방", text.replace(" ", ""))
-    scoped = CANCEL_OTHER_DAY_RE.sub(" ", flat)
+    scoped = drop_other_day_cancel(flat)
     scoped = CANCEL_PAST_RE.sub(" ", scoped)
     if any(kw in scoped for kw in CANCEL_WORDS):
         return True
