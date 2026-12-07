@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-07T20:37:36+09:00",
+ "updatedAt": "2026-12-07T21:39:10+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "유니유니가 와써",
    "start": "2026-12-07 17:03:32",
-   "category": "뱀파이어 서바이버즈",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
-   "title": "넥서스 아니마 나오기 전에 마지막!",
+   "title": "테라리아 잠깐 5일차 렛츠고!",
    "start": "2026-12-07 17:26:29",
-   "category": "붕괴: 넥서스 아니마",
+   "category": "테라리아",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22624376/record/62647428/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
@@ -26,7 +26,7 @@
    "status": "live",
    "title": "+ㅁ+",
    "start": "2026-12-07 20:15:07",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22628830/record/62654508/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
