@@ -2565,6 +2565,22 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159018"
    }
+  },
+  "1159033": {
+   "menuId": 430,
+   "written": "2026-12-07T14:14:25+09:00",
+   "readable": true,
+   "subject": "오늘 랑이 방송",
+   "body": "3:30 에 올게요!!!!!!! \n 그리구 오늘 저녁 8시에 요리랑 합방이 있어욧~~~🐯👻 \n 요리가 저번에 말한 선물이 뭘까 기대가되네요..ㅎㅁㅎ \n 최근 스케쥴이 합방이 몰려있어서 \n 호치들이랑 진득한 시간을 못보내는게 \n 넘 아쉬워서 최대한 빨리 오려구합니다아아아아 \n 🥹 \n 호치들이 나를 행복하게 해쥬는만큼 \n 랑이두 호치에게 행복을 주고싶소!!!!!!! \n 오늘두 재미께 놀쟈아 \n 호치 고마워요",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘 랑이 방송",
+    "start": "2026-12-07T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159033"
+   }
   }
  }
 }

@@ -1,6 +1,15 @@
 {
  "records": [
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘 랑이 방송",
+   "start": "2026-12-07T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159033"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -401,5 +410,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-07T13:48:31+09:00"
+ "updatedAt": "2026-12-07T14:55:53+09:00"
 }
