@@ -10,6 +10,24 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159033"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-07T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159073"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 휴바앙 · 방송 예정",
+   "start": "2026-12-07T16:09:58+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159068"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -410,5 +428,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-07T14:55:53+09:00"
+ "updatedAt": "2026-12-07T16:29:10+09:00"
 }

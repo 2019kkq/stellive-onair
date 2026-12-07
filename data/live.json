@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:55:53+09:00",
+ "updatedAt": "2026-12-07T16:29:10+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -68,10 +68,11 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "랑 이 우 승 ㅋ.ㅋ",
-   "start": "2026-12-06 16:57:26",
-   "category": ""
+   "status": "live",
+   "title": "월요일입니닷~~~!!!!!!",
+   "start": "2026-12-07 15:29:10",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",

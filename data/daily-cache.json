@@ -2581,6 +2581,54 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159033"
    }
+  },
+  "1159073": {
+   "menuId": 251,
+   "written": "2026-12-07T16:14:47+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 6시에 와요! \n 오늘은 쥔짜 롤체 핡거에요 진짜입니다 real \n 좀 이따 봐요 쿠리미들!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-07T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159073"
+   }
+  },
+  "1159068": {
+   "menuId": 253,
+   "written": "2026-12-07T16:09:58+09:00",
+   "readable": true,
+   "subject": "오늘 휴바앙",
+   "body": "어제 말씀 드렸던것처럼 오늘은 휴방입니다!! \n 일정 잘 소화하구 올게요!! \n 저희 내일 만나요 치코💚 \n 밥도 마싯게 먹구요!! \n 리코 생각도 좀 하구요오오!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 휴바앙 · 방송 예정",
+    "start": "2026-12-07T16:09:58+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159068"
+   }
+  },
+  "1159067": {
+   "menuId": 252,
+   "written": "2026-12-07T16:09:29+09:00",
+   "readable": true,
+   "subject": "5시ㅣㅇ이이이ㅣ이",
+   "body": "안녕? 나는 나나라고 해잉 \n 5시에 오꺠!!! \n 오늘은 수다떨구 마마재할거가태 \n 좀이따부쟈",
+   "record": null
+  },
+  "1159060": {
+   "menuId": 134,
+   "written": "2026-12-07T15:42:15+09:00",
+   "readable": false,
+   "subject": "월요일 유니유니",
+   "body": "",
+   "record": null
   }
  }
 }
