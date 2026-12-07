@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T23:04:19+09:00",
+ "updatedAt": "2026-12-08T00:12:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -9,11 +9,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "테라리아 잠깐 5일차 렛츠고!",
    "start": "2026-12-07 17:26:29",
-   "category": "테라리아",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22624376/record/62647428/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
@@ -23,11 +22,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22625999/record/62650585/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "+ㅁ+",
    "start": "2026-12-07 20:15:07",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22628830/record/62654508/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -77,14 +75,14 @@
    "status": "live",
    "title": "요리랑 랑이랑",
    "start": "2026-12-07 15:29:10",
-   "category": "캐리 더 글래스",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
    "title": "월요일 합방하나요?(w.랑)",
    "start": "2026-12-07 19:58:22",
-   "category": "캐리 더 글래스",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22627878/record/62653244/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
