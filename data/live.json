@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-08T00:12:32+09:00",
+ "updatedAt": "2026-12-08T01:26:25+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "인생 첫 야스오",
    "start": "2026-12-07 17:03:32",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -15,11 +14,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "고도의 유대감으로 스텔라이브 멤버들 뽑기",
    "start": "2026-12-07 18:56:28",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22625999/record/62650585/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -28,11 +26,10 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
+   "status": "off",
    "title": "기분탓인데기분탓인가?기분 아 기분탓게임",
    "start": "2026-12-07 20:02:51",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22628403/record/62653867/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -72,11 +69,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22625137/record/62649213/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "요리랑 랑이랑",
    "start": "2026-12-07 15:29:10",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
