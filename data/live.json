@@ -1,17 +1,19 @@
 {
- "updatedAt": "2026-12-07T16:29:10+09:00",
+ "updatedAt": "2026-12-07T18:06:44+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "4기생 기강 잡기 vs랑",
-   "start": "2026-12-06 11:05:22",
-   "category": ""
+   "status": "live",
+   "title": "유니유니가 와써",
+   "start": "2026-12-07 17:03:32",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22624099/record/62646968/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "테라리아 4일차! 오늘은 붉은 지역(이름 까먹음) 탐험가기!",
-   "start": "2026-12-05 15:57:33",
-   "category": ""
+   "status": "live",
+   "title": "넥서스 아니마 나오기 전에 마지막!",
+   "start": "2026-12-07 17:26:29",
+   "category": "붕괴: 넥서스 아니마",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22624376/record/62647428/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -44,16 +46,18 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "[광고] 쁘띠플래닛 타비선배와 부키와 함께 힐링하기!!!!",
-   "start": "2026-12-06 18:48:51",
-   "category": ""
+   "status": "live",
+   "title": "99% 당첨",
+   "start": "2026-12-07 17:57:14",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22624785/record/62648724/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "일요일을 어떻게 보내야 할까",
-   "start": "2026-12-06 19:11:06",
-   "category": ""
+   "status": "live",
+   "title": "마마재의 월요일이야.",
+   "start": "2026-12-07 17:01:21",
+   "category": "마법소녀의 마녀재판",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22624057/record/62646912/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -63,15 +67,15 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
-   "title": "버튜버를 키워보겠습니다",
-   "start": "2026-12-05 15:51:20",
+   "title": "부마얌 ,,,,, ㅎ",
+   "start": "2026-12-07 17:54:53",
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "월요일입니닷~~~!!!!!!",
+   "title": "안무서움",
    "start": "2026-12-07 15:29:10",
-   "category": "저스트 채팅",
+   "category": "고시원",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22622887/record/62645141/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
