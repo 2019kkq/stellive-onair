@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T21:49:25+09:00",
+ "updatedAt": "2026-12-08T23:03:43+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -44,9 +44,9 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "오랜만에 공겜....",
+   "title": "힐링이 필요해",
    "start": "2026-12-08 18:00:59",
-   "category": "환원 : 디보션",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22642391/record/62672920/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
@@ -91,7 +91,7 @@
    "status": "live",
    "title": "정실을 구하려고 왔습니다!",
    "start": "2026-12-08 16:27:14",
-   "category": "언패킹",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22641039/record/62670799/thumbnail/image_480.jpg"
   }
  }
