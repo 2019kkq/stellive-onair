@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:48:54+09:00",
+ "updatedAt": "2026-12-08T17:16:44+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "+ㅁ+",
-   "start": "2026-12-07 20:15:07",
-   "category": ""
+   "status": "live",
+   "title": "아나따ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ",
+   "start": "2026-12-08 16:30:01",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22641067/record/62670839/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -56,10 +57,11 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "안냥 우중충한 하늘아",
-   "start": "2026-12-06 15:59:23",
-   "category": ""
+   "status": "live",
+   "title": "하이욘사",
+   "start": "2026-12-08 17:00:56",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22641463/record/62671387/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -80,10 +82,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "목에 저주 크리티컬 떴다",
-   "start": "2026-12-06 15:23:11",
-   "category": ""
+   "status": "live",
+   "title": "정실을 구하려고 왔습니다!",
+   "start": "2026-12-08 16:27:14",
+   "category": "점프 킹",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22641039/record/62670799/thumbnail/image_480.jpg"
   }
  }
 }

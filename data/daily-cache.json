@@ -2808,6 +2808,55 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159847"
    }
+  },
+  "1159932": {
+   "menuId": 250,
+   "written": "2026-12-08T17:12:29+09:00",
+   "readable": true,
+   "subject": "오느르으으으으ㅡㅡ으ㅡ은",
+   "body": "슈업끝 \n 밥먹고 6시쯤에 오께요이!!!!!!! \n 이따보쟈 \n 흐아ㅏ아ㅏ아품",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오느르으으으으ㅡㅡ으ㅡ은 · 방송 예정",
+    "start": "2026-12-08T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159932"
+   }
+  },
+  "1159888": {
+   "menuId": 252,
+   "written": "2026-12-08T16:21:53+09:00",
+   "readable": true,
+   "subject": "오늘은 6시 30분에!!!",
+   "body": "6시 30분에 오꺠요~!!! \n 오늘은 7시에 덥나이트해요~!! 더빙겜!!! \n 핑맨님, 소연님, 너불님, 사장님 그리고 저! \n 이렇게 진행할 예정입니다 \n 뭔가 좀 떨리기도 하고 재밌을 것 같기도 하고 ㅋㅋㅋㅋ \n 밥 잘챙겨먹구 좀 이따 봅시다~!!1",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘은 6시 30분에!!!",
+    "start": "2026-12-08T18:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159888"
+   }
+  },
+  "1159875": {
+   "menuId": 429,
+   "written": "2026-12-08T16:04:17+09:00",
+   "readable": true,
+   "subject": "휴방 공지 !!!!!",
+   "body": "안냥하세요 !!! \n 오늘은 휴방입니댯 \n 내일 또 재밌눈 방송으로 만냐요 🫧🩷",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "휴방 공지 !!!!!",
+    "start": "2026-12-08T16:04:17+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159875"
+   }
   }
  }
 }
