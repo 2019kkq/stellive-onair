@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-08T19:40:12+09:00",
+ "updatedAt": "2026-12-08T20:41:02+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "한국 3일차",
+   "title": "한국 3일차 명작이라던 게임 해볼게용",
    "start": "2026-12-08 18:32:04",
-   "category": "저스트 채팅",
+   "category": "Ib",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22643027/record/62673936/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -91,7 +91,7 @@
    "status": "live",
    "title": "정실을 구하려고 왔습니다!",
    "start": "2026-12-08 16:27:14",
-   "category": "점프 킹",
+   "category": "언패킹",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22641039/record/62670799/thumbnail/image_480.jpg"
   }
  }
