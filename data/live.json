@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-09T00:10:39+09:00",
+ "updatedAt": "2026-12-09T01:20:35+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "한국 3일차 명작이라던 게임 해볼게용",
    "start": "2026-12-08 18:32:04",
-   "category": "Ib",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22643027/record/62673936/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -35,11 +34,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22648407/record/62681574/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
-   "title": "미소녀랑 술 펑펑 마시면서 하하호호 웃는 게임",
+   "status": "off",
+   "title": "흑흑흑ㅎㄱ흑흑흑흑ㅎㄱ흑ㅎㄱ흑 난 왜 이렇게 멍청한 걸까...",
    "start": "2026-12-08 17:56:08",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22642179/record/62672647/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
