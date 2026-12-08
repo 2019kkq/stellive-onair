@@ -96,24 +96,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "토요리 합방 공지 !!! · 방송 예정",
-   "start": "2026-12-06T21:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158307"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "히요리x토아 합방 ! ! · 방송 예정",
-   "start": "2026-12-06T21:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158351"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -404,5 +386,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-08T09:00:37+09:00"
+ "updatedAt": "2026-12-08T10:15:49+09:00"
 }
