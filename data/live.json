@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T23:03:43+09:00",
+ "updatedAt": "2026-12-09T00:10:39+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -22,11 +22,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22642533/record/62673130/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
-   "title": "당근 10000000개 뽑는게임",
+   "status": "off",
+   "title": "끼야얏",
    "start": "2026-12-08 16:30:01",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22641067/record/62670839/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -44,7 +43,7 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "힐링이 필요해",
+   "title": "흥얼흥얼광질타임",
    "start": "2026-12-08 18:00:59",
    "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22642391/record/62672920/thumbnail/image_480.jpg"
@@ -56,18 +55,16 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "우와 더빙게엠 (w. 핑맨님, 강소연님, 너불님, 사장님)",
    "start": "2026-12-08 18:30:13",
-   "category": "더브 나이트 라이브",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22642974/record/62673854/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "스텔마크 후열 드갖네에",
    "start": "2026-12-08 17:00:56",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22641463/record/62671387/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -88,11 +85,10 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "정실을 구하려고 왔습니다!",
    "start": "2026-12-08 16:27:14",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22641039/record/62670799/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
