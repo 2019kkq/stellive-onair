@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-08T17:16:44+09:00",
+ "updatedAt": "2026-12-08T18:37:53+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "인생 첫 야스오",
-   "start": "2026-12-07 17:03:32",
-   "category": ""
+   "status": "live",
+   "title": "한국 3일차",
+   "start": "2026-12-08 18:32:04",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22643027/record/62673936/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -14,35 +15,39 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "고도의 유대감으로 스텔라이브 멤버들 뽑기",
-   "start": "2026-12-07 18:56:28",
-   "category": ""
+   "status": "live",
+   "title": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,오늘내세상이",
+   "start": "2026-12-08 18:05:31",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22642533/record/62673130/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "아나따ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ",
+   "title": "당근 10000000개 뽑는게임",
    "start": "2026-12-08 16:30:01",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22641067/record/62670839/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "기분탓인데기분탓인가?기분 아 기분탓게임",
-   "start": "2026-12-07 20:02:51",
-   "category": ""
+   "status": "live",
+   "title": "뭔가 재밋는걸 할 것 같은 날",
+   "start": "2026-12-08 18:29:21",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22642950/record/62673819/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "땁비입미닷",
-   "start": "2026-12-06 16:44:27",
-   "category": ""
+   "status": "live",
+   "title": "얘 겨울 귤이 맛있단다",
+   "start": "2026-12-08 17:56:08",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22642179/record/62672647/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "레베루업",
-   "start": "2026-12-06 18:00:51",
-   "category": ""
+   "status": "live",
+   "title": "끄아아아아아아아아ㅏ아아아아",
+   "start": "2026-12-08 18:00:59",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22642391/record/62672920/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -51,10 +56,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "마마재의 월요일이야.",
-   "start": "2026-12-07 17:01:21",
-   "category": ""
+   "status": "live",
+   "title": "우와 나 더빙겜 또해 재밌겠댜",
+   "start": "2026-12-08 18:30:13",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22642974/record/62673854/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",

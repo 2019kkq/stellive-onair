@@ -2857,6 +2857,39 @@
     "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159875"
    }
+  },
+  "1159977": {
+   "menuId": 149,
+   "written": "2026-12-08T17:54:00+09:00",
+   "readable": false,
+   "subject": "… 오눌 합독 광고하고 마쿠",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "… 오눌 합독 광고하고 마쿠 · 방송 예정",
+    "start": "2026-12-08T17:54:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159977",
+    "timeUnknown": true
+   }
+  },
+  "1159951": {
+   "menuId": 134,
+   "written": "2026-12-08T17:34:27+09:00",
+   "readable": false,
+   "subject": "화요일 유니유니",
+   "body": "",
+   "record": null
+  },
+  "1159947": {
+   "menuId": 151,
+   "written": "2026-12-08T17:32:33+09:00",
+   "readable": false,
+   "subject": "어누ㅡㅇㅇ",
+   "body": "",
+   "record": null
   }
  }
 }

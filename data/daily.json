@@ -21,6 +21,16 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "시라유키 히나",
+   "title": "… 오눌 합독 광고하고 마쿠 · 방송 예정",
+   "start": "2026-12-08T17:54:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159977",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "유즈하 리코",
    "title": "오늘 방송",
    "start": "2026-12-08T17:00:00+09:00",
@@ -442,5 +452,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-08T17:16:44+09:00"
+ "updatedAt": "2026-12-08T18:37:54+09:00"
 }
