@@ -2751,6 +2751,63 @@
     "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159090"
    }
+  },
+  "1159866": {
+   "menuId": 430,
+   "written": "2026-12-08T15:30:15+09:00",
+   "readable": true,
+   "subject": "휴방이에용",
+   "body": "오늘은 랑이 휴방입니닷!!!!!!! \n 열씨미 일하구 오께 \n 호치두 오늘 푹 쉬어 \n 🧡🧡🧡🧡",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "휴방이에용",
+    "start": "2026-12-08T15:30:15+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159866"
+   }
+  },
+  "1159861": {
+   "menuId": 432,
+   "written": "2026-12-08T15:16:25+09:00",
+   "readable": true,
+   "subject": "오늘!!",
+   "body": "4시 30분에 올께요옹!! \n 좀 이따 봐요오😚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-08T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159861"
+   }
+  },
+  "1159855": {
+   "menuId": 152,
+   "written": "2026-12-08T15:05:30+09:00",
+   "readable": false,
+   "subject": "아뇽 따비에여",
+   "body": "",
+   "record": null
+  },
+  "1159847": {
+   "menuId": 253,
+   "written": "2026-12-08T14:58:24+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "5시에 킬거같아용!! \n 좀따만나요오옹ㅇ",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-08T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159847"
+   }
   }
  }
 }

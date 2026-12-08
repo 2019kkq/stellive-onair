@@ -3,6 +3,34 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송",
+   "start": "2026-12-08T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159847"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-08T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159861"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "휴방이에용",
+   "start": "2026-12-08T15:30:15+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159866"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "오늘 랑이 방송",
    "start": "2026-12-07T20:00:00+09:00",
@@ -386,5 +414,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-08T10:15:49+09:00"
+ "updatedAt": "2026-12-08T15:48:54+09:00"
 }
