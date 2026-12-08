@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T04:30:43+09:00",
+ "updatedAt": "2026-12-09T05:28:38+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -26,11 +26,10 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
+   "status": "off",
    "title": "[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기",
    "start": "2026-12-08 21:13:58",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22648407/record/62681574/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
