@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "휴방 · 화요일은 . . !",
+   "start": "2026-12-08T19:11:39+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160077"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "하나코 나나",
@@ -452,5 +462,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-08T18:37:54+09:00"
+ "updatedAt": "2026-12-08T19:40:12+09:00"
 }
