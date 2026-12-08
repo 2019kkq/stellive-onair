@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T01:20:35+09:00",
+ "updatedAt": "2026-12-09T02:28:55+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -40,11 +40,10 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "흥얼흥얼광질타임",
    "start": "2026-12-08 18:00:59",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22642391/record/62672920/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
