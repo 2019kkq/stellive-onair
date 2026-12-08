@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T02:28:55+09:00",
+ "updatedAt": "2026-12-09T03:22:34+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,11 +14,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "[마르코프] 히나식 오픈런 하기",
    "start": "2026-12-08 18:05:31",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22642533/record/62673130/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
