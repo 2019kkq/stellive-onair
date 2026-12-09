@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:24:19+09:00",
+ "updatedAt": "2026-12-09T17:30:31+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "끼야얏",
-   "start": "2026-12-08 16:30:01",
-   "category": ""
+   "status": "live",
+   "title": "술 머글개요 빵야",
+   "start": "2026-12-09 17:13:46",
+   "category": "퓨키 가디스 샷 트릭",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22659593/record/62697344/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -62,16 +63,17 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "소통 해용 ㅎ.ㅎ",
-   "start": "2026-12-07 18:07:57",
-   "category": ""
+   "status": "live",
+   "title": "첫 미연시 러부딜리버리 !!!!",
+   "start": "2026-12-09 15:53:39",
+   "category": "러브 딜리버리"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "요리랑 랑이랑",
-   "start": "2026-12-07 15:29:10",
-   "category": ""
+   "status": "live",
+   "title": "그건..",
+   "start": "2026-12-09 16:42:31",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22659077/record/62696588/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -80,10 +82,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "정실을 구하려고 왔습니다!",
-   "start": "2026-12-08 16:27:14",
-   "category": ""
+   "status": "live",
+   "title": "앗 실수.",
+   "start": "2026-12-09 16:28:15",
+   "category": "친구모아 아일랜드 두근두근 라이프",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22658910/record/62696373/thumbnail/image_480.jpg"
   }
  }
 }

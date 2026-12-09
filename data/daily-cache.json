@@ -2963,6 +2963,97 @@
    "subject": "포기란 배추 셀 때나 하는 말",
    "body": "",
    "record": null
+  },
+  "1160901": {
+   "menuId": 252,
+   "written": "2026-12-09T16:55:05+09:00",
+   "readable": true,
+   "subject": "나나 휴방인거 알즤요!?",
+   "body": "계속 이야기하긴 했지만! \n 그래도 방송 못 본 친구들 있을 수 있으니까!!! \n 이번 주 휴방 오늘이랑 금요일이에용!!! \n 다들 오늘 빠이팅하쎄용용",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "나나 휴방인거 알즤요!?",
+    "start": "2026-12-09T16:55:05+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160901"
+   }
+  },
+  "1160895": {
+   "menuId": 430,
+   "written": "2026-12-09T16:40:19+09:00",
+   "readable": true,
+   "subject": "미아내 호치야.......🥺🥺🥺",
+   "body": "좀전까진 문제 없었는데...ㅠㅜ \n 빨리 해결해보깨 미아내요.............",
+   "record": null
+  },
+  "1160892": {
+   "menuId": 382,
+   "written": "2026-12-09T16:36:11+09:00",
+   "readable": true,
+   "subject": "12월 9일 방송 일정!",
+   "body": "오늘의 방송은 오후 8시부터 시작합니다! \n 실버팰리스, 무한대 공방을 챙겨봅니다! \n 게임을 하고싶긴 한데 일단 고민중입니닷 \n 이따 저녁에 봐요오오옹",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 9일 방송 일정!",
+    "start": "2026-12-09T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160892"
+   }
+  },
+  "1160860": {
+   "menuId": 250,
+   "written": "2026-12-09T16:03:36+09:00",
+   "readable": true,
+   "subject": "지 공 방 휴 방 공 지 !",
+   "body": "오늘은 얘기한대로 휴방임니다! \n 일정 진행즁! \n 이나리도 오늘 하루 잘 보내고 푹 쉬고 \n 또 여우신 놀아주러 신사에 놀로와!!!! \n 알라부💜 \n 그리고 마니해 생각. 조금은 구라임",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "지 공 방 휴 방 공 지 !",
+    "start": "2026-12-09T16:03:36+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160860"
+   }
+  },
+  "1160856": {
+   "menuId": 253,
+   "written": "2026-12-09T16:01:23+09:00",
+   "readable": true,
+   "subject": "오늘 휴방",
+   "body": "오늘 말했다시피 휴방입니다아!! \n 아침부터 바빠서 흑.. 졸려 눈이 감길라그래 아직 밥도 못먹었어잉 ㅠㅠ \n 치코는 잘 챙겨머거야해 \n 근데 나없이 너무 마싯는거 먹지는 말구 ㅎ🥺 \n 다랑행💚",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 휴방",
+    "start": "2026-12-09T16:01:23+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160856"
+   }
+  },
+  "1160840": {
+   "menuId": 430,
+   "written": "2026-12-09T15:34:39+09:00",
+   "readable": true,
+   "subject": "오늘의 방송!!!!!!!",
+   "body": "오느른용 \n 4:30에 옵니다!!!!!!!!!!!!!!!!! \n 오늘은 짧방일 것 가타요🥲 \n 왜냐면 그건..",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘의 방송!!!!!!!",
+    "start": "2026-12-09T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160840"
+   }
   }
  }
 }

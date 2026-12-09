@@ -3,11 +3,59 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 9일 방송 일정!",
+   "start": "2026-12-09T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160892"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "나나 휴방인거 알즤요!?",
+   "start": "2026-12-09T16:55:05+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160901"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "오늘!! · 방송 예정",
    "start": "2026-12-09T16:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160817"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘의 방송!!!!!!!",
+   "start": "2026-12-09T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160840"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "지 공 방 휴 방 공 지 !",
+   "start": "2026-12-09T16:03:36+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160860"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 휴방",
+   "start": "2026-12-09T16:01:23+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160856"
   },
   {
    "kind": "schedule",
@@ -425,5 +473,5 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147052"
   }
  ],
- "updatedAt": "2026-12-09T15:24:19+09:00"
+ "updatedAt": "2026-12-09T17:30:31+09:00"
 }
