@@ -3054,6 +3054,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160840"
    }
+  },
+  "1160938": {
+   "menuId": 431,
+   "written": "2026-12-09T17:46:58+09:00",
+   "readable": true,
+   "subject": "수요일 ! !",
+   "body": "하요링!! 오늘은! \n 오후 9시 방송이에요!!👻 \n 내일은 오전 일정이 잇는 날이라서 \n 평소보다는 짧방이 됩니닷🥲 \n 이따 저녁밥도 맛있게 먹구 \n 방도 따뜻하게 하구! \n 방송에서 만나요 도리이!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "수요일 ! ! · 방송 예정",
+    "start": "2026-12-10T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160938"
+   }
   }
  }
 }

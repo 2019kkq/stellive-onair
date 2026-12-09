@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:30:31+09:00",
+ "updatedAt": "2026-12-09T19:23:16+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -33,10 +33,11 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "흑흑흑ㅎㄱ흑흑흑흑ㅎㄱ흑ㅎㄱ흑 난 왜 이렇게 멍청한 걸까...",
-   "start": "2026-12-08 17:56:08",
-   "category": ""
+   "status": "live",
+   "title": "진짜 뒤12져따",
+   "start": "2026-12-09 17:51:52",
+   "category": "퓨키 가디스 샷 트릭",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22660117/record/62698240/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -69,11 +70,10 @@
    "category": "러브 딜리버리"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "그건..",
    "start": "2026-12-09 16:42:31",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22659077/record/62696588/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
