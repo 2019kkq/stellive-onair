@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T03:27:10+09:00",
+ "updatedAt": "2026-12-10T04:42:00+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -62,10 +62,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
-   "title": "첫 미연시 러부딜리버리 !!!!",
+   "status": "off",
+   "title": "첫 미연시 러부딜리버리 완 !!!!",
    "start": "2026-12-09 15:53:39",
-   "category": "러브 딜리버리"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
