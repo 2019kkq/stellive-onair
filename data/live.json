@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:23:23+09:00",
+ "updatedAt": "2026-12-10T02:06:39+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,17 +8,16 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "예쁜 여신님과 술게임 하는 게임",
    "start": "2026-12-09 19:53:39",
-   "category": "퓨키 가디스 샷 트릭",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22663256/record/62704075/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
    "title": "사람이 되고 싶어요",
    "start": "2026-12-09 19:59:44",
-   "category": "마인크래프트",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22663621/record/62704600/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
@@ -34,11 +33,10 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "츄츄는 중대사항이야",
    "start": "2026-12-09 17:51:52",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22660117/record/62698240/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -80,7 +78,7 @@
    "status": "live",
    "title": "크헉 수요일?!!",
    "start": "2026-12-09 21:00:28",
-   "category": "종합 게임",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22665973/record/62707930/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
