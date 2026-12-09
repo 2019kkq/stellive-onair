@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:23:16+09:00",
+ "updatedAt": "2026-12-09T21:02:06+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,16 +8,18 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "테라리아 잠깐 5일차 렛츠고!",
-   "start": "2026-12-07 17:26:29",
-   "category": ""
+   "status": "live",
+   "title": "이환 공방 구경하기",
+   "start": "2026-12-09 19:53:39",
+   "category": "이환",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22663256/record/62704075/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "[마르코프] 히나식 오픈런 하기",
-   "start": "2026-12-08 18:05:31",
-   "category": ""
+   "status": "live",
+   "title": "사람 언저리",
+   "start": "2026-12-09 19:59:44",
+   "category": "마인크래프트",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22663621/record/62704600/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
@@ -76,10 +78,11 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "새벽..... 하나요",
-   "start": "2026-12-07 19:58:22",
-   "category": ""
+   "status": "live",
+   "title": "크헉 수요일?!!",
+   "start": "2026-12-09 21:00:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22665973/record/62707930/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
