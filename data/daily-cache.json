@@ -3127,6 +3127,104 @@
    "subject": "나다ㅏ아ㅏ아앙아아아아아아아아아아아아아아아아아ㅏ아아ㅏ아아아아아아아아아아아앙아ㅏㅇ아아아아야ㅏ아아아ㅏ앙아ㅏ아",
    "body": "",
    "record": null
+  },
+  "1161577": {
+   "menuId": 382,
+   "written": "2026-12-10T16:41:50+09:00",
+   "readable": true,
+   "subject": "12월 10일 방송 일정!",
+   "body": "오후 6시 전에 옵니닷!! \n 오늘부터 좀보이드 드디어 한다~ \n 바뀐 42빌드가 궁금해서 찾아봤는데 어쩐지 테스트 할 때 \n 도끼로 좀비 잡기 힘든 이유가 있었어요.... \n 생각보다... 어려울지도!! \n 이따 봐요 바쿠씨! \n 10일부터 13일까지는 전부 좀보이드 일정이예요!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 10일 방송 일정!",
+    "start": "2026-12-10T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161577"
+   }
+  },
+  "1161566": {
+   "menuId": 253,
+   "written": "2026-12-10T16:20:01+09:00",
+   "readable": true,
+   "subject": "오늘 방소옹",
+   "body": "5시에 올게에 \n 좀보이드 하러온댜아아아 야호오오🫠💚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방소옹 · 방송 예정",
+    "start": "2026-12-10T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161566"
+   }
+  },
+  "1161555": {
+   "menuId": 250,
+   "written": "2026-12-10T16:03:16+09:00",
+   "readable": true,
+   "subject": "좀조몾몾몾ㅁ좀좀좀보",
+   "body": "5시에 오께요 \n 6시에 시작이래에ㅔ에ㅔ!!! \n 끼야아아아아아ㅏ아아ㅏ아아ㅏ아아알",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "좀조몾몾몾ㅁ좀좀좀보 · 방송 예정",
+    "start": "2026-12-10T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161555"
+   }
+  },
+  "1161548": {
+   "menuId": 429,
+   "written": "2026-12-10T15:50:23+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!!",
+   "body": "5:00 에 만나 부마 🐷☺️ \n 좀보 처움인데 괜챦게찌 \n 부마얌 오눌 잘 부탁해 ㅎ 🦷👊🏻",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!!",
+    "start": "2026-12-10T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161548"
+   }
+  },
+  "1161530": {
+   "menuId": 134,
+   "written": "2026-12-10T15:09:33+09:00",
+   "readable": false,
+   "subject": "오늘 방송 공쥐쥐",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 방송 공쥐쥐",
+    "start": "2026-12-10T15:09:33+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161530",
+    "timeUnknown": true
+   }
+  },
+  "1161527": {
+   "menuId": 152,
+   "written": "2026-12-10T15:05:52+09:00",
+   "readable": false,
+   "subject": "엇 오늘 일본어 수업 있눈거 까무것댜",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아라하시 타비",
+    "title": "엇 오늘 일본어 수업 있눈거 까무것댜 · 방송 예정",
+    "start": "2026-12-10T15:05:52+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161527",
+    "timeUnknown": true
+   }
   }
  }
 }

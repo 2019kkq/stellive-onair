@@ -12,11 +12,67 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 10일 방송 일정!",
+   "start": "2026-12-10T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161577"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방소옹 · 방송 예정",
+   "start": "2026-12-10T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161566"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "좀조몾몾몾ㅁ좀좀좀보 · 방송 예정",
+   "start": "2026-12-10T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161555"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!!",
+   "start": "2026-12-10T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161548"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나코 나나",
    "title": "3시10분에 오깨",
    "start": "2026-12-10T15:10:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161521"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아야츠노 유니",
+   "title": "오늘 방송 공쥐쥐",
+   "start": "2026-12-10T15:09:33+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161530",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아라하시 타비",
+   "title": "엇 오늘 일본어 수업 있눈거 까무것댜 · 방송 예정",
+   "start": "2026-12-10T15:05:52+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161527",
+   "timeUnknown": true
   },
   {
    "kind": "notice",
@@ -413,27 +469,7 @@
    "minutes": null,
    "category": "일반",
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 휴방입니다아!!",
-   "start": "2026-11-26T15:59:25+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147544"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "휴방공지입니다",
-   "start": "2026-11-26T14:55:08+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147519"
   }
  ],
- "updatedAt": "2026-12-10T14:54:11+09:00"
+ "updatedAt": "2026-12-10T16:42:12+09:00"
 }
