@@ -3086,6 +3086,23 @@
    "subject": "2026. 12. 09.",
    "body": "",
    "record": null
+  },
+  "1161467": {
+   "menuId": 130,
+   "written": "2026-12-10T12:00:12+09:00",
+   "readable": false,
+   "subject": "토아의 생일 기념 깜짝 선물 공개! 🐷",
+   "body": "",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "토아의 생일 기념 깜짝 선물 공개! 🐷",
+    "start": "2026-12-10T12:00:12+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161467"
+   }
   }
  }
 }
