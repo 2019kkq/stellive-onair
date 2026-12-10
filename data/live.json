@@ -1,18 +1,19 @@
 {
- "updatedAt": "2026-12-10T16:42:12+09:00",
+ "updatedAt": "2026-12-10T18:48:22+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "머랭케이크가 넘 맛있던 유니유니",
    "start": "2026-12-10 16:02:41",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22677023/record/62722510/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "예쁜 여신님과 술게임 하는 게임",
-   "start": "2026-12-09 19:53:39",
-   "category": ""
+   "status": "live",
+   "title": "스텔 좀보이드 ~좀보이드가 하고 싶은데 기왕 한다면 혼자보다는 다같이 하는게 좋지만 고수가 아닌 내가 서버를 만들어도 괜찮을까~ 의 서버장을 담당하고 있습니다.",
+   "start": "2026-12-10 17:21:45",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22678087/record/62724099/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -22,9 +23,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "오츠오츠",
+   "title": "고시원에 살다",
    "start": "2026-12-10 16:38:35",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22677473/record/62723189/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -37,14 +38,15 @@
    "status": "live",
    "title": "스텔 좀보 서버가 열린대여",
    "start": "2026-12-10 16:36:48",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22677453/record/62723160/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "흥얼흥얼광질타임",
-   "start": "2026-12-08 18:00:59",
-   "category": ""
+   "status": "live",
+   "title": "스텔 쫌보이드다아아아아아아악!!!!!!!!!",
+   "start": "2026-12-10 16:58:49",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22677701/record/62723509/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -60,16 +62,18 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22676314/record/62721629/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "스텔마크 후열 드갖네에",
-   "start": "2026-12-08 17:00:56",
-   "category": ""
+   "status": "live",
+   "title": "혼자가 아닌 좀보이드가 될거야 [멀드로에서 시작]",
+   "start": "2026-12-10 16:57:18",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22677680/record/62723484/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "첫 미연시 러부딜리버리 완 !!!!",
-   "start": "2026-12-09 15:53:39",
-   "category": ""
+   "status": "live",
+   "title": "스텔 좀보 서버 !!!",
+   "start": "2026-12-10 16:57:41",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22677687/record/62723492/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",

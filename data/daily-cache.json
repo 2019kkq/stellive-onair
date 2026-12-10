@@ -3225,6 +3225,46 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161527",
     "timeUnknown": true
    }
+  },
+  "1161650": {
+   "menuId": 430,
+   "written": "2026-12-10T18:20:28+09:00",
+   "readable": true,
+   "subject": "오늘 방송운요오",
+   "body": "8시에 오께요오옹유유유오롤 \n 헤헤 호치 마니 기다려찌🥺🥺🥺 \n 푹 자버려떠 미아내 ..>< \n 좀따보쟈아아아아",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘 방송운요오",
+    "start": "2026-12-10T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161650"
+   }
+  },
+  "1161629": {
+   "menuId": 151,
+   "written": "2026-12-10T17:51:13+09:00",
+   "readable": false,
+   "subject": "노누ㅡㅇ는",
+   "body": "",
+   "record": null
+  },
+  "1161627": {
+   "menuId": 431,
+   "written": "2026-12-10T17:49:19+09:00",
+   "readable": true,
+   "subject": "목요일 ! !",
+   "body": "오늘은! 처음으루!! \n 좀보이드를 시작하는 날이에요!!!🧟‍♀️🕸️ \n 방송은 오후 9시 입니닷!! \n 일정 끝나구서 밥 먹구!! 만나러 올께요!! \n 이따 만나요 도리이!!👻",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "목요일 ! ! · 방송 예정",
+    "start": "2026-12-10T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161627"
+   }
   }
  }
 }
