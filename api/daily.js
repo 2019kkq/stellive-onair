@@ -51,7 +51,7 @@ const UA =
   '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 const MAX_AGE_DAYS = 3; // 이 기간 안에 올라온 글만 새로 판정한다
-const RULE_VERSION = 4; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
+const RULE_VERSION = 5; // scripts/update_daily.py 와 같은 값. 바뀌면 캐시를 저장된 글로 다시 판정한다
 const MAX_BODY_PER_RUN = 20; // 요청 한 번에 본문을 확인하는 글 수 (카페 부담 제한)
 const MAX_RECORDS = 80; // data/daily.json 과 같은 상한
 const RETENTION_NOTICE_DAYS = 14;
@@ -183,7 +183,7 @@ function cleanTitle(raw) {
 }
 
 // ---------------------------------------------------------------- 시간·날짜 해석
-/** (명시성, 시, 분, 표기) 목록. 명시성은 오전/오후 표기가 있으면 true. */
+/** (명시성, 시, 분, 표기, 위치) 목록. 명시성은 오전/오후 표기가 있으면 true. */
 function parseTimeMatches(text) {
   const out = [];
   TIME_RE.lastIndex = 0;
@@ -194,7 +194,7 @@ function parseTimeMatches(text) {
     const minute = match[3] ? parseInt(match[3], 10) : 0;
     if (!Number.isFinite(hour) || !Number.isFinite(minute)) continue;
     if (minute > 59 || hour > 24 || hour === 0) continue;
-    out.push({ explicit: mark !== null, hour, minute, mark });
+    out.push({ explicit: mark !== null, hour, minute, mark, index: match.index });
     if (match.index === TIME_RE.lastIndex) TIME_RE.lastIndex += 1;
   }
   return out;
@@ -202,8 +202,19 @@ function parseTimeMatches(text) {
 
 const dayIndexOf = (day) => kstDayIndex(makeKst(day.y, day.m, day.d, 0, 0));
 
-/** 글 안의 날짜 표현. 못 찾으면 작성일. */
-function resolveDate(text, refMs) {
+// 날짜를 가리키는 말과 그 날이 작성일에서 며칠 떨어졌는지.
+// '명일방주'(게임 이름)는 '내일'이 아니다.
+const RELATIVE_DAY_RE = /오늘|오눌|오느|오뉼|오뉴|오누|오능|내일|모레|명일(?!방주)/g;
+const RELATIVE_DAY_OFFSET = { 오늘: 0, 오눌: 0, 오느: 0, 오뉼: 0, 오뉴: 0, 오누: 0, 오능: 0, 내일: 1, 명일: 1, 모레: 2 };
+
+/** 글 안의 날짜 표현. 못 찾으면 작성일.
+ *
+ * 한 글에 '오늘'과 '내일'이 함께 있을 때('오늘은! 오후 9시 방송이에요! 내일은 오전 일정이 있어서')
+ * 본문 어디에 '내일'이 있다는 것만으로 다음 날로 넘기면 방송 날짜가 하루 밀린다.
+ * 그래서 시각 표현(anchorIndex)에 가장 가까운 날짜 말을 그 방송의 날로 본다.
+ * (하나요 히요리 2026-12-09 17:46 글 '수요일 ! !'·articleid=1160938 이 12-10 21:00 으로 밀렸다.)
+ */
+function resolveDate(text, refMs, anchorIndex) {
   const match = DATE_RE.exec(text);
   if (match) {
     const ref = dayFromIndex(kstDayIndex(refMs));
@@ -219,12 +230,26 @@ function resolveDate(text, refMs) {
     }
     return { day: found, pinned: true };
   }
-  if (text.includes('모레')) return { day: dayFromIndex(kstDayIndex(refMs) + 2), pinned: true };
-  // '명일방주'(게임 이름)는 내일이 아니다.
-  if (text.includes('내일') || (text.includes('명일') && !text.includes('명일방주'))) {
-    return { day: dayFromIndex(kstDayIndex(refMs) + 1), pinned: true };
+  const today = dayFromIndex(kstDayIndex(refMs));
+  const words = [];
+  RELATIVE_DAY_RE.lastIndex = 0;
+  let found;
+  while ((found = RELATIVE_DAY_RE.exec(text)) !== null) {
+    words.push({ word: found[0], index: found.index });
+    if (found.index === RELATIVE_DAY_RE.lastIndex) RELATIVE_DAY_RE.lastIndex += 1;
   }
-  return { day: dayFromIndex(kstDayIndex(refMs)), pinned: false };
+  if (!words.length) return { day: today, pinned: false };
+  const anchor = Number.isFinite(anchorIndex) ? anchorIndex : words[0].index;
+  let best = words[0];
+  for (const item of words) {
+    const gap = Math.abs(item.index - anchor);
+    const bestGap = Math.abs(best.index - anchor);
+    if (gap < bestGap || (gap === bestGap && item.index > best.index)) best = item;
+  }
+  const offset = RELATIVE_DAY_OFFSET[best.word] || 0;
+  // '오늘'은 예전처럼 확정하지 않는다(자정 무렵 글의 시각을 다음 날로 넘길 여지를 남긴다).
+  if (offset === 0) return { day: today, pinned: false };
+  return { day: dayFromIndex(kstDayIndex(refMs) + offset), pinned: true };
 }
 
 function isRealDate(day) {
@@ -241,7 +266,7 @@ function resolveStart(text, refMs) {
   const hour0 = pick.hour;
   const minute = pick.minute;
   const mark = pick.mark;
-  const { day, pinned } = resolveDate(text, refMs);
+  const { day, pinned } = resolveDate(text, refMs, pick.index);
 
   const at = (target, h) => makeKst(target.y, target.m, target.d, h, minute);
 

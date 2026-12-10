@@ -56,7 +56,7 @@ MEMBER_MENUS = {
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
-RULE_VERSION = 4          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
+RULE_VERSION = 5          # 판정 규칙 버전. 올리면 캐시에 저장된 글로 판정을 다시 한다
 MAX_AGE_DAYS = 3          # 이 기간 안에 올라온 글만 새로 판정한다
 MAX_BODY_PER_RUN = 12     # 한 번에 본문을 확인하는 새 글 수 (카페 부담 제한)
 MAX_RECORDS = 80          # daily.json 에 남기는 최대 레코드 수
@@ -113,6 +113,11 @@ TIME_RE = re.compile(
 )
 DATE_RE = re.compile(r"(?:(\d{1,2})\s*월\s*)?(\d{1,2})\s*일")
 PM_MARKS = {"오후", "낮", "저녁", "밤", "점심"}
+# 날짜를 가리키는 말과 그 날이 작성일에서 며칠 떨어졌는지.
+# '명일방주'(게임 이름)는 '내일'이 아니다.
+RELATIVE_DAY_RE = re.compile(r"오늘|오눌|오느|오뉼|오뉴|오누|오능|내일|모레|명일(?!방주)")
+RELATIVE_DAY_OFFSET = {"오늘": 0, "오눌": 0, "오느": 0, "오뉼": 0, "오뉴": 0, "오누": 0, "오능": 0,
+                      "내일": 1, "명일": 1, "모레": 2}
 
 
 # ---------------------------------------------------------------- helpers
@@ -157,7 +162,7 @@ def load_json(path, default):
 
 # ---------------------------------------------------------------- 시간·날짜 해석
 def parse_time_matches(text):
-    """(명시성, 시, 분) 목록. 명시성은 오전/오후 표기가 있으면 True."""
+    """(명시성, 시, 분, 표기, 위치) 목록. 명시성은 오전/오후 표기가 있으면 True."""
     out = []
     for match in TIME_RE.finditer(text):
         mark, hour, minute = match.group(1), match.group(2), match.group(3)
@@ -168,12 +173,18 @@ def parse_time_matches(text):
             continue
         if minute > 59 or hour > 24 or hour == 0:
             continue
-        out.append((mark is not None, hour, minute, mark))
+        out.append((mark is not None, hour, minute, mark, match.start()))
     return out
 
 
-def resolve_date(text, ref):
-    """글 안의 날짜 표현을 찾는다. 못 찾으면 작성일."""
+def resolve_date(text, ref, anchor=None):
+    """글 안의 날짜 표현을 찾는다. 못 찾으면 작성일.
+
+    한 글에 '오늘'과 '내일'이 함께 있을 때('오늘은! 오후 9시 방송이에요! 내일은 오전 일정이 있어서')
+    본문 어디에 '내일'이 있다는 것만으로 다음 날로 넘기면 방송 날짜가 하루 밀린다.
+    그래서 시각 표현(anchor)에 가장 가까운 날짜 말을 그 방송의 날로 본다.
+    (하나요 히요리 2026-12-09 17:46 글 '수요일 ! !'·articleid=1160938 이 12-10 21:00 으로 밀렸다.)
+    """
     match = DATE_RE.search(text)
     if match:
         month = int(match.group(1)) if match.group(1) else ref.month
@@ -189,12 +200,20 @@ def resolve_date(text, ref):
             except ValueError:
                 return ref.date(), False
         return found, True
-    if "모레" in text:
-        return ref.date() + timedelta(days=2), True
-    if "내일" in text or ("명일" in text and "명일방주" not in text):
-        # '명일방주'(게임 이름)는 내일이 아니다.
-        return ref.date() + timedelta(days=1), True
-    return ref.date(), False
+    words = [(m.group(0), m.start()) for m in RELATIVE_DAY_RE.finditer(text)]
+    if not words:
+        return ref.date(), False
+    anchor = words[0][1] if anchor is None else anchor
+    best_word, best_index = words[0]
+    for word, index in words:
+        gap, best_gap = abs(index - anchor), abs(best_index - anchor)
+        if gap < best_gap or (gap == best_gap and index > best_index):
+            best_word, best_index = word, index
+    offset = RELATIVE_DAY_OFFSET.get(best_word, 0)
+    # '오늘'은 예전처럼 확정하지 않는다(자정 무렵 글의 시각을 다음 날로 넘길 여지를 남긴다).
+    if offset == 0:
+        return ref.date(), False
+    return ref.date() + timedelta(days=offset), True
 
 
 def resolve_start(text, ref):
@@ -203,8 +222,8 @@ def resolve_start(text, ref):
     if not times:
         return None
     explicit = [t for t in times if t[0]]
-    _, hour, minute, mark = (explicit or times)[0]
-    day, pinned = resolve_date(text, ref)
+    _, hour, minute, mark, anchor = (explicit or times)[0]
+    day, pinned = resolve_date(text, ref, anchor)
 
     def at(target, h):
         return datetime.combine(target, datetime.min.time(), KST).replace(hour=h, minute=minute)

@@ -1,5 +1,5 @@
 {
- "ruleVersion": 4,
+ "ruleVersion": 5,
  "articles": {
   "1149376": {
    "menuId": 251,
@@ -3066,7 +3066,7 @@
     "official": false,
     "name": "하나요 히요리",
     "title": "수요일 ! ! · 방송 예정",
-    "start": "2026-12-10T21:00:00+09:00",
+    "start": "2026-12-09T21:00:00+09:00",
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160938"
    }
