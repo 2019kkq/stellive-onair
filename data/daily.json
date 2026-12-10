@@ -10,6 +10,15 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160938"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "3시10분에 오깨",
+   "start": "2026-12-10T15:10:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161521"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -424,17 +433,7 @@
    "minutes": null,
    "category": "휴방",
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147519"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "휴방 · 단추추야ㅠㅠㅜㅜㅠㅜㅜ",
-   "start": "2026-11-26T14:36:21+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1147507"
   }
  ],
- "updatedAt": "2026-12-10T13:07:40+09:00"
+ "updatedAt": "2026-12-10T14:54:11+09:00"
 }
