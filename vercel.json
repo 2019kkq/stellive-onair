@@ -14,6 +14,11 @@
       "regions": ["icn1"],
       "maxDuration": 10,
       "includeFiles": "data/*.json"
+    },
+    "api/youtube.js": {
+      "regions": ["icn1"],
+      "maxDuration": 10,
+      "includeFiles": "data/*.json"
     }
   }
 }

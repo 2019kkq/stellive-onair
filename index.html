@@ -947,9 +947,9 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   .view-picker:last-of-type::before { content: "배경"; }
   .view-picker select { flex: 1 1 auto; width: auto; min-width: 0; min-height: 2.5rem; padding: .15rem .3rem; font-size: .8125rem; border-radius: .55rem; }
   .modeToggle { flex: 0 0 auto; min-height: 2.5rem; padding: .3rem .5rem; font-size: .8125rem; }
-  /* 탭: 화면 폭을 셋으로 나눠 엄지로 누르기 쉽게 (높이 44px) */
-  .bar nav { order: 3; width: 100%; height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
-  .bar nav button { min-height: 2.75rem; padding: 0; font-size: .9375rem; }
+  /* 탭: 네 칸을 화면 폭에 맞춰 나누고, 한 손으로 누를 수 있게 높이 44px */
+  .bar nav { order: 3; width: 100%; height: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
+  .bar nav button { min-height: 2.75rem; padding: 0; font-size: .875rem; white-space: nowrap; }
 
   /* 17-2. 첫 화면 배너 — 그림은 그대로 두고 글씨·여백만 압축 */
   .hero { margin: .55rem 0 .85rem; border-radius: .9rem; }
@@ -974,6 +974,92 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   /* 17-4. 손가락 터치 영역 — 즐겨찾기 별을 40px로 */
   .card .icon { min-width: 2.5rem; min-height: 2.5rem; padding: .4rem; display: inline-flex; align-items: center; justify-content: center; }
 }
+
+/* ==========================================================================
+   18. 최애 멤버 고정 칸 · 유튜브 탭 · 다시보기 검색·날짜 거름 (2026-12-10)
+   ========================================================================== */
+
+/* 18-1. 최애 멤버 — 별표한 멤버를 기수와 상관없이 현황 맨 위에 모아 둔다.
+   기수 헤더와 같은 모양에 금빛 톤만 더해, 아래 기수 칸과 구분되면서도 한 벌로 보인다. */
+.favHead {
+  background: linear-gradient(100deg, #fff6e4 0%, #fffdf8 58%, #fdf2ff 100%);
+  border-color: #efd9b4;
+  box-shadow: 0 .45rem 1.1rem -1rem #b8862f3d;
+}
+.favHead .genIdx { color: #b07c1f; }
+.favHead .favTag { background: #fff2d8; border-color: #e9cb93; color: #7d5309; }
+.favHead .genMeta { color: #5a4a2e; }
+.favHead .genMeta b { background: #ffe3ec; color: #a31742; }
+.card.favCard { border-color: #efd9b4; box-shadow: 0 .55rem 1.4rem -1.15rem #b8862f52; }
+.rowStar { margin-right: .28rem; font-weight: 700; color: #b07c1f; }
+.record.favRow { border-color: #f0e0c4; }
+html[data-mode="dark"] .favHead {
+  background: linear-gradient(100deg, #33291b 0%, #2b2433 56%, #2d2338 100%);
+  border-color: #5b4a2b;
+  box-shadow: 0 .45rem 1.1rem -1rem #000000a6;
+}
+html[data-mode="dark"] .favHead .genIdx { color: #f0c574; }
+html[data-mode="dark"] .favHead .favTag { background: #3d3020; border-color: #6b552e; color: #ffdd9e; }
+html[data-mode="dark"] .favHead .genMeta { color: #e6d9c0; }
+html[data-mode="dark"] .favHead .genMeta b { background: #4a1830; color: #ffa9c4; }
+html[data-mode="dark"] .card.favCard { border-color: #5b4a2b; }
+html[data-mode="dark"] .rowStar { color: #f0c574; }
+html[data-mode="dark"] .record.favRow { border-color: #4a3d2c; }
+
+/* 18-2. 다시보기 검색줄 — 제목 검색 · 날짜(전체/오늘/최근 7일/직접 고르기) */
+.archivefilter .datefilters { flex: 0 0 auto; flex-wrap: nowrap; }
+.archivefilter .archiveday {
+  flex: 0 0 auto; min-height: 2.25rem; border-radius: .6rem;
+  font-size: .9375rem; color: var(--ink-3); background: #ffffffeb; border: 1px solid #e2dced;
+}
+html[data-mode="dark"] .archivefilter .archiveday { background: #221d33; border-color: #3a3450; color: #d9d3ea; }
+@container screen-layout (max-width: 690px) {
+  .archivefilter { gap: .4rem; margin: .6rem 0 .55rem; }
+  .archivefilter #query { flex: 1 1 100%; min-height: 2.5rem; }
+  .archivefilter .datefilters { flex: 1 1 auto; }
+  .archivefilter .pill { flex: 0 0 auto; min-height: 2.5rem; padding: .3rem .5rem; font-size: .8125rem; }
+  .archivefilter .archiveday { flex: 0 1 auto; min-height: 2.5rem; font-size: .8125rem; }
+}
+
+/* 18-3. 유튜브 탭 — 최신 영상·쇼츠·커버곡 카드 */
+.ytGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .9rem; }
+.ytCard {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: #fff; border: 1px solid var(--line); border-radius: 1rem;
+  box-shadow: 0 .55rem 1.4rem -1.15rem #241d4d1f;
+  transition: transform .12s ease, box-shadow .18s ease;
+}
+.ytCard:hover, .ytCard:focus-visible { transform: translateY(-1px); box-shadow: 0 .8rem 1.6rem -1rem #241d4d33; }
+.ytThumb { position: relative; display: block; aspect-ratio: 16 / 9; background: linear-gradient(115deg, #f1eafc, #fbf0f6); }
+.ytThumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ytBadge {
+  position: absolute; left: .45rem; bottom: .45rem;
+  padding: .06rem .5rem; border-radius: 999px;
+  font-size: .75rem; font-weight: 700; line-height: 1.6;
+  background: #ffffffe0; border: 1px solid #d9cbf2; color: #5a3f8c;
+}
+.ytBadge.cover { background: #fff3e2; border-color: #f0d3a8; color: #8a4a10; }
+.ytBadge.shorts { background: #ffe9f1; border-color: #f7c4d7; color: #a11a4a; }
+.ytTitle {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  padding: .6rem .8rem 0; font-size: .9375rem; font-weight: 700; line-height: 1.45;
+  letter-spacing: -.012em; color: #17131f;
+}
+.ytMeta { padding: .3rem .8rem .7rem; font-size: .8125rem; line-height: 1.45; color: var(--ink-4); font-variant-numeric: tabular-nums; }
+html[data-mode="dark"] .ytCard { background: #1d1930; border-color: #322b47; box-shadow: 0 .55rem 1.4rem -1.15rem #000000a6; }
+html[data-mode="dark"] .ytThumb { background: linear-gradient(115deg, #2a2342 0%, #2c2130 100%); }
+html[data-mode="dark"] .ytTitle { color: #ece8f6; }
+html[data-mode="dark"] .ytMeta { color: #b0a8c4; }
+html[data-mode="dark"] .ytBadge { background: #241f36e0; border-color: #4a3d6e; color: #d9c9ff; }
+html[data-mode="dark"] .ytBadge.cover { background: #3a2a15e0; border-color: #6b5228; color: #ffd79a; }
+html[data-mode="dark"] .ytBadge.shorts { background: #3a1a2ae0; border-color: #6e2c46; color: #ff9fbf; }
+@container screen-layout (max-width: 690px) {
+  .ytGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+  .ytTitle { padding: .45rem .55rem 0; font-size: .875rem; }
+  .ytMeta { padding: .2rem .55rem .55rem; font-size: .75rem; }
+  .ytBadge { font-size: .6875rem; left: .35rem; bottom: .35rem; }
+}
+@container screen-layout (max-width: 359px) { .ytGrid { grid-template-columns: minmax(0, 1fr); } }
 
 /* 17-5. 맨 위로 버튼 — 한 화면 넘게 내려갔을 때만 작게 떠오른다 */
 .toTop {
@@ -1015,7 +1101,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -1475,9 +1561,11 @@ $('content').addEventListener('error', event => {
   const member = members.find(m => m.id === anchor.dataset.member);
   anchor.outerHTML = '<div class="replayActions">'+link(anchor.href,'다시보기')+channelButton(member)+'</div>';
 }, true);
-let page,filter='전체',group='',archiveMember='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
+let page,filter='전체',group='',archiveMember='',archiveDate='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
+/* 유튜브 탭 상태 */
+let ytMember='',ytType='전체',ytData=null,ytBusy=false,ytChecked=0,ytRealtime=false,ytError=false;
 /* 자동 새로고침: 화면이 보이는 동안 방송 상태는 1분마다, 공지·다시보기는 3분마다 다시 읽는다. */
-const LIVE_REFRESH_MS=60000,SIDE_REFRESH_MS=180000;
+const LIVE_REFRESH_MS=60000,SIDE_REFRESH_MS=180000,YT_REFRESH_MS=300000;
 let lastLiveAt=0;
 try{favorites=new Set(JSON.parse(localStorage.stellaFavorites||'[]'))}catch{}
 const historical=()=>saved.filter(e=>e.kind==='history');
@@ -1588,9 +1676,17 @@ function card(m){
  const s=states[m.id]||{},live=s.status==='live',past=records().find(e=>e.name===m.name),star=favorites.has(m.id);
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
  const shot=live&&s.thumbnail?'<div class="liveThumb"><img src="'+esc(s.thumbnail)+'" alt="'+esc(m.name)+' 방송 화면" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="hideLiveThumb(this)"></div>':'';
- return '<article class="card"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" aria-label="'+m.name+' 즐겨찾기">'+(star?'★':'☆')+'</button></div>'+shot+'<div class="cardbody" title="'+esc(title)+'">'+(live&&s.category?'<span class="catTag">'+esc(s.category)+'</span>':'')+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · <span class="elapsed" data-start="'+esc(s.start)+'">'+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000)))+'</span>':'')+'</span>'+channelActions(m)+'</div></article>';
+ return '<article class="card'+(star?' favCard':'')+'"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" title="'+(star?'최애 고정 해제':'최애로 고정')+'" aria-label="'+esc(m.name)+(star?' 최애 고정 해제':' 최애로 고정')+'">'+(star?'★':'☆')+'</button></div>'+shot+'<div class="cardbody" title="'+esc(title)+'">'+(live&&s.category?'<span class="catTag">'+esc(s.category)+'</span>':'')+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · <span class="elapsed" data-start="'+esc(s.start)+'">'+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000)))+'</span>':'')+'</span>'+channelActions(m)+'</div></article>';
 }
 const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
+/* 검색 말(띄어쓰기로 나눈 낱말이 모두 제목·멤버 이름에 있어야 함)과 날짜 조건. */
+const matchQuery=e=>{const tokens=query.trim().toLowerCase().split(/\s+/).filter(Boolean);return !tokens.length||tokens.every(t=>((e.title||'')+' '+(e.name||'')).toLowerCase().includes(t))};
+const archiveDayHit=e=>{
+ if(!archiveDate)return true;
+ if(archiveDate==='today')return dayKey(e.start)===dayKey(Date.now());
+ if(archiveDate==='7d')return date(e.start)>=Date.now()-7*86400000;
+ return dayKey(e.start)===archiveDate;
+};
 /* 방송 중 경과 시간(3시간 8분)은 매분 달라진다. 그래서 카드 전체를 다시 그리는 대신 이 글자만 고친다. */
 function refreshElapsed(){
  const now=Date.now();
@@ -1602,11 +1698,14 @@ function notices(){
  const empty='<p class="note">표시할 공식 공지가 없어요.</p>';
  return '<section class="panel noticePanel"><div class="subhead"><h2>공식 공지</h2><span class="noticeCount">'+items.length+'건</span></div>'+(rows.join('')||empty)+'</section>';
 }
+// 이름으로 멤버를 찾아 별표(최애) 여부를 본다. 기록·일정 줄에서도 같은 기준을 쓴다.
+const isFavName=name=>{const m=members.find(x=>x.name===name);return !!m&&favorites.has(m.id)};
 // 방송 일정 탭의 한 줄(예정 방송·방송 기록이 같은 모양을 쓴다).
 function recordRow(e,schedule){
  const m=members.find(x=>x.name===e.name);
  const when=schedule?(e.timeUnknown?'오늘 예정 · 시간 미정':fmt(e.start)+' 예정'):fmt(e.start)+' '+(e.published?'게시':'시작')+' · '+lengthText(e.minutes);
- return '<article class="record">'+(m?avatar(m):'')+'<div><small>'+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+when+'</small></div>'+recordLink(e,schedule)+'</article>';
+ const star=isFavName(e.name)?'<span class="rowStar" title="최애 멤버" aria-label="최애 멤버">★</span>':'';
+ return '<article class="record'+(star?' favRow':'')+'">'+(m?avatar(m):'')+'<div><small>'+star+esc(e.name)+'</small><strong>'+esc(e.title)+'</strong><small>'+when+'</small></div>'+recordLink(e,schedule)+'</article>';
 }
 // KST 기준 날짜 키(YYYY-MM-DD). 해외 시간대에서 열어도 한국 날짜로 센다.
 const dayKey=x=>{const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date(x));const at=t=>parts.find(p=>p.type===t).value;return at('year')+'-'+at('month')+'-'+at('day')};
@@ -1638,24 +1737,87 @@ function chzzkMoreLink(){
  const label=(m?m.name+' 치지직에서 더 보기':'치지직에서 다시보기 더 보기')+' ↗';
  return '<a class="sideall chzzkMore" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
 }
+/* ---- 유튜브 탭: api/youtube (Vercel) 또는 data/youtube.json (GitHub Pages) ----
+   응답은 { updatedAt, channels: { [slug]: { name, channelId, videos: [...] } } } 모양이다. */
+const ytChannels=()=>(ytData&&ytData.channels)||{};
+const ytName=(slug,ch)=>ch?.name||members.find(m=>m.slug===slug)?.name||(slug==='official'?'스텔라이브':'유튜브');
+function ytRows(){
+ const out=[];
+ for(const [slug,ch] of Object.entries(ytChannels())){
+  if(ytMember&&slug!==ytMember)continue;
+  for(const v of (ch&&ch.videos)||[]){
+   if(!v||!v.url)continue;
+   const type=v.type||'video';
+   if(ytType==='커버곡'&&type!=='cover')continue;
+   if(ytType==='쇼츠'&&type!=='shorts')continue;
+   const at=+date(v.published);
+   if(!Number.isFinite(at))continue;
+   out.push({...v,slug,name:ytName(slug,ch),type,at});
+  }
+ }
+ return out.sort((a,b)=>b.at-a.at);
+}
+/* 업로드 시각은 '3시간 전'처럼 읽기 쉽게, 일주일이 지나면 날짜로 적는다. */
+function since(x){
+ const t=+date(x);
+ if(!Number.isFinite(t))return '';
+ const minutes=Math.floor((Date.now()-t)/60000);
+ if(minutes<1)return '방금';
+ if(minutes<60)return minutes+'분 전';
+ const hours=Math.floor(minutes/60);
+ if(hours<24)return hours+'시간 전';
+ const days=Math.floor(hours/24);
+ if(days===1)return '어제';
+ if(days<7)return days+'일 전';
+ return fmt(x,{month:'numeric',day:'numeric'});
+}
+const viewText=n=>{n=Number(n);if(!Number.isFinite(n)||n<=0)return '';return n>=10000?(Math.round(n/1000)/10)+'만 조회':n.toLocaleString('ko-KR')+'회'};
+const ytTypeLabel={cover:'커버곡',shorts:'쇼츠'};
+function ytCard(v){
+ const badge=ytTypeLabel[v.type]?'<span class="ytBadge '+v.type+'">'+ytTypeLabel[v.type]+'</span>':'';
+ const views=viewText(v.views);
+ const thumb=v.thumbnail?'<img src="'+esc(v.thumbnail)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'';
+ return '<a class="ytCard" href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer"><span class="ytThumb">'+thumb+badge+'</span><span class="ytTitle">'+esc(v.title)+'</span><span class="ytMeta">'+esc(v.name)+' · '+since(v.published)+(views?' · '+views:'')+'</span></a>';
+}
+function ytMoreLink(){
+ const ch=ytChannels()[ytMember];
+ const url=ch&&ch.channelId?'https://www.youtube.com/channel/'+ch.channelId+'/videos':'https://www.youtube.com/@stellive_official/videos';
+ const label=(ytMember?ytName(ytMember,ch)+' 유튜브에서 더 보기':'스텔라이브 공식 유튜브에서 더 보기')+' ↗';
+ return '<a class="sideall chzzkMore" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
+}
 function body(){
  let html='',append='';
  if(page==='live'){
  const isLive=m=>states[m.id]?.status==='live';
  const hit=m=>(!group||m.group===group)&&(filter==='전체'||(filter==='즐겨찾기'?favorites.has(m.id):isLive(m)));
  const byLive=(a,b)=>Number(isLive(b))-Number(isLive(a));
- const gens=groupNames.map((name,i)=>({i,name,list:members.filter(m=>m.group===name&&hit(m)).sort(byLive)})).filter(g=>g.list.length);
+ // 별표한 최애 멤버는 기수와 상관없이 맨 위 '최애 멤버' 칸에 고정하고, 기수 칸에서는 뺀다.
+ const pinning=filter!=='즐겨찾기';
+ const pinned=pinning?members.filter(m=>favorites.has(m.id)&&hit(m)).sort(byLive):[];
+ const pinnedIds=new Set(pinned.map(m=>m.id));
+ const gens=groupNames.map((name,i)=>({i,name,list:members.filter(m=>m.group===name&&hit(m)&&!pinnedIds.has(m.id)).sort(byLive)})).filter(g=>g.list.length);
  const genSection=g=>{
   const liveCount=g.list.filter(isLive).length;
   return '<section class="genSection" aria-labelledby="genTitle'+g.i+'"><div class="genHead"><span class="genIdx" aria-hidden="true">'+String(g.i+1).padStart(2,'0')+'</span><h3 class="genTitle" id="genTitle'+g.i+'"><span class="genTag">'+(g.i+1)+'기생</span>'+esc(g.name)+'</h3><span class="genMeta">'+g.list.length+'명'+(liveCount?' · <b>방송 중 '+liveCount+'</b>':'')+'</span></div><div class="cards">'+g.list.map(card).join('')+'</div></section>';
  };
- const cards=gens.length?'<div class="genSections">'+gens.map(genSection).join('')+'</div>':'<div class="empty">'+(filter==='즐겨찾기'?'멤버 이름 옆 별을 누르면 여기에 모여요.':'현재 조건에 맞는 멤버가 없어요.')+'</div>';
+ const pinnedLive=pinned.filter(isLive).length;
+ const favSection=pinned.length?'<section class="genSection favSection" aria-labelledby="favHeading"><div class="genHead favHead"><span class="genIdx" aria-hidden="true">★</span><h3 class="genTitle" id="favHeading"><span class="genTag favTag">최애</span>내 최애 멤버</h3><span class="genMeta">'+pinned.length+'명'+(pinnedLive?' · <b>방송 중 '+pinnedLive+'</b>':'')+'</span></div><div class="cards">'+pinned.map(card).join('')+'</div></section>':'';
+ const cards=favSection?'<div class="genSections">'+favSection+gens.map(genSection).join('')+'</div>':(gens.length?'<div class="genSections">'+gens.map(genSection).join('')+'</div>':'<div class="empty">'+(filter==='즐겨찾기'?'멤버 이름 옆 별을 누르면 여기에 모여요.':'현재 조건에 맞는 멤버가 없어요.')+'</div>');
  html=cards;
  $('note').textContent=(lastCheck?'치지직 상태 '+lastCheck+' 기준 · ':'')+'화면이 보이는 동안 1분마다 자동으로 다시 확인해요.'+(liveRealtime?'':' (몇 분 늦을 수 있어요.)')+' ‘확인 필요’는 치지직 응답을 받지 못한 채널이에요.';
+ }else if(page==='youtube'){
+ const rows=ytRows(),filtering=!!(ytMember||ytType!=='전체');
+ html=rows.length?'<div class="ytGrid">'+rows.slice(0,60).map(ytCard).join('')+'</div>'+ytMoreLink():'<div class="empty">'+(ytBusy?'유튜브 최신 영상을 불러오고 있어요.':ytError?'유튜브 영상을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.':'아직 모은 유튜브 영상이 없어요.')+'</div>';
+ const src=ytData&&ytData.updatedAt?((ytRealtime?'유튜브에서 방금 확인 ':'모아 둔 자료 ')+fmt(ytData.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 기준 · '):'';
+ $('note').textContent=src+(filtering?rows.length+'개 · ':'')+'최신 영상·쇼츠·커버곡이에요. 제목을 누르면 유튜브로 열려요.';
  }else{
- const schedule=page==='schedule',all=(schedule?upcoming():records()).filter(e=>(!archiveMember||e.name===archiveMember)&&(!query||(e.title+e.name).includes(query)));
+ const schedule=page==='schedule';
+ // 임시 예정은 최애 멤버를 먼저, 그 다음 시작 시각 순으로 보여 준다.
+ const favFirst=(a,b)=>Number(isFavName(b.name))-Number(isFavName(a.name))||date(a.start)-date(b.start);
+ const source=schedule?upcoming().slice().sort(favFirst):records();
+ const all=source.filter(e=>(!archiveMember||e.name===archiveMember)&&matchQuery(e)&&(schedule||archiveDayHit(e)));
  if(schedule){
-  const off=offToday().filter(e=>(!archiveMember||e.name===archiveMember)&&(!query||(e.title+e.name).includes(query)));
+  const off=offToday().filter(e=>(!archiveMember||e.name===archiveMember)&&matchQuery(e));
   html='<section class="schedBlock" aria-labelledby="schedHeading"><div class="subhead"><h2 id="schedHeading">방송 예정</h2><span class="noticeCount">'+all.length+'건</span></div>'+(all.length?'<div class="records">'+all.map(e=>recordRow(e,true)).join('')+'</div>':'<div class="empty">조건에 맞는 방송 예고가 없어요.</div>')+'</section>'+offPanel(off);
   $('note').textContent='공식 공지에서 확인한 일정만 표시해요. 일정은 변경될 수 있어요.';
   append=notices();
@@ -1663,8 +1825,9 @@ function body(){
   const arr=all.slice(0,40);
   const chzzkMore=arr.length?chzzkMoreLink():'';
   const missingThumb=arr.some(e=>{const u=replayUrl(e.url);return u&&!(e.thumbnailImageUrl||replayData.thumbnails[u])});
-  html=arr.length?'<div class="records">'+arr.map(e=>recordRow(e,false)).join('')+'</div>'+chzzkMore:'<div class="empty">일치하는 방송 기록이 없어요.</div>';
-  $('note').textContent=archiveBusy?'방송 기록을 불러오고 있어요.':(archiveRealtime?'치지직에서 방금 확인한 다시보기와 스텔라북 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.');
+  html=arr.length?'<div class="records">'+arr.map(e=>recordRow(e,false)).join('')+'</div>'+chzzkMore:'<div class="empty">'+(query.trim()||archiveDate?'조건에 맞는 방송 기록이 없어요. 날짜·검색어를 지우면 전체 기록이 보여요.':'일치하는 방송 기록이 없어요.')+'</div>';
+  const filtering=!!(query.trim()||archiveDate);
+  $('note').textContent=(filtering?arr.length+'건 · ':'')+(archiveBusy?'방송 기록을 불러오고 있어요.':(archiveRealtime?'치지직에서 방금 확인한 다시보기와 스텔라북 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.':'치지직 다시보기와 스텔라북에서 확인한 기록이에요. 게시 시각만 확인된 영상은 ‘게시’로 표시해요.'));
   if (missingThumb) $('note').textContent += ' 썸네일이 없는 기록은 다시보기·채널 링크만 표시돼요.';
  }
  }
@@ -1676,13 +1839,16 @@ function body(){
  setHTML($('aside'),(page==='schedule'?'':notices())+showSide());
 }
 function render(){
- page=['archive','schedule'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
+ page=['archive','schedule','youtube'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정'}[page];
- $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷'}[page];
+ $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡'}[page];
+ $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶'}[page];
  $('refresh').hidden=page==='schedule';
  $('refresh').title='지금 바로 새로 확인 (화면이 보이는 동안 1분마다 자동 갱신)';
- $('controls').innerHTML=page==='live'?'<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>':'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="방송 검색" placeholder="멤버 또는 방송 검색" value="'+esc(query)+'"></div>';
+ const liveBar='<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:f==='즐겨찾기'?' '+favorites.size:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>';
+ const ytBar='<div class="filterbar"><div class="filters">'+['전체','커버곡','쇼츠'].map(t=>'<button class="pill '+(t===ytType?'on':'')+'" data-yttype="'+t+'">'+t+'</button>').join('')+'</div><select id="ytmember" aria-label="멤버 선택"><option value="">모든 멤버</option>'+members.map(m=>'<option value="'+m.slug+'" '+(m.slug===ytMember?'selected':'')+'>'+esc(m.name)+'</option>').join('')+'<option value="official" '+(ytMember==='official'?'selected':'')+'>스텔라이브 공식</option></select></div>';
+ const dateBar='<div class="filters datefilters" role="group" aria-label="날짜 거름">'+[['','전체'],['today','오늘'],['7d','최근 7일']].map(([value,label])=>'<button class="pill '+(archiveDate===value?'on':'')+'" data-archivedate="'+value+'">'+label+'</button>').join('')+'</div><input type="date" id="archiveday" class="archiveday" aria-label="날짜 직접 고르기" value="'+(/^\d{4}-\d{2}-\d{2}$/.test(archiveDate)?archiveDate:'')+'">';
+ $('controls').innerHTML=page==='live'?liveBar:page==='youtube'?ytBar:'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="제목 검색" placeholder="제목 검색 (예: 마인크래프트)" value="'+esc(query)+'">'+(page==='archive'?dateBar:'')+'</div>';
  body();
 }
 const stamp=()=>'?_='+Math.floor(Date.now()/60000);
@@ -1740,15 +1906,39 @@ async function loadArchive(force=false){
  }catch{}
  archiveBusy=false;body();
 }
+async function fetchYouTubeData(){
+ // 1) Vercel 배포: /api/youtube 가 14명 채널과 공식 채널의 RSS 를 서버에서 병렬로 읽는다(CDN 5분 캐시).
+ try{
+  const r=await fetch('./api/youtube',{cache:'no-store',signal:AbortSignal.timeout(9000)});
+  if(r.ok){
+   const d=await r.json();
+   if(d&&d.channels&&Object.keys(d.channels).length){ytRealtime=true;return d}
+  }
+ }catch{}
+ // 2) GitHub Pages 처럼 /api/youtube 가 없는 곳: 미리 구워 둔 data/youtube.json 으로 조용히 대체한다.
+ ytRealtime=false;
+ const r=await fetch('./data/youtube.json'+stamp(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error();
+ return r.json();
+}
+async function loadYouTube(force=false){
+ if(ytBusy||(!force&&ytChecked&&Date.now()-ytChecked<YT_REFRESH_MS))return;
+ ytBusy=true;
+ try{ytData=await fetchYouTubeData();ytChecked=Date.now();ytError=false}
+ catch{ytError=true}
+ finally{ytBusy=false;if(page==='youtube')body()}
+}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.page)location.hash=b.dataset.page;
  if(b.dataset.filter){filter=b.dataset.filter;render()}
- if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}body()}
- if(b.id==='refresh'){loadDaily(true);if(page==='archive')loadArchive(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
+ if(b.dataset.yttype){ytType=b.dataset.yttype;render()}
+ if(b.dataset.archivedate!==undefined){archiveDate=b.dataset.archivedate;const day=$('archiveday');if(day)day.value='';document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}
+ if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}render()}
+ if(b.id==='refresh'){loadDaily(true);if(page==='archive')loadArchive(true);else if(page==='youtube')loadYouTube(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
 });
-document.addEventListener('change',e=>{if(e.target.id==='group'){group=e.target.value;body()}if(e.target.id==='member'){archiveMember=e.target.value;setTheme(members.find(m=>m.name===archiveMember)?.slug||'');body()}});
+document.addEventListener('change',e=>{if(e.target.id==='group'){group=e.target.value;body()}if(e.target.id==='member'){archiveMember=e.target.value;setTheme(members.find(m=>m.name===archiveMember)?.slug||'');body()}if(e.target.id==='ytmember'){ytMember=e.target.value;body()}if(e.target.id==='archiveday'){archiveDate=e.target.value;document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}});
 document.addEventListener('input',e=>{if(e.target.id==='query'){query=e.target.value;body()}});
-function navigate(){query='';archiveMember='';render();if(page==='archive')loadArchive();window.scrollTo(0,0)}
+function navigate(){query='';archiveMember='';archiveDate='';render();if(page==='archive')loadArchive();if(page==='youtube')loadYouTube();window.scrollTo(0,0)}
 let timer,dailyBusy=false;
 // 실시간 소스(Vercel 서버리스 함수)에서 받았는지 — 안내 문구가 달라진다.
 let dailyRealtime=false;
@@ -1789,7 +1979,7 @@ function refreshData(forceLive=false){
  if(document.visibilityState!=='visible')return;
  const now=Date.now();
  if(forceLive||!lastLiveAt||now-lastLiveAt>=LIVE_REFRESH_MS-1000)loadLive();
- loadDaily();loadArchive();
+ loadDaily();loadArchive();if(page==='youtube')loadYouTube();
 }
 function scheduleTick(){
  clearTimeout(timer);

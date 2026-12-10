@@ -12,19 +12,22 @@
 | --- | --- |
 | `index.html` | 사이트 전체(HTML/CSS/JS 한 파일). 모든 경로는 상대 경로(`./art`, `./data`)입니다. |
 | `art/` | 아바타 14종, 멤버별 배너 14종, `orbit`·`stellamode`·`christmas-2026`·`ensemble`·`gallery` 등 이미지 34개 |
-| `data/members.json` | 멤버 14명의 이름·치지직 채널 ID·슬러그·기수·공식 유튜브·X 주소 |
+| `data/members.json` | 멤버 14명의 이름·치지직 채널 ID·슬러그·기수·공식 유튜브·유튜브 채널 ID(`youtubeId`)·X 주소 |
 | `data/live.json` | 방송 상태 스냅샷(상태·방송 제목·시작 시각·카테고리, 방송 중이면 방송 화면 썸네일) + `updatedAt` |
 | `data/videos.json` | 멤버별 최근 다시보기 기록(썸네일·길이·링크) |
+| `data/youtube.json` | 멤버 14명과 공식 채널의 최신 유튜브 영상·쇼츠·커버곡(썸네일·게시 시각·조회수·종류) + `updatedAt` |
 | `data/daily.json` | 공식 공지·방송 일정 기록 + `updatedAt` (카페에서 자동 수집, 공지사항 글은 `official: true`, 시각을 못 읽은 일정은 `timeUnknown: true`) |
 | `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(판정에 쓴 제목·본문과 `ruleVersion` 포함, 같은 글을 다시 읽지 않도록) |
 | `scripts/update_live.py` | 치지직에서 방송 상태를 받아 `data/live.json` 갱신 |
 | `scripts/update_videos.py` | 새 다시보기만 `data/videos.json`에 추가 |
+| `scripts/update_youtube.py` | 멤버 14명·공식 채널의 유튜브 RSS를 읽어 `data/youtube.json` 갱신 |
 | `scripts/update_daily.py` | 네이버 카페(공지사항·멤버 게시판)에서 공지와 방송 일정을 모아 `data/daily.json` 갱신 |
 | `scripts/actions/update-data.yml` | 위 스크립트를 10분마다 실행하는 워크플로. **아래 설명대로 한 번 옮겨 붙여야 동작합니다.** |
 | `api/live.js` | Vercel 서버리스 함수. `GET /api/live` 로 14명 방송 상태를 그때그때 치지직에서 직접 조회 |
 | `api/daily.js` | Vercel 서버리스 함수. `GET /api/daily` 로 카페 공지사항·멤버 게시판을 그때그때 직접 조회해 `data/daily.json` 과 같은 구조로 응답 |
 | `api/videos.js` | Vercel 서버리스 함수. `GET /api/videos` 로 14명 최근 다시보기를 그때그때 치지직에서 조회해 `data/videos.json` 과 같은 구조로 응답 |
-| `vercel.json` | 위 두 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
+| `api/youtube.js` | Vercel 서버리스 함수. `GET /api/youtube` 로 멤버 14명·공식 채널의 유튜브 RSS를 병렬로 읽어 `data/youtube.json` 과 같은 구조로 응답 |
+| `vercel.json` | 위 네 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
 
 ## 데이터가 갱신되는 방식
 
@@ -44,6 +47,7 @@ GitHub Pages는 정적 호스팅이라 브라우저가 치지직 API를 직접 �
 
 - 10분마다 `scripts/update_live.py` — 치지직 방송 상태를 받아 `data/live.json` 갱신
 - 매시 정각대에 `scripts/update_videos.py` — 새 다시보기를 `data/videos.json`에 추가
+- 한 시간에 한 번 `scripts/update_youtube.py` — 멤버·공식 채널의 유튜브 RSS를 읽어 `data/youtube.json` 갱신
 - 매 실행마다 `scripts/update_daily.py` — 네이버 카페 `공지사항`과 멤버 게시판에서 공지·방송 일정을 모아 `data/daily.json` 갱신
 - 내용이 바뀔 때만 커밋하므로 커밋 기록이 과도하게 쌓이지 않습니다.
 
@@ -85,6 +89,14 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 응답은 `data/videos.json` 과 같은 구조(`{ [채널 id]: [...] }`)이고, CDN 에 60초만 담아 둡니다
 (`s-maxage=60, stale-while-revalidate=120`). 전 채널이 실패하면 스냅샷만 `no-store` 로 돌려줍니다.
 `index.html` 은 `./api/videos` 를 먼저 시도하고, 없거나 실패하면 `./data/videos.json` 으로 조용히 대체합니다.
+
+`api/youtube.js` 는 유튜브·커버곡을 실시간으로 가져옵니다. `GET /api/youtube` 요청마다 멤버 14명과
+공식 채널(`UC2b4WRE5BZ6SIUWBeJU8rwg`)의 공개 RSS(`feeds/videos.xml?channel_id=…`)를 병렬로 읽어
+채널마다 최신 15개(영상·쇼츠·커버곡)를 돌려줍니다. API 키도 로그인도 필요 없습니다.
+응답은 `data/youtube.json` 과 같은 구조(`updatedAt` + `channels: { 슬러그: { name, channelId, videos } }`)이고,
+CDN 에 5분만 담아 둡니다(`s-maxage=300, stale-while-revalidate=600`). 한 채널이 실패해도 나머지로 응답하고
+그 채널은 번들된 스냅샷을 씁니다. 전부 실패하면 스냅샷만 `no-store` 로 돌려줍니다.
+`index.html` 은 `./api/youtube` 를 먼저 시도하고, 없거나 실패하면 `./data/youtube.json` 으로 조용히 대체합니다.
 
 ### 글 판정 규칙
 
@@ -147,6 +159,10 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
 - 하나코 나나 배너를 pixiewall 커피잔 일러스트(3840×2160 원본을 1440×810 webp로 축소)로 교체하고 ‘원본 작품’ 링크를 해당 pixiewall 페이지로 변경. 이미지 버전 값을 `?v=20261203d`로 올림
 - 토키노 메리 배너를 〈시간의 비, 최종전쟁〉(《時ノ雨、最終戦争》) 공식 영상 썸네일(1280×720 원본 그대로 webp, 품질 91)로 교체하고 ‘원본 작품’ 링크를 그 유튜브 영상(`2h-xow2kpDs`)으로 변경. 이미지 버전 값을 `?v=20261203e`로 올림
 - 배너 테마 ‘스텔라이브 전체’의 그림을 사이트 배경과 같은 공식 크리스마스 일러스트(`art/christmas-2026.webp`, 1200×681)로 교체하고 배너 색을 따뜻한 밤톤(딥 `#241722`·글로우 `#e69b6b`)으로 맞춤. ‘원본 작품’ 링크는 바닥글과 같은 공식 공지(`stellive.me/news/16917`)로 연결하고 이미지 버전 값을 `?v=20261203f`로 올림
+- 최애 멤버 고정: 멤버 카드의 별(★)을 누르면 `localStorage.stellaFavorites`에 저장되고, 방송 현황 맨 위 ‘최애 멤버’ 칸에 기수와 상관없이 모임(방송 중 먼저). 방송 일정은 최애 멤버 일정이 먼저 오고, 기록·일정 줄에는 ★ 표시가 붙음
+- 유튜브 탭: 멤버별 필터·커버곡/쇼츠 필터·썸네일·업로드 시각(3시간 전)·조회수를 한 화면에. `api/youtube.js`와 `data/youtube.json`이 같은 구조라 Vercel·GitHub Pages 양쪽에서 같은 화면이 나옴
+- 방송 기록 탭에 제목 검색(띄어쓰기로 여러 낱말)과 날짜 거름(전체/오늘/최근 7일/날짜 직접 고르기) 추가, 멤버 필터와 함께 걸러짐
+- 방송 날짜가 하루 밀리던 판정 수정: 한 글에 `오늘`과 `내일`이 함께 있으면 시각에 가장 가까운 날짜 말을 그 방송의 날로 봄(히요리 2026-12-09 17:46 글 `수요일 ! !`이 12-10 21:00으로 잡혔다). `RULE_VERSION` 5
 
 ## 저작권
 
