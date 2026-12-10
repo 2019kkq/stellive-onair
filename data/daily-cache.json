@@ -3273,6 +3273,23 @@
    "subject": "공지가 늦어져서 미아내요",
    "body": "",
    "record": null
+  },
+  "1161948": {
+   "menuId": 432,
+   "written": "2026-12-11T00:10:35+09:00",
+   "readable": true,
+   "subject": "오늘이었던 것",
+   "body": "오늘은 휴방이었었습니다!! \n 서프라이즈!! 하하!!.... \n 죄송합니다... \n 앞으로는 미리 공지 올리도록 하겠습니댜....",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘이었던 것 · 방송 예정",
+    "start": "2026-12-11T00:10:35+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161948",
+    "timeUnknown": true
+   }
   }
  }
 }
