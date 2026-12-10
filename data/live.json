@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T04:44:39+09:00",
+ "updatedAt": "2026-12-11T05:57:03+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -58,11 +58,10 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "혼자가 아닌 좀보이드가 될거야 [멀드로에서 시작]",
    "start": "2026-12-10 16:57:18",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22677680/record/62723484/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
