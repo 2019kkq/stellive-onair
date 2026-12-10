@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T22:00:29+09:00",
+ "updatedAt": "2026-12-10T23:56:43+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -17,23 +17,22 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "4개월이 지난 카레",
+   "title": "외도마상 짓자",
    "start": "2026-12-10 20:00:19",
    "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22682103/record/62730931/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
-   "title": "종결 괭이를 띄;워어ㅓ어ㅓ",
+   "status": "off",
+   "title": "호앳",
    "start": "2026-12-10 16:38:35",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22677473/record/62723189/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
-   "title": "[마르코프] 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라",
+   "title": "저 뉴비 아닌데요??뉴비아니에요진짜",
    "start": "2026-12-10 20:05:29",
-   "category": "마인크래프트",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22682492/record/62731460/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -70,11 +69,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22677680/record/62723484/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "스텔 좀보 서버 !!!",
    "start": "2026-12-10 16:57:41",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22677687/record/62723492/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
