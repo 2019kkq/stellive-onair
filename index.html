@@ -987,7 +987,6 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   box-shadow: 0 .45rem 1.1rem -1rem #b8862f3d;
 }
 .favHead .genIdx { color: #b07c1f; }
-.favHead .favTag { background: #fff2d8; border-color: #e9cb93; color: #7d5309; }
 .favHead .genMeta { color: #5a4a2e; }
 .favHead .genMeta b { background: #ffe3ec; color: #a31742; }
 .card.favCard { border-color: #efd9b4; box-shadow: 0 .55rem 1.4rem -1.15rem #b8862f52; }
@@ -999,7 +998,6 @@ html[data-mode="dark"] .favHead {
   box-shadow: 0 .45rem 1.1rem -1rem #000000a6;
 }
 html[data-mode="dark"] .favHead .genIdx { color: #f0c574; }
-html[data-mode="dark"] .favHead .favTag { background: #3d3020; border-color: #6b552e; color: #ffdd9e; }
 html[data-mode="dark"] .favHead .genMeta { color: #e6d9c0; }
 html[data-mode="dark"] .favHead .genMeta b { background: #4a1830; color: #ffa9c4; }
 html[data-mode="dark"] .card.favCard { border-color: #5b4a2b; }
@@ -1773,11 +1771,13 @@ function since(x){
 }
 const viewText=n=>{n=Number(n);if(!Number.isFinite(n)||n<=0)return '';return n>=10000?(Math.round(n/1000)/10)+'만 조회':n.toLocaleString('ko-KR')+'회'};
 const ytTypeLabel={cover:'커버곡',shorts:'쇼츠'};
+/* 쇼츠 제목 끝에 붙는 #vtuber #shorts 같은 꼬리표는 카드에서 덜어 낸다(종류는 배지로 보인다). */
+const ytTitle=t=>{const cut=String(t||'').replace(/\s*#[^\s#]+(?:\s+#[^\s#]+)*\s*$/,'').trim();return cut||String(t||'')};
 function ytCard(v){
  const badge=ytTypeLabel[v.type]?'<span class="ytBadge '+v.type+'">'+ytTypeLabel[v.type]+'</span>':'';
  const views=viewText(v.views);
  const thumb=v.thumbnail?'<img src="'+esc(v.thumbnail)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'';
- return '<a class="ytCard" href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer"><span class="ytThumb">'+thumb+badge+'</span><span class="ytTitle">'+esc(v.title)+'</span><span class="ytMeta">'+esc(v.name)+' · '+since(v.published)+(views?' · '+views:'')+'</span></a>';
+ return '<a class="ytCard" href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer"><span class="ytThumb">'+thumb+badge+'</span><span class="ytTitle">'+esc(ytTitle(v.title))+'</span><span class="ytMeta">'+esc(v.name)+' · '+since(v.published)+(views?' · '+views:'')+'</span></a>';
 }
 function ytMoreLink(){
  const ch=ytChannels()[ytMember];
@@ -1801,7 +1801,7 @@ function body(){
   return '<section class="genSection" aria-labelledby="genTitle'+g.i+'"><div class="genHead"><span class="genIdx" aria-hidden="true">'+String(g.i+1).padStart(2,'0')+'</span><h3 class="genTitle" id="genTitle'+g.i+'"><span class="genTag">'+(g.i+1)+'기생</span>'+esc(g.name)+'</h3><span class="genMeta">'+g.list.length+'명'+(liveCount?' · <b>방송 중 '+liveCount+'</b>':'')+'</span></div><div class="cards">'+g.list.map(card).join('')+'</div></section>';
  };
  const pinnedLive=pinned.filter(isLive).length;
- const favSection=pinned.length?'<section class="genSection favSection" aria-labelledby="favHeading"><div class="genHead favHead"><span class="genIdx" aria-hidden="true">★</span><h3 class="genTitle" id="favHeading"><span class="genTag favTag">최애</span>내 최애 멤버</h3><span class="genMeta">'+pinned.length+'명'+(pinnedLive?' · <b>방송 중 '+pinnedLive+'</b>':'')+'</span></div><div class="cards">'+pinned.map(card).join('')+'</div></section>':'';
+ const favSection=pinned.length?'<section class="genSection favSection" aria-labelledby="favHeading"><div class="genHead favHead"><span class="genIdx" aria-hidden="true">★</span><h3 class="genTitle" id="favHeading">최애 멤버</h3><span class="genMeta">'+pinned.length+'명'+(pinnedLive?' · <b>방송 중 '+pinnedLive+'</b>':'')+'</span></div><div class="cards">'+pinned.map(card).join('')+'</div></section>':'';
  const cards=favSection?'<div class="genSections">'+favSection+gens.map(genSection).join('')+'</div>':(gens.length?'<div class="genSections">'+gens.map(genSection).join('')+'</div>':'<div class="empty">'+(filter==='즐겨찾기'?'멤버 이름 옆 별을 누르면 여기에 모여요.':'현재 조건에 맞는 멤버가 없어요.')+'</div>');
  html=cards;
  $('note').textContent=(lastCheck?'치지직 상태 '+lastCheck+' 기준 · ':'')+'화면이 보이는 동안 1분마다 자동으로 다시 확인해요.'+(liveRealtime?'':' (몇 분 늦을 수 있어요.)')+' ‘확인 필요’는 치지직 응답을 받지 못한 채널이에요.';
