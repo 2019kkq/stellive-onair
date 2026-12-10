@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:48:22+09:00",
+ "updatedAt": "2026-12-10T20:23:14+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -16,23 +16,25 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22678087/record/62724099/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "사람이 되고 싶어요",
-   "start": "2026-12-09 19:59:44",
-   "category": ""
+   "status": "live",
+   "title": "4개월이 지난 카레",
+   "start": "2026-12-10 20:00:19",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22682103/record/62730931/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "고시원에 살다",
+   "title": "사람 밀어넣는게임",
    "start": "2026-12-10 16:38:35",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22677473/record/62723189/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "[마르코프] 생존규칙1번 쫄보같이 행동하기. 2번 1번을 지키기",
-   "start": "2026-12-08 21:13:58",
-   "category": ""
+   "status": "live",
+   "title": "[마르코프] 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라 자손을 이어라",
+   "start": "2026-12-10 20:05:29",
+   "category": "마인크래프트",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22682492/record/62731460/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -55,11 +57,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "이제는 받아들인다",
    "start": "2026-12-10 15:10:59",
-   "category": "마법소녀의 마녀재판",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22676314/record/62721629/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
@@ -76,10 +77,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22677687/record/62723492/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "그건..",
-   "start": "2026-12-09 16:42:31",
-   "category": ""
+   "status": "live",
+   "title": "스텔 좀보섭에 호랑이 등장!!!",
+   "start": "2026-12-10 19:59:11",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22681885/record/62730679/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
