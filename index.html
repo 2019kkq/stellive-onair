@@ -1079,6 +1079,90 @@ html[data-mode="dark"] .ytBadge.shorts { background: #3a1a2ae0; border-color: #6
 .toTop:active { transform: scale(.94); }
 html[data-mode="dark"] .toTop { background: #241f36f0; border-color: #3f3856; color: #d6c4ff; }
 @media (prefers-reduced-motion: reduce) { .toTop { transition: none; } }
+
+/* ==========================================================================
+   19. 전체 글씨·가독성 마무리 (2026-12-11)
+   · 방송 현황·방송 기록·유튜브·방송 일정 네 탭을 모바일 360~390px과
+     데스크톱 1440px, 라이트·다크에서 나란히 놓고 크기·줄바꿈·간격을 맞춘다.
+   · 한국어는 낱말 가운데에서 꺾이지 않게 두고(word-break: keep-all),
+     보조 글씨는 13px 아래로 내려가지 않게 한다.
+   ========================================================================== */
+
+/* 19-1. 줄바꿈 — 제목·이름·공지 링크는 띄어쓰기 자리에서만 꺾인다.
+   띄어쓰기 없는 긴 값(영문 제목 등)은 break-word로 넘침만 막는다. */
+.cardhead b, .cardbody, .genTitle, .record strong, .schedule h3, .ytTitle,
+#aside .noticePanel .event a, .panel .event a, .offName b {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* 19-2. 상단 탭 — 네 칸이 같은 무게로 읽히게 15px·같은 자간·같은 높이.
+   360px에서도 '방송 현황'이 한 줄에 남는다. */
+@container screen-layout (max-width: 690px) {
+  .bar nav button { padding: 0 .12rem; font-size: .9375rem; font-weight: 650; letter-spacing: -.015em; }
+  .bar nav .active { font-weight: 750; }
+  /* 시계와 '화면 / 배경' 앞머리도 12px 아래로 내려가지 않게 */
+  .bar .time { font-size: .8125rem; }
+  .view-picker::before { font-size: .75rem; color: var(--ink-3); }
+  /* 배너 위 작은 영문 머리글도 한 단계 키운다 */
+  .hero .tag { font-size: .75rem; letter-spacing: .12em; }
+}
+
+/* 19-3. 최애 멤버 구역 — ★ 머리·제목·인원수가 기수 칸과 같은 리듬으로 읽히게 */
+.favHead { padding: .55rem .8rem .55rem .7rem; }
+.favHead .genIdx { font-size: 1.25rem; line-height: 1.15; }
+.favHead .genTitle { font-size: 1.125rem; }
+/* 기록 목록의 노란 별도 카드 흰 바탕에서 4.5:1이 되게 한 단계 진하게 */
+.rowStar { color: #8a5b0f; }
+
+/* 19-4. 멤버 카드 — 카테고리 칩을 제목 위 한 줄로 올려, 제목 두 줄이
+   칩에 밀리지 않고 카드 폭을 그대로 쓴다. */
+.catTag { display: inline-flex; align-items: center; margin: .8rem .35rem 0 0; vertical-align: 0; }
+.catTag + .cardbody { margin-top: .3rem; }
+.cardbody { letter-spacing: -.005em; }
+
+/* 19-5. 유튜브 카드 — 채널명과 '시각 · 조회'를 나눠, 좁은 카드에서
+   '조회'만 다음 줄로 떨어지던 것을 막는다(한 줄에 들어가면 한 줄로 둔다). */
+.ytMeta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .3rem; font-size: .8125rem; }
+.ytMeta b { font-weight: 650; color: var(--ink-3); }
+.ytMeta > span { white-space: nowrap; }
+.ytBadge { font-size: .8125rem; line-height: 1.55; }
+@container screen-layout (max-width: 690px) {
+  .ytTitle { font-size: .875rem; line-height: 1.42; }
+  .ytMeta { padding: .25rem .55rem .6rem; }
+  .ytBadge { left: .35rem; bottom: .35rem; }
+}
+
+/* 19-6. 방송 기록 — 좁은 화면에서는 '다시보기'를 제목 아래로 내린다.
+   썸네일이 제목 폭을 먹어 이름·날짜가 어색하게 꺾이던 것을 없앤다.
+   멤버 이름 줄을 조금 진하게 해 제목·날짜와 차례대로 읽히게 한다. */
+.record small:first-of-type { color: var(--ink-3); font-weight: 650; letter-spacing: -.005em; }
+@container screen-layout (max-width: 690px) {
+  .record { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .8rem; row-gap: .5rem; align-items: start; }
+  .record > div { grid-column: 2; }
+  .record > .cardlink, .record > .replayActions { grid-column: 2; margin-left: 0; padding-left: 0; justify-self: start; }
+  .replayThumb { width: 5rem; }
+  .archivefilter > select { flex: 1 1 100%; }
+}
+
+/* 19-7. 방송 일정 — 구역 제목도 배경 그림 위에서 읽히게 머리글(.head)과 같은 판을 깐다 */
+.schedBlock > .subhead {
+  padding: .45rem .55rem .45rem .8rem;
+  border: 1px solid #e6e1f1; border-radius: .85rem;
+  background: #ffffffe8; box-shadow: 0 .5rem 1.2rem -1.1rem #241d4d3d;
+  backdrop-filter: blur(5px);
+}
+.schedBlock > .subhead h2 { font-size: 1.1875rem; }
+.schedBlock > .subhead .noticeCount { font-size: .875rem; }
+html[data-mode="dark"] .schedBlock > .subhead { background: #1b1729d9; border-color: #322b47; box-shadow: 0 .5rem 1.2rem -1.1rem #00000080; }
+
+/* 19-8. 다시보기·채널 두 링크는 한데 모아 오른쪽 끝에 — 넓은 화면에서
+   '다시보기'와 '치지직 채널'이 목록 가운데로 흩어지던 것을 붙인다. */
+.replayActions { margin-left: auto; align-items: center; }
+.replayActions .cardlink { margin-left: 0; }
+
+/* 19-9. 13px 아래로 남아 있던 작은 이름표 */
+.offBadge { font-size: .75rem; }
 </style><body><script>
 function applyView(value) {
   document.documentElement.dataset.view = ['phone', 'desktop'].includes(value) ? value : 'auto';
@@ -1674,7 +1758,7 @@ function card(m){
  const s=states[m.id]||{},live=s.status==='live',past=records().find(e=>e.name===m.name),star=favorites.has(m.id);
  const title=live?s.title:past?(past.published?'최근 게시 · ':'최근 방송 · ')+fmt(past.start):'최근 방송 기록 없음';
  const shot=live&&s.thumbnail?'<div class="liveThumb"><img src="'+esc(s.thumbnail)+'" alt="'+esc(m.name)+' 방송 화면" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="hideLiveThumb(this)"></div>':'';
- return '<article class="card'+(star?' favCard':'')+'"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" title="'+(star?'최애 고정 해제':'최애로 고정')+'" aria-label="'+esc(m.name)+(star?' 최애 고정 해제':' 최애로 고정')+'">'+(star?'★':'☆')+'</button></div>'+shot+'<div class="cardbody" title="'+esc(title)+'">'+(live&&s.category?'<span class="catTag">'+esc(s.category)+'</span>':'')+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · <span class="elapsed" data-start="'+esc(s.start)+'">'+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000)))+'</span>':'')+'</span>'+channelActions(m)+'</div></article>';
+ return '<article class="card'+(star?' favCard':'')+'"><div class="cardhead">'+avatar(m)+'<div><b>'+esc(m.name)+'</b></div><button class="icon '+(star?'fav':'')+'" data-star="'+m.id+'" aria-pressed="'+star+'" title="'+(star?'최애 고정 해제':'최애로 고정')+'" aria-label="'+esc(m.name)+(star?' 최애 고정 해제':' 최애로 고정')+'">'+(star?'★':'☆')+'</button></div>'+shot+(live&&s.category?'<span class="catTag">'+esc(s.category)+'</span>':'')+'<div class="cardbody" title="'+esc(title)+'">'+esc(title)+'</div><div class="statusrow"><span><span class="badge '+(live?'live':'')+'">'+(live?'● LIVE':s.status==='off'?'오프라인':s.status==='unknown'?'확인 필요':'조회 중')+'</span> '+(live&&s.start?fmt(s.start,{hour:'2-digit',minute:'2-digit'})+' 시작 · <span class="elapsed" data-start="'+esc(s.start)+'">'+lengthText(Math.max(0,Math.floor((Date.now()-date(s.start))/60000)))+'</span>':'')+'</span>'+channelActions(m)+'</div></article>';
 }
 const noticeOfficial=e=>e.official??(e.name==='스텔라이브');
 /* 검색 말(띄어쓰기로 나눈 낱말이 모두 제목·멤버 이름에 있어야 함)과 날짜 조건. */
@@ -1777,7 +1861,7 @@ function ytCard(v){
  const badge=ytTypeLabel[v.type]?'<span class="ytBadge '+v.type+'">'+ytTypeLabel[v.type]+'</span>':'';
  const views=viewText(v.views);
  const thumb=v.thumbnail?'<img src="'+esc(v.thumbnail)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'';
- return '<a class="ytCard" href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer"><span class="ytThumb">'+thumb+badge+'</span><span class="ytTitle">'+esc(ytTitle(v.title))+'</span><span class="ytMeta">'+esc(v.name)+' · '+since(v.published)+(views?' · '+views:'')+'</span></a>';
+ return '<a class="ytCard" href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer"><span class="ytThumb">'+thumb+badge+'</span><span class="ytTitle">'+esc(ytTitle(v.title))+'</span><span class="ytMeta"><b>'+esc(v.name)+'</b><span>'+since(v.published)+(views?' · '+views:'')+'</span></span></a>';
 }
 function ytMoreLink(){
  const ch=ytChannels()[ytMember];
