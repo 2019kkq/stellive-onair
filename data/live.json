@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:23:14+09:00",
+ "updatedAt": "2026-12-10T22:00:29+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -19,14 +19,14 @@
    "status": "live",
    "title": "4개월이 지난 카레",
    "start": "2026-12-10 20:00:19",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22682103/record/62730931/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "사람 밀어넣는게임",
+   "title": "종결 괭이를 띄;워어ㅓ어ㅓ",
    "start": "2026-12-10 16:38:35",
-   "category": "종합 게임",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22677473/record/62723189/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -80,14 +80,15 @@
    "status": "live",
    "title": "스텔 좀보섭에 호랑이 등장!!!",
    "start": "2026-12-10 19:59:11",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22681885/record/62730679/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "크헉 수요일?!!",
-   "start": "2026-12-09 21:00:28",
-   "category": ""
+   "status": "live",
+   "title": "스텔 좀보이드로 까자!!!!!",
+   "start": "2026-12-10 21:00:06",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22684266/record/62734018/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
