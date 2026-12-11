@@ -131,33 +131,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161577"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방소옹 · 방송 예정",
-   "start": "2026-12-10T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161566"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "좀조몾몾몾ㅁ좀좀좀보 · 방송 예정",
-   "start": "2026-12-10T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161555"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-12-10T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161548"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -498,5 +471,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-12T03:55:00+09:00"
+ "updatedAt": "2026-12-12T05:22:09+09:00"
 }
