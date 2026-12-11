@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:48:31+09:00",
+ "updatedAt": "2026-12-11T18:33:56+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,11 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "스텔 좀보이드 ~좀보이드가 하고 싶은데 기왕 한다면 혼자보다는 다같이 하는게 좋지만 고수가 아닌 내가 서버를 만들어도 괜찮을까~ 의 서버장을 담당하고 있습니다.",
-   "start": "2026-12-10 17:21:45",
-   "category": ""
+   "status": "live",
+   "title": "오류가 있던 항목을 수정했습니다. 다양한 확률을 수정했습니다. 편의성 업데이트를 진행했습니다.",
+   "start": "2026-12-11 17:15:01",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22696062/record/62749934/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -33,15 +34,16 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
-   "title": "스텔 좀보 서버가 열린대여",
-   "start": "2026-12-10 16:36:48",
+   "title": "오늘은 여로가 나온 지 2주년이 된 날입니댜",
+   "start": "2026-12-11 17:51:57",
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "스텔 쫌보이드다아아아아아아악!!!!!!!!!",
-   "start": "2026-12-10 16:58:49",
-   "category": ""
+   "status": "live",
+   "title": "이것은 나의 죽음에 관한 이야기다...",
+   "start": "2026-12-11 17:59:45",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22696715/record/62751160/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -56,10 +58,11 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "혼자가 아닌 좀보이드가 될거야 [멀드로에서 시작]",
-   "start": "2026-12-10 16:57:18",
-   "category": ""
+   "status": "live",
+   "title": "여유생활(?) 즐기기 프로젝트 좀보이드, 근데 될까? 오늘 패치 됐는데",
+   "start": "2026-12-11 17:02:00",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22695888/record/62749637/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -68,10 +71,11 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "스텔 좀보섭에 호랑이 등장!!!",
-   "start": "2026-12-10 19:59:11",
-   "category": ""
+   "status": "live",
+   "title": "로딩즁· · ·",
+   "start": "2026-12-11 16:54:12",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22695696/record/62749386/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -80,10 +84,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "앗 실수.",
-   "start": "2026-12-09 16:28:15",
-   "category": ""
+   "status": "live",
+   "title": "개쫄보의 스텔 좀보이드 도전기",
+   "start": "2026-12-11 16:58:35",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22695752/record/62749475/thumbnail/image_480.jpg"
   }
  }
 }

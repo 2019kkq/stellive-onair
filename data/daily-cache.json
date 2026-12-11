@@ -3429,6 +3429,71 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162381"
    }
+  },
+  "1162451": {
+   "menuId": 431,
+   "written": "2026-12-11T17:32:48+09:00",
+   "readable": true,
+   "subject": "금요일 ! !",
+   "body": "오늘의 방송은!! \n 오후 9시 입니다!!! \n 두꺼운 이불 덮고 따듯하게 자구왔어요🛌 \n 저녁밥 마싯게 먹구!! \n 이따 만나요 도릿!!🦉",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "금요일 ! ! · 방송 예정",
+    "start": "2026-12-11T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162451"
+   }
+  },
+  "1162442": {
+   "menuId": 251,
+   "written": "2026-12-11T17:23:38+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 8시에 와요! \n 오늘은 아주 간만에 \n 좀보이드 서버에 들어갑니다! \n 좀 이따 봐용 쿠리미들~",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-11T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162442"
+   }
+  },
+  "1162441": {
+   "menuId": 250,
+   "written": "2026-12-11T17:23:28+09:00",
+   "readable": true,
+   "subject": "오늘은",
+   "body": "6시에 오께 \n 이따보쟈",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오늘은 · 방송 예정",
+    "start": "2026-12-11T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162441"
+   }
+  },
+  "1162434": {
+   "menuId": 253,
+   "written": "2026-12-11T17:11:54+09:00",
+   "readable": true,
+   "subject": "유즈하 리코, 신의상 월페이퍼 배포 공지",
+   "body": "안녕하세요! 유즈하 리코입니다! \n 오랫동안 기다려주신 치코, 파스텔 여러분들께 \n 감사하다는 말씀을 드립니다! \n 생각보다 작업이 딜레이 되어서 겨우!! 한 달만에 여러분들께 \n 완성된 월페이퍼를 전달 드리게 되었습니다!! \n 아래 링크를 통해서 적용방법이나 다운로드가 가능하니 \n 예쁘게 적용해서 사용하시길 바랍니다! \n https://pastellive.notion.site/Yuzuha-Riko_2026-New-Outfit-Wallpaper-42e47dc9f73680ce9bf9c93e737c9965 \n Yuzuha Riko_2026 New Outfit Wallpaper | Notion \n Yuzuha Riko_2026 New Outfit Wallpaper 적용 방법\n pastellive.notion.site\n 또 여러분들께 좋은 선물로 찾아올게요! \n 감사합니다! \n 빠이욘사아~! 💚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "유즈하 리코, 신의상 월페이퍼 배포 공지 · 방송 예정",
+    "start": "2026-12-11T17:11:54+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162434",
+    "timeUnknown": true
+   }
   }
  }
 }

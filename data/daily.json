@@ -3,6 +3,33 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나요 히요리",
+   "title": "금요일 ! ! · 방송 예정",
+   "start": "2026-12-11T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162451"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-11T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162442"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "오늘은 · 방송 예정",
+   "start": "2026-12-11T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162441"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 11일 방송 일정!",
    "start": "2026-12-11T17:00:00+09:00",
@@ -482,16 +509,6 @@
   {
    "kind": "notice",
    "official": true,
-   "name": "아야츠노 유니",
-   "title": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
-   "start": "2026-11-27T17:02:08+09:00",
-   "minutes": null,
-   "category": "일반",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327"
-  },
-  {
-   "kind": "notice",
-   "official": true,
    "name": "스텔라이브",
    "title": "시라유키 히나, '아주르 프로밀리아' 한국 OST '별빛 걸음(Starlight Step)' 발매",
    "start": "2026-11-27T12:05:35+09:00",
@@ -500,5 +517,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-11T16:48:31+09:00"
+ "updatedAt": "2026-12-11T18:33:56+09:00"
 }
