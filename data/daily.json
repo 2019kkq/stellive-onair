@@ -12,6 +12,16 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아카네 리제",
+   "title": "오누우는 · 방송 예정",
+   "start": "2026-12-11T20:01:59+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162633",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "아오쿠모 린",
    "title": "오늘 방송!",
    "start": "2026-12-11T20:00:00+09:00",
@@ -517,5 +527,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-11T18:33:56+09:00"
+ "updatedAt": "2026-12-11T20:13:51+09:00"
 }

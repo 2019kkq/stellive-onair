@@ -3494,6 +3494,39 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162434",
     "timeUnknown": true
    }
+  },
+  "1162633": {
+   "menuId": 151,
+   "written": "2026-12-11T20:01:59+09:00",
+   "readable": false,
+   "subject": "오누우는",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아카네 리제",
+    "title": "오누우는 · 방송 예정",
+    "start": "2026-12-11T20:01:59+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162633",
+    "timeUnknown": true
+   }
+  },
+  "1162574": {
+   "menuId": 134,
+   "written": "2026-12-11T18:57:20+09:00",
+   "readable": false,
+   "subject": "아르냥아 공쥐",
+   "body": "",
+   "record": null
+  },
+  "1162549": {
+   "menuId": 152,
+   "written": "2026-12-11T18:40:02+09:00",
+   "readable": false,
+   "subject": "2026. 12. 11.",
+   "body": "",
+   "record": null
   }
  }
 }
