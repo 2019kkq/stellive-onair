@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T21:46:04+09:00",
+ "updatedAt": "2026-12-11T23:34:07+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -30,7 +30,7 @@
    "status": "live",
    "title": "좀비세상에서 제일 유용한건 골프채일까 빠따일까 칼일까 후라이팬일까",
    "start": "2026-12-11 21:38:37",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22703497/record/62762221/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -81,17 +81,16 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "금요리 하요링 ! ! !",
+   "title": "스텔 좀보이드에서 살아남기 까자!!!!",
    "start": "2026-12-11 21:00:17",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22702256/record/62760627/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "개쫄보의 스텔 좀보이드 도전기",
    "start": "2026-12-11 16:58:35",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22695752/record/62749475/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
