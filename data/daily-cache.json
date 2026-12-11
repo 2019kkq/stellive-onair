@@ -3332,6 +3332,31 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162276"
    }
+  },
+  "1162352": {
+   "menuId": 429,
+   "written": "2026-12-11T14:53:58+09:00",
+   "readable": true,
+   "subject": "휴방 공지 !!!!!",
+   "body": "오눌은 휴방입니다 !! 🐷 \n 잘 다냐오께요 \n 내일 부쟈 🩷",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "휴방 공지 !!!!!",
+    "start": "2026-12-11T14:53:58+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162352"
+   }
+  },
+  "1162320": {
+   "menuId": 149,
+   "written": "2026-12-11T13:48:28+09:00",
+   "readable": false,
+   "subject": "류방 공지",
+   "body": "",
+   "record": null
   }
  }
 }
