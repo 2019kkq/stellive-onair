@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "스텔라이브 공식 온라인 스토어 멤버십 연동 안내",
+   "start": "2026-12-11T12:00:49+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162277"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "토키노 메리",
@@ -442,17 +452,7 @@
    "minutes": null,
    "category": "일반",
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
-  },
-  {
-   "kind": "notice",
-   "official": true,
-   "name": "시라유키 히나",
-   "title": "[아주르 프로밀리아] 시라유키 히나 - ‘별빛 걸음(Starlight Step)’ 발매",
-   "start": "2026-11-27T12:04:41+09:00",
-   "minutes": null,
-   "category": "일반",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175"
   }
  ],
- "updatedAt": "2026-12-11T09:48:48+09:00"
+ "updatedAt": "2026-12-11T13:16:14+09:00"
 }
