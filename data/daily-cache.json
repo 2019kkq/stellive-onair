@@ -3357,6 +3357,78 @@
    "subject": "류방 공지",
    "body": "",
    "record": null
+  },
+  "1162403": {
+   "menuId": 382,
+   "written": "2026-12-11T16:15:25+09:00",
+   "readable": true,
+   "subject": "12월 11일 방송 일정!",
+   "body": "5시 쯤 시작합니다! \n 바로 좀보이드 들어갑니닷! \n 오늘은 좀 다른 곳을 가보고 싶기 때문에... \n 밥을 지금 후다닥 먹고 있어요ㅠㅠ \n 다 먹고 켤게요!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 11일 방송 일정!",
+    "start": "2026-12-11T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162403"
+   }
+  },
+  "1162393": {
+   "menuId": 432,
+   "written": "2026-12-11T16:02:06+09:00",
+   "readable": true,
+   "subject": "오늘!!",
+   "body": "5시에 오께요옹 \n 좀 이따 보쟈아아",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-11T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162393"
+   }
+  },
+  "1162388": {
+   "menuId": 430,
+   "written": "2026-12-11T15:56:03+09:00",
+   "readable": true,
+   "subject": "오늘 방송 공지!!!!!",
+   "body": "5시에 오께요!!!!!!!!!!! \n 최대한 빨리 오겠어!!!!!!!!!!!!!! \n 좀따보쟈!!!!!!!!!!!!!!!!!!!!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘 방송 공지!!!!!",
+    "start": "2026-12-11T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162388"
+   }
+  },
+  "1162384": {
+   "menuId": 152,
+   "written": "2026-12-11T15:51:31+09:00",
+   "readable": false,
+   "subject": "하아아아이이이ㅣ이",
+   "body": "",
+   "record": null
+  },
+  "1162381": {
+   "menuId": 253,
+   "written": "2026-12-11T15:46:33+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "5시? 려나 아마도??",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-11T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162381"
+   }
   }
  }
 }
