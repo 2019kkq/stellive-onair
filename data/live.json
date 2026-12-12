@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:35:03+09:00",
+ "updatedAt": "2026-12-12T22:59:34+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -17,9 +17,9 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "두근두근두근",
+   "title": "좀보섭에 최고의 도태 공주 강림",
    "start": "2026-12-12 20:03:33",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22719791/record/62833251/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
@@ -77,16 +77,17 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "괴도 랑이",
+   "title": "짬타이거",
    "start": "2026-12-12 20:02:13",
    "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22719733/record/62833185/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "인형뽑기 까자!!!!!!!!!!!!!",
-   "start": "2026-12-11 21:00:17",
-   "category": ""
+   "status": "live",
+   "title": "토요일 하나요?",
+   "start": "2026-12-12 22:00:30",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22722995/record/62837196/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
