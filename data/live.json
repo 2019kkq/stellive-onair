@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T00:04:25+09:00",
+ "updatedAt": "2026-12-13T01:13:37+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -54,11 +54,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22720967/record/62834782/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "하루만 서포팅",
    "start": "2026-12-12 20:05:22",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22719853/record/62833333/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
