@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T03:23:28+09:00",
+ "updatedAt": "2026-12-13T04:44:59+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,18 +8,16 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
    "start": "2026-12-12 20:25:44",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22720411/record/62834081/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "좀보섭에 최고의 도태 공주 강림",
    "start": "2026-12-12 20:03:33",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22719791/record/62833251/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -40,11 +38,10 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "벙커벙커벙커벙커벙커",
    "start": "2026-12-12 20:10:40",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22720027/record/62833556/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -71,11 +68,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "짬타이거",
    "start": "2026-12-12 20:02:13",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22719733/record/62833185/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
@@ -85,11 +81,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22722995/record/62837196/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "오늘 나 조금 나른할지도...?",
    "start": "2026-12-12 19:59:53",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22719450/record/62832867/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
