@@ -3608,6 +3608,62 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163164",
     "timeUnknown": true
    }
+  },
+  "1163265": {
+   "menuId": 251,
+   "written": "2026-12-12T17:53:16+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 9시에 와요! \n 오늘도 좀보이드의 세상으로... \n 좀 이따 봐요 쿠리미들!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-12T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163265"
+   }
+  },
+  "1163241": {
+   "menuId": 250,
+   "written": "2026-12-12T17:20:29+09:00",
+   "readable": true,
+   "subject": "투데이ㅣㅇ즈",
+   "body": "7시에 나나 신의상 공개가 잇뉸날!! \n 부끼는 끝나고 8시~9시에 오께요오 \n 벙커털어보까🫪 \n 먁먁먁",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "투데이ㅣㅇ즈 · 방송 예정",
+    "start": "2026-12-12T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163241"
+   }
+  },
+  "1163237": {
+   "menuId": 430,
+   "written": "2026-12-12T17:10:42+09:00",
+   "readable": true,
+   "subject": "어늘은용",
+   "body": "8시쯔음에 올 것 가타요!!!!!!!! \n 오늘두 잼께 놀쟈아아아아아아아으아아🧡",
+   "record": null
+  },
+  "1163226": {
+   "menuId": 431,
+   "written": "2026-12-12T16:51:38+09:00",
+   "readable": true,
+   "subject": "토요일 ! !",
+   "body": "어제 아침에 방종을 하고나서🥹 \n 오늘 요리부 + 일정이 끝나면 \n 늦은시간이라서 미리 공지드려요!! \n 이번주 여러 일정이 있었는데 \n 기다려줘서 고마어요 도리이..🦉🌸 \n 열심히 잘 끝내구! 밤 10시 방송으루 올께요 도리!! \n 이따 밤에 같이 인사해요!!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "토요일 ! ! · 방송 예정",
+    "start": "2026-12-12T22:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163226"
+   }
   }
  }
 }
