@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T01:13:37+09:00",
+ "updatedAt": "2026-12-13T02:26:41+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -47,11 +47,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22720027/record/62833556/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "음~ 트ㅔㅔㅔ이를 마셔",
    "start": "2026-12-12 20:46:39",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22720967/record/62834782/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
@@ -60,18 +59,16 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "등산 합방 (w. 강지, 이춘향)",
    "start": "2026-12-12 20:30:36",
-   "category": "피크",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22720552/record/62834251/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "2부 스텔 좀보 가부쟈아",
    "start": "2026-12-12 20:07:41",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22719943/record/62833444/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
