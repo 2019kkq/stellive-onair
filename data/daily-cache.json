@@ -3559,6 +3559,55 @@
    "subject": "오눌 방송 !!!",
    "body": "부마 !!! 어제 푹 쉬었나요 🐷🫧 \n 오늘 방송은 3:30 !!! \n 곧 봐욧 🩷",
    "record": null
+  },
+  "1163213": {
+   "menuId": 432,
+   "written": "2026-12-12T16:24:35+09:00",
+   "readable": true,
+   "subject": "오늘!!",
+   "body": "8시에 올께요오 \n 조금 이따가 만나요오😚💛💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-12T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163213"
+   }
+  },
+  "1163190": {
+   "menuId": 252,
+   "written": "2026-12-12T15:48:37+09:00",
+   "readable": true,
+   "subject": "오늘 무슨날이게",
+   "body": "오늘은 나나가 신의상 공개하는 날인걸 알고있겠지요 \n 7시에 공개합니다!!! \n 많이많이 기대해주면은 좋겠네용 \n 나 진짜 열심히... 준비해뗘. \n 좀이따보쟈요",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘 무슨날이게 · 방송 예정",
+    "start": "2026-12-12T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163190"
+   }
+  },
+  "1163164": {
+   "menuId": 134,
+   "written": "2026-12-12T15:24:46+09:00",
+   "readable": false,
+   "subject": "오늘 유니유니이 ~~",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 유니유니이 ~~ · 방송 예정",
+    "start": "2026-12-12T15:24:46+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163164",
+    "timeUnknown": true
+   }
   }
  }
 }

@@ -1,17 +1,19 @@
 {
- "updatedAt": "2026-12-12T14:57:06+09:00",
+ "updatedAt": "2026-12-12T16:28:21+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "머랭케이크가 넘 맛있던 유니유니",
-   "start": "2026-12-10 16:02:41",
-   "category": ""
+   "status": "live",
+   "title": "통나무 ,,,,, 갖고와 ,,,,,,,",
+   "start": "2026-12-12 16:02:09",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22714677/record/62823099/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "오류가 있던 항목을 수정했습니다. 다양한 확률을 수정했습니다. 편의성 업데이트를 진행했습니다.",
-   "start": "2026-12-11 17:15:01",
-   "category": ""
+   "status": "live",
+   "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
+   "start": "2026-12-12 15:32:52",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22714099/record/62820121/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -56,16 +58,18 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "여유생활(?) 즐기기 프로젝트 좀보이드, 근데 될까? 오늘 패치 됐는데",
-   "start": "2026-12-11 17:02:00",
-   "category": ""
+   "status": "live",
+   "title": "메이플스토리 윈터 쇼케이스 같이 보려고 왔어요!! [드롭스도 열어드려요!] - vip 사우나도 사용하고 같이 봐요",
+   "start": "2026-12-12 15:32:34",
+   "category": "메이플스토리",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22714095/record/62820094/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "스텔 좀보 서버 !!!",
-   "start": "2026-12-10 16:57:41",
-   "category": ""
+   "status": "live",
+   "title": "끝나지 않는 . . .",
+   "start": "2026-12-12 15:20:42",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22713937/record/62818817/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",

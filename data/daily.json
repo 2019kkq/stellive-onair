@@ -3,11 +3,39 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-12T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163213"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "오늘 무슨날이게 · 방송 예정",
+   "start": "2026-12-12T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163190"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 12일 방송 일정!",
    "start": "2026-12-12T15:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163150"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아야츠노 유니",
+   "title": "오늘 유니유니이 ~~ · 방송 예정",
+   "start": "2026-12-12T15:24:46+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163164",
+   "timeUnknown": true
   },
   {
    "kind": "schedule",
@@ -443,5 +471,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-12T14:57:06+09:00"
+ "updatedAt": "2026-12-12T16:28:21+09:00"
 }
