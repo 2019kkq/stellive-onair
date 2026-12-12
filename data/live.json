@@ -1,23 +1,26 @@
 {
- "updatedAt": "2026-12-12T19:23:40+09:00",
+ "updatedAt": "2026-12-12T20:33:41+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "통나무 ,,,,, 갖고와 ,,,,,,,",
-   "start": "2026-12-12 16:02:09",
-   "category": ""
+   "status": "live",
+   "title": "통나무 ,,,,, 다시 ,,,, 갖고와 ,,,,,,,",
+   "start": "2026-12-12 20:02:15",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22719735/record/62833187/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
+   "status": "live",
    "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
-   "start": "2026-12-12 15:32:52",
-   "category": ""
+   "start": "2026-12-12 20:25:44",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22720411/record/62834081/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "외도마상 짓자",
-   "start": "2026-12-10 20:00:19",
-   "category": ""
+   "status": "live",
+   "title": "두근두근두근",
+   "start": "2026-12-12 20:03:33",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22719791/record/62833251/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -38,10 +41,11 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "이것은 나의 죽음에 관한 이야기다...",
-   "start": "2026-12-11 17:59:45",
-   "category": ""
+   "status": "live",
+   "title": "벙커벙커벙커벙커벙커",
+   "start": "2026-12-12 20:10:40",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22720027/record/62833556/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -51,28 +55,31 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "아 졸려 [신의상 공개]",
-   "start": "2026-12-12 19:00:12",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22717747/record/62830566/thumbnail/image_480.jpg"
+   "title": "하루만 서포팅",
+   "start": "2026-12-12 20:05:22",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22719853/record/62833333/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "메이플스토리 윈터 쇼케이스 같이 보려고 왔어요!! [드롭스도 열어드려요!] - vip 사우나도 사용하고 같이 봐요",
-   "start": "2026-12-12 15:32:34",
-   "category": ""
+   "status": "live",
+   "title": "욘사 등장",
+   "start": "2026-12-12 20:30:36",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22720552/record/62834251/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "끝나지 않는 . . .",
-   "start": "2026-12-12 15:20:42",
-   "category": ""
+   "status": "live",
+   "title": "2부 스텔 좀보 가부쟈아",
+   "start": "2026-12-12 20:07:41",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22719943/record/62833444/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
+   "status": "live",
    "title": "괴도 랑이",
-   "start": "2026-12-11 16:54:12",
-   "category": ""
+   "start": "2026-12-12 20:02:13",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22719733/record/62833185/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -81,10 +88,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "개쫄보의 스텔 좀보이드 도전기",
-   "start": "2026-12-11 16:58:35",
-   "category": ""
+   "status": "live",
+   "title": "오늘 나 조금 나른할지도...?",
+   "start": "2026-12-12 19:59:53",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22719450/record/62832867/thumbnail/image_480.jpg"
   }
  }
 }

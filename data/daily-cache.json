@@ -3664,6 +3664,30 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163226"
    }
+  },
+  "1163392": {
+   "menuId": 149,
+   "written": "2026-12-12T20:02:37+09:00",
+   "readable": false,
+   "subject": "지금",
+   "body": "",
+   "record": null
+  },
+  "1163353": {
+   "menuId": 253,
+   "written": "2026-12-12T19:44:14+09:00",
+   "readable": true,
+   "subject": "좀잇다가",
+   "body": "9시에 합방하기로해서! \n 오늘 말구 다음에 메이플 직업선택과 동시에 듄켈 스토리 한번 봅시댜 ㅎㅎ \n 급하게 볼까도했는데 그런것보단 우리 잘 즐기는게 좋으니꺈 ㅎ흐 \n 그럼 8시 30분에 만나요! 밥이 방금와서 ㅎㅎ \n 좀따봐요옹💚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "좀잇다가 · 방송 예정",
+    "start": "2026-12-12T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163353"
+   }
   }
  }
 }
