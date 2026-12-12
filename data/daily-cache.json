@@ -3527,6 +3527,38 @@
    "subject": "2026. 12. 11.",
    "body": "",
    "record": null
+  },
+  "1163150": {
+   "menuId": 382,
+   "written": "2026-12-12T14:53:42+09:00",
+   "readable": true,
+   "subject": "12월 12일 방송 일정!",
+   "body": "오늘은 나나씨 신의상 공개날입니다! \n 중간에 잠시 자리를 비워주기 위해서 \n 3시 30분 쯤 잠깐 하고있다가 7시쯤 끄고 이후에 다시 올게요! \n 곧 봅시다아앙",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 12일 방송 일정!",
+    "start": "2026-12-12T15:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163150"
+   }
+  },
+  "1163149": {
+   "menuId": 253,
+   "written": "2026-12-12T14:49:35+09:00",
+   "readable": true,
+   "subject": "욘사 등장",
+   "body": "3시 30분에...!!",
+   "record": null
+  },
+  "1163132": {
+   "menuId": 429,
+   "written": "2026-12-12T14:17:42+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!",
+   "body": "부마 !!! 어제 푹 쉬었나요 🐷🫧 \n 오늘 방송은 3:30 !!! \n 곧 봐욧 🩷",
+   "record": null
   }
  }
 }
