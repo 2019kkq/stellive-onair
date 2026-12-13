@@ -3941,6 +3941,23 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164983"
    }
+  },
+  "1165450": {
+   "menuId": 252,
+   "written": "2026-12-14T03:30:36+09:00",
+   "readable": true,
+   "subject": "오늘 공지 미리쓰기",
+   "body": "튜데이 이즈 일 \n 나는 일을 한다. \n 고로 휴방한다. \n 오께이? \n 다들 월요일을 잘 이겨내고 화요일에 보자고요 \n 페토 빠이테이이이이이잉~!!!",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "휴방 · 오늘 공지 미리쓰기",
+    "start": "2026-12-14T03:30:36+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165450"
+   }
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T02:49:37+09:00",
+ "updatedAt": "2026-12-14T03:49:16+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -38,11 +38,10 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "롤체",
    "start": "2026-12-13 19:00:26",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22736452/record/62910105/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
