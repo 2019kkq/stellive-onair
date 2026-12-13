@@ -1,6 +1,15 @@
 {
  "records": [
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "월요일은 . . ! ! · 방송 예정",
+   "start": "2026-12-14T22:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165506"
+  },
+  {
    "kind": "notice",
    "official": false,
    "name": "하나코 나나",
@@ -167,15 +176,6 @@
    "start": "2026-12-12T21:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163353"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘!! · 방송 예정",
-   "start": "2026-12-12T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1163213"
   },
   {
    "kind": "notice",
@@ -528,5 +528,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-14T07:16:12+09:00"
+ "updatedAt": "2026-12-14T08:23:50+09:00"
 }
