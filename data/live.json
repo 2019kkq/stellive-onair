@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T23:38:49+09:00",
+ "updatedAt": "2026-12-14T00:45:28+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,11 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "아쉽고 또 아쉽군요...",
    "start": "2026-12-13 19:03:02",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22736607/record/62910298/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -41,9 +40,9 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "마지막 죽음에 관한 이야기다.. 12월 20일 만간부",
+   "title": "롤체",
    "start": "2026-12-13 19:00:26",
-   "category": "프로젝트 좀보이드",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22736452/record/62910105/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
@@ -63,36 +62,33 @@
    "status": "live",
    "title": "난 아포칼립스가 좋아, 제발 들어가게해줘, 제발 총쏘게 해줘, 제발 칼질하게 해줘",
    "start": "2026-12-13 21:26:15",
-   "category": "프로젝트 좀보이드",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22740710/record/62915437/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "스텔좀보 마지막날 !!!",
    "start": "2026-12-13 15:52:52",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22732849/record/62902323/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "스텔 좀보이드 마지막날!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 나는 가스불꺼랑.",
    "start": "2026-12-13 16:00:24",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22733033/record/62903028/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "히요리의 마지막 이야기",
+   "title": "뿌레디........",
    "start": "2026-12-13 19:59:49",
-   "category": "프로젝트 좀보이드",
+   "category": "프레디의 피자가게",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22738088/record/62912265/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "스텔 좀보이드의 마지막 날!!",
    "start": "2026-12-13 17:57:07",
-   "category": "프로젝트 좀보이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22734938/record/62908062/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
