@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T16:28:43+09:00",
+ "updatedAt": "2026-12-13T18:21:17+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -51,10 +51,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "하루만 서포팅",
-   "start": "2026-12-12 20:05:22",
-   "category": ""
+   "status": "live",
+   "title": "하고 싶은 게임이 너무 많아도 문제다",
+   "start": "2026-12-13 18:00:27",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22735085/record/62908242/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
@@ -64,16 +65,16 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세요",
+   "title": "8시에는 무조건 끝나는 나우로딩",
    "start": "2026-12-13 15:52:52",
-   "category": "저스트 채팅",
+   "category": "끝나지않는NowLoading",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22732849/record/62902323/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "랑이가 와찌",
+   "title": "멘사, 나사 저에게 스카우트 제의 하지 말아주세요. (멘보샤는 가능)",
    "start": "2026-12-13 16:00:24",
-   "category": "저스트 채팅",
+   "category": "퓨키 가디스 샷 트릭",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22733033/record/62903028/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -83,10 +84,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "오늘 나 조금 나른할지도...?",
-   "start": "2026-12-12 19:59:53",
-   "category": ""
+   "status": "live",
+   "title": "스텔 좀보이드의 마지막 날!!",
+   "start": "2026-12-13 17:57:07",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22734938/record/62908062/thumbnail/image_480.jpg"
   }
  }
 }

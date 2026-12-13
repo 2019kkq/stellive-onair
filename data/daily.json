@@ -3,6 +3,24 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-13T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164748"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "일요일 ! ! · 방송 예정",
+   "start": "2026-12-13T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164718"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 13일 방송 일정!",
    "start": "2026-12-13T19:00:00+09:00",
@@ -12,11 +30,29 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "텐코 시부키",
+   "title": "부키이이ㅣ이이ㅣ이 · 방송 예정",
+   "start": "2026-12-13T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164753"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "오늘은!! · 방송 예정",
    "start": "2026-12-13T18:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164662"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "오늘은 6시에~!!!",
+   "start": "2026-12-13T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164729"
   },
   {
    "kind": "schedule",
@@ -490,5 +526,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-13T16:28:43+09:00"
+ "updatedAt": "2026-12-13T18:21:17+09:00"
 }
