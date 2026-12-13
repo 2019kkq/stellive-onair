@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-13T19:51:28+09:00",
+ "updatedAt": "2026-12-13T20:57:29+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "유니 모닝  !!!! 리켑 ,,,, 보쟈 ,,, 아르냥아 ,,,,",
    "start": "2026-12-13 11:18:48",
-   "category": "끝나지않는NowLoading",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22729117/record/62868594/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
@@ -30,29 +29,31 @@
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
-   "title": "8시 커버곡 최초공개 많관뿌😎🌟 야라라ㅏ라ㅏ라",
+   "title": "멤버..아차차 좀비 줄빠따치러 왔습니다✨야라라라 커버 많관뿌",
    "start": "2026-12-13 19:31:43",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22737313/record/62911280/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "오늘은 여로가 나온 지 2주년이 된 날입니댜",
-   "start": "2026-12-11 17:51:57",
-   "category": ""
+   "status": "live",
+   "title": "냐ㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑㅑ",
+   "start": "2026-12-13 20:39:05",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22739398/record/62913892/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "휴 입 간질거려 죽을뻔했네 맞아요 콘서트 맞습니다",
+   "title": "마지막 죽음에 관한 이야기다.. 12월 20일 만간부",
    "start": "2026-12-13 19:00:26",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22736452/record/62910105/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "음~ 트ㅔㅔㅔ이를 마셔",
-   "start": "2026-12-12 20:46:39",
-   "category": ""
+   "status": "live",
+   "title": "우리는 살아남을거야",
+   "start": "2026-12-13 19:58:51",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22737988/record/62912150/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
@@ -69,9 +70,9 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "8시에는 무조건 끝나는 나우로딩",
+   "title": "스텔좀보 마지막날 !!!",
    "start": "2026-12-13 15:52:52",
-   "category": "끝나지않는NowLoading",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22732849/record/62902323/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
@@ -82,10 +83,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22733033/record/62903028/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "끝나지않는 나우로딩 . . . . . . . . .  . . . . .  . . . . . . . . .  . . . . .",
-   "start": "2026-12-12 22:00:30",
-   "category": ""
+   "status": "live",
+   "title": "부 활 !!!",
+   "start": "2026-12-13 19:59:49",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22738088/record/62912265/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",

@@ -3891,6 +3891,39 @@
    "subject": "시간병경!!",
    "body": "",
    "record": null
+  },
+  "1164924": {
+   "menuId": 149,
+   "written": "2026-12-13T20:32:41+09:00",
+   "readable": false,
+   "subject": "오늘은 아무래도",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "오늘은 아무래도 · 방송 예정",
+    "start": "2026-12-13T20:32:41+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164924",
+    "timeUnknown": true
+   }
+  },
+  "1164892": {
+   "menuId": 253,
+   "written": "2026-12-13T20:07:18+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "10시에 킵니댜!! 솔직히 더 빨리 갈수있으면 바로 킬게요오",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-13T22:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164892"
+   }
   }
  }
 }
