@@ -3866,6 +3866,31 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164718"
    }
+  },
+  "1164807": {
+   "menuId": 130,
+   "written": "2026-12-13T19:00:09+09:00",
+   "readable": true,
+   "subject": "STELLIVE : OUR LITTLE CHRISTMAS 공연 안내",
+   "body": "스텔라이브와 함께하는 우리들의 작은 크리스마스! \n OUR LITTLE CHRISTMAS \n 온라인 크리스마스 STREAMING! \n 파스텔 여러분을 위해 준비한 특별한 크리스마스 콘서트! \n 다가오는 12월 20일, 스텔라이브와 함께 따뜻한 크리스마스의 추억을 만들어 보세요. \n [공연 안내] \n - 일시 : 2026년 12월 20일 (일) 오후 7시 \n - 시청 채널 : 스텔라이브 공식 치지직 채널 \n https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058 \n - 관람 방법 : 온라인 무료 시청 \n 파스텔 여러분의 많은 관심과 기대 부탁드립니다!",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "STELLIVE : OUR LITTLE CHRISTMAS 공연 안내",
+    "start": "2026-12-13T19:00:09+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164807"
+   }
+  },
+  "1164790": {
+   "menuId": 151,
+   "written": "2026-12-13T18:32:12+09:00",
+   "readable": false,
+   "subject": "시간병경!!",
+   "body": "",
+   "record": null
   }
  }
 }

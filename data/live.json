@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T18:21:17+09:00",
+ "updatedAt": "2026-12-13T19:51:28+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -9,10 +9,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22729117/record/62868594/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "좀보이드가 질리는 방법 : 질릴 때 까지 한다.",
-   "start": "2026-12-12 20:25:44",
-   "category": ""
+   "status": "live",
+   "title": "아쉽고 또 아쉽군요...",
+   "start": "2026-12-13 19:03:02",
+   "category": "프로젝트 좀보이드",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22736607/record/62910298/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -21,16 +22,18 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "호앳",
-   "start": "2026-12-10 16:38:35",
-   "category": ""
+   "status": "live",
+   "title": "포도 밟아 밟는게임",
+   "start": "2026-12-13 18:51:53",
+   "category": "종합 게임",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22736086/record/62909661/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "좀비세상에서 제일 유용한건 골프채일까 빠따일까 칼일까 후라이팬일까",
-   "start": "2026-12-11 21:38:37",
-   "category": ""
+   "status": "live",
+   "title": "8시 커버곡 최초공개 많관뿌😎🌟 야라라ㅏ라ㅏ라",
+   "start": "2026-12-13 19:31:43",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22737313/record/62911280/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -39,10 +42,11 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "벙커벙커벙커벙커벙커",
-   "start": "2026-12-12 20:10:40",
-   "category": ""
+   "status": "live",
+   "title": "휴 입 간질거려 죽을뻔했네 맞아요 콘서트 맞습니다",
+   "start": "2026-12-13 19:00:26",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22736452/record/62910105/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -52,9 +56,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "하고 싶은 게임이 너무 많아도 문제다",
+   "title": "극악무도한 뭐시기",
    "start": "2026-12-13 18:00:27",
-   "category": "저스트 채팅",
+   "category": "마법소녀의 마녀재판",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22735085/record/62908242/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -87,7 +91,7 @@
    "status": "live",
    "title": "스텔 좀보이드의 마지막 날!!",
    "start": "2026-12-13 17:57:07",
-   "category": "저스트 채팅",
+   "category": "프로젝트 좀보이드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22734938/record/62908062/thumbnail/image_480.jpg"
   }
  }
