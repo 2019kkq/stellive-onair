@@ -4088,6 +4088,47 @@
     "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165676"
    }
+  },
+  "1165767": {
+   "menuId": 134,
+   "written": "2026-12-14T18:21:53+09:00",
+   "readable": false,
+   "subject": "오늘 유니유니 ~",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 유니유니 ~ · 방송 예정",
+    "start": "2026-12-14T18:21:53+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165767",
+    "timeUnknown": true
+   }
+  },
+  "1165751": {
+   "menuId": 251,
+   "written": "2026-12-14T17:57:03+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 9시에 와요! \n 첫끼를 먹어야해용 배고파잇 \n 밥 든든히 먹구 \n 좀 이따 봐요 쿠리미들!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-14T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165751"
+   }
+  },
+  "1165750": {
+   "menuId": 149,
+   "written": "2026-12-14T17:56:59+09:00",
+   "readable": false,
+   "subject": "0지",
+   "body": "",
+   "record": null
   }
  }
 }

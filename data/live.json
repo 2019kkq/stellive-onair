@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:15:38+09:00",
+ "updatedAt": "2026-12-14T19:33:02+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,16 +14,17 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "좀보섭에 최고의 도태 공주 강림",
-   "start": "2026-12-12 20:03:33",
-   "category": ""
+   "status": "live",
+   "title": "나조개부러져",
+   "start": "2026-12-14 19:27:42",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22753967/record/62933880/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "고양이 키우깅",
+   "title": "대량 살상이 포함되어 있습니다. 시청에 주의하시길 바랍니다.",
    "start": "2026-12-14 16:34:24",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22750604/record/62928508/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -34,16 +35,17 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "나 두더지한테 잡혀가고있다 뿡댕아",
+   "title": "7시 핑핑이 주최 합방 공포 마끼끼 (W.이뽀언니, 탬탬언니, 소연언니, 핑핑이)",
    "start": "2026-12-14 16:43:28",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22750696/record/62928655/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "롤체",
-   "start": "2026-12-13 19:00:26",
-   "category": ""
+   "status": "live",
+   "title": "30분컷할게요 아니 300분컷 아니 3000분컷",
+   "start": "2026-12-14 18:00:52",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22751854/record/62930585/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -71,11 +73,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22750031/record/62927696/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "오늘도 진득하게 취해보자",
    "start": "2026-12-14 15:00:34",
-   "category": "퓨키 가디스 샷 트릭",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22749514/record/62927029/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
