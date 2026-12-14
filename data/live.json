@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:57:18+09:00",
+ "updatedAt": "2026-12-14T17:15:38+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,11 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "실버 팰리스!",
    "start": "2026-12-14 11:55:07",
-   "category": "실버 팰리스",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22747438/record/62924539/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -21,10 +20,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "나와라ㅏㅏㅏㅏㅏㅏㅏㅏㅏ",
-   "start": "2026-12-13 18:51:53",
-   "category": ""
+   "status": "live",
+   "title": "고양이 키우깅",
+   "start": "2026-12-14 16:34:24",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22750604/record/62928508/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -33,10 +33,11 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "명조 공방 같이 보기 !",
-   "start": "2026-12-13 20:39:05",
-   "category": ""
+   "status": "live",
+   "title": "나 두더지한테 잡혀가고있다 뿡댕아",
+   "start": "2026-12-14 16:43:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22750696/record/62928655/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -63,16 +64,18 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "스텔좀보 마지막날 !!!",
-   "start": "2026-12-13 15:52:52",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세요",
+   "start": "2026-12-14 15:46:28",
+   "category": "퓨키 가디스 샷 트릭",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22750031/record/62927696/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "스텔 좀보이드 마지막날!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 나는 가스불꺼랑.",
-   "start": "2026-12-13 16:00:24",
-   "category": ""
+   "status": "live",
+   "title": "오늘도 진득하게 취해보자",
+   "start": "2026-12-14 15:00:34",
+   "category": "퓨키 가디스 샷 트릭",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22749514/record/62927029/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
