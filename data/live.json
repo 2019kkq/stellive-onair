@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-14T23:22:47+09:00",
+ "updatedAt": "2026-12-15T01:11:25+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "오호이야",
    "start": "2026-12-14 21:00:12",
-   "category": "저스트 채팅",
+   "category": "쿼드릴리언 캐럿츠",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22757297/record/62938637/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -15,11 +15,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "바람폈어?그럼죽어",
    "start": "2026-12-14 19:27:42",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22753967/record/62933880/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -36,23 +35,22 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "7시 핑핑이 주최 합방 공포 마끼끼 (W.이뽀언니, 탬탬언니, 소연언니, 핑핑이)",
+   "title": "실버팰리스 찍먹!",
    "start": "2026-12-14 16:43:28",
-   "category": "마인크래프트",
+   "category": "실버 팰리스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22750696/record/62928655/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
-   "title": "롤한판",
+   "status": "off",
+   "title": "롤체한판",
    "start": "2026-12-14 18:00:52",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22751854/record/62930585/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
    "title": "쿠리미 이가 터져 죽습니다",
    "start": "2026-12-14 20:58:57",
-   "category": "끝나지않는NowLoading",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22757192/record/62938510/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {

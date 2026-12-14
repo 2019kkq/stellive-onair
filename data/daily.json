@@ -216,16 +216,6 @@
    "timeUnknown": true
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "네네코 마시로",
-   "title": "오늘 방송",
-   "start": "2026-12-13T12:58:31+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164376",
-   "timeUnknown": true
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -526,5 +516,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-14T19:33:02+09:00"
+ "updatedAt": "2026-12-15T01:11:35+09:00"
 }
