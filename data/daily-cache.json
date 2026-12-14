@@ -4006,6 +4006,63 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165563"
    }
+  },
+  "1165633": {
+   "menuId": 429,
+   "written": "2026-12-14T14:57:23+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!",
+   "body": "4:00 에 만나요 !!! \n 😛🩷",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!",
+    "start": "2026-12-14T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165633"
+   }
+  },
+  "1165619": {
+   "menuId": 152,
+   "written": "2026-12-14T14:32:12+09:00",
+   "readable": false,
+   "subject": "하잇 따비입미댯",
+   "body": "",
+   "record": null
+  },
+  "1165613": {
+   "menuId": 253,
+   "written": "2026-12-14T14:12:19+09:00",
+   "readable": true,
+   "subject": "오늘 휴방!!",
+   "body": "안녀엉 치코오 \n 월요일 잘 보내구 았어요? \n 많이춥죠? \n 오늘은 리코가 휴방입니다아!! \n 쉬고 내일 메이플 듄케에엘~ 보고오 직업도 골라보고 합시다! \n 다끝나면 마르코프도 깔짝 함 해보려고해요! \n 내일 만나요오오!💚😆",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 휴방!!",
+    "start": "2026-12-14T14:12:19+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165613"
+   }
+  },
+  "1165611": {
+   "menuId": 430,
+   "written": "2026-12-14T14:03:54+09:00",
+   "readable": true,
+   "subject": "오늘은!!!",
+   "body": "3시에 오께요옹!!!!!! \n 호치 좀따바🐯🧡",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘은!!! · 방송 예정",
+    "start": "2026-12-14T15:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165611"
+   }
   }
  }
 }

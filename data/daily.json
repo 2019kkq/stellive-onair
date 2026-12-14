@@ -12,6 +12,34 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!",
+   "start": "2026-12-14T16:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165633"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘은!!! · 방송 예정",
+   "start": "2026-12-14T15:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165611"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 휴방!!",
+   "start": "2026-12-14T14:12:19+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165613"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 14일 방송 일정!",
    "start": "2026-12-14T13:00:00+09:00",
@@ -509,5 +537,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-14T13:06:41+09:00"
+ "updatedAt": "2026-12-14T14:57:19+09:00"
 }
