@@ -188,34 +188,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164729"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!",
-   "start": "2026-12-13T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164624"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘은요!!!!!!! · 방송 예정",
-   "start": "2026-12-13T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164616"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아카네 리제",
-   "title": "오누우ㅡㄴ는 · 방송 예정",
-   "start": "2026-12-13T15:04:59+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164630",
-   "timeUnknown": true
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -516,5 +488,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T01:11:35+09:00"
+ "updatedAt": "2026-12-15T04:06:23+09:00"
 }
