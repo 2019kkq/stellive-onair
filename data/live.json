@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-14T19:33:02+09:00",
+ "updatedAt": "2026-12-14T21:18:58+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "유니 모닝  !!!! 리켑 ,,,, 보쟈 ,,, 아르냥아 ,,,,",
-   "start": "2026-12-13 11:18:48",
-   "category": ""
+   "status": "live",
+   "title": "오호이야",
+   "start": "2026-12-14 21:00:12",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22757297/record/62938637/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -15,22 +16,22 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "나조개부러져",
+   "title": "바람폈어?그럼죽어",
    "start": "2026-12-14 19:27:42",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22753967/record/62933880/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "대량 살상이 포함되어 있습니다. 시청에 주의하시길 바랍니다.",
+   "title": "네잎클로버 찾기 ...................",
    "start": "2026-12-14 16:34:24",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22750604/record/62928508/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
-   "title": "멤버..아차차 좀비 줄빠따치러 왔습니다✨야라라라 커버 많관뿌",
-   "start": "2026-12-13 19:31:43",
+   "title": "짱귀여운 바텐더눈나랑 술게임하기",
+   "start": "2026-12-14 20:32:53",
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -48,10 +49,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22751854/record/62930585/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "우리는 살아남을거야",
-   "start": "2026-12-13 19:58:51",
-   "category": ""
+   "status": "live",
+   "title": "배가 터져 죽습니다",
+   "start": "2026-12-14 20:58:57",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22757192/record/62938510/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
