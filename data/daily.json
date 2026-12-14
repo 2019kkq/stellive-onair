@@ -152,24 +152,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164807"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "12월 13일 방송 일정!",
-   "start": "2026-12-13T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164637"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "부키이이ㅣ이이ㅣ이 · 방송 예정",
-   "start": "2026-12-13T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164753"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -470,5 +452,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T06:39:29+09:00"
+ "updatedAt": "2026-12-15T07:55:04+09:00"
 }

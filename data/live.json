@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-15T06:39:29+09:00",
+ "updatedAt": "2026-12-15T07:55:04+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "오호이야",
    "start": "2026-12-14 21:00:12",
-   "category": "쿼드릴리언 캐럿츠",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22757297/record/62938637/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
