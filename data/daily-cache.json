@@ -3990,6 +3990,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165552"
    }
+  },
+  "1165563": {
+   "menuId": 382,
+   "written": "2026-12-14T11:42:33+09:00",
+   "readable": true,
+   "subject": "흠흠...",
+   "body": "잔뜩 여유 부렸는데 시간이 너무 남아서 더 일찍 올게요...! \n 기다릴 시간이 없다!!! \n 근데 12시 오픈 아니었나요?! 왜 벌써 오픈했어!!!!!!!!!!!!!!!!!!!!!!!!!! \n 12시에 켭니다!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "흠흠... · 방송 예정",
+    "start": "2026-12-14T12:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165563"
+   }
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:19:49+09:00",
+ "updatedAt": "2026-12-14T13:06:33+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,11 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "아쉽고 또 아쉽군요...",
-   "start": "2026-12-13 19:03:02",
-   "category": ""
+   "status": "live",
+   "title": "실버 팰리스!",
+   "start": "2026-12-14 11:55:07",
+   "category": "실버 팰리스",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22747438/record/62924539/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
