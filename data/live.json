@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T01:11:25+09:00",
+ "updatedAt": "2026-12-15T02:49:42+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -27,18 +27,16 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
-   "title": "짱귀여운 바텐더눈나랑 술게임하기",
+   "status": "off",
+   "title": "간단자장가",
    "start": "2026-12-14 21:18:56",
-   "category": "퓨키 가디스 샷 트릭",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22757996/record/62939567/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "실버팰리스 찍먹!",
    "start": "2026-12-14 16:43:28",
-   "category": "실버 팰리스",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22750696/record/62928655/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -47,11 +45,10 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "쿠리미 이가 터져 죽습니다",
    "start": "2026-12-14 20:58:57",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22757192/record/62938510/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
