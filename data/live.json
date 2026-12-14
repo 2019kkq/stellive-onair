@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T21:18:58+09:00",
+ "updatedAt": "2026-12-14T23:22:47+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -18,21 +18,21 @@
    "status": "live",
    "title": "바람폈어?그럼죽어",
    "start": "2026-12-14 19:27:42",
-   "category": "종합 게임",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22753967/record/62933880/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
-   "title": "네잎클로버 찾기 ...................",
+   "status": "off",
+   "title": "야",
    "start": "2026-12-14 16:34:24",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22750604/record/62928508/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
+   "status": "live",
    "title": "짱귀여운 바텐더눈나랑 술게임하기",
-   "start": "2026-12-14 20:32:53",
-   "category": ""
+   "start": "2026-12-14 21:18:56",
+   "category": "퓨키 가디스 샷 트릭",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22757996/record/62939567/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -43,16 +43,16 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "30분컷할게요 아니 300분컷 아니 3000분컷",
+   "title": "롤한판",
    "start": "2026-12-14 18:00:52",
-   "category": "끝나지않는NowLoading",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22751854/record/62930585/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
-   "title": "배가 터져 죽습니다",
+   "title": "쿠리미 이가 터져 죽습니다",
    "start": "2026-12-14 20:58:57",
-   "category": "저스트 채팅",
+   "category": "끝나지않는NowLoading",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22757192/record/62938510/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
@@ -68,11 +68,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "안냥하세요",
    "start": "2026-12-14 15:46:28",
-   "category": "퓨키 가디스 샷 트릭",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22750031/record/62927696/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
