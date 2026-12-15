@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:51:39+09:00",
+ "updatedAt": "2026-12-15T17:54:31+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,11 +20,10 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "신작 로딩게임",
    "start": "2026-12-15 14:14:55",
-   "category": "끝나지않는NowLoading",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22766818/record/62953941/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -51,16 +50,17 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "극악무도한 뭐시기",
-   "start": "2026-12-13 18:00:27",
-   "category": ""
+   "status": "live",
+   "title": "7시 합방 전까지",
+   "start": "2026-12-15 16:00:52",
+   "category": "오버워치",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22768087/record/62956255/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "환생용사님 만들게요",
+   "title": "듄켈 스토리 감상하기, 참고로 리코는 듄켈 진짜 드릅게 안좋아함.. 안좋은 추억이 있음",
    "start": "2026-12-15 15:00:01",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22767312/record/62954573/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
@@ -82,10 +82,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "스텔 좀보이드의 마지막 날!!",
-   "start": "2026-12-13 17:57:07",
-   "category": ""
+   "status": "live",
+   "title": "끝나지 않는 로딩 죽어보쟈",
+   "start": "2026-12-15 17:03:07",
+   "category": "끝나지않는NowLoading",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22768906/record/62957441/thumbnail/image_480.jpg"
   }
  }
 }

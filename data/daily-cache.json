@@ -4210,6 +4210,38 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166396"
    }
+  },
+  "1166462": {
+   "menuId": 251,
+   "written": "2026-12-15T16:57:34+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 7시쯤 옵니다!! \n 오늘은 브뤼튀쉬 잉글리쉬 \n 배우는 날이에요! \n 열심히 배워볼게용~ \n 린은 열씨미 회의중이랍니다 ㅎ.ㅎ \n 화이탱하고 올게요! \n 좀 이따 봐요 쿠리미들!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-15T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166462"
+   }
+  },
+  "1166428": {
+   "menuId": 432,
+   "written": "2026-12-15T15:57:07+09:00",
+   "readable": true,
+   "subject": "오늘!!",
+   "body": "5시에 올께요오 \n 조금 이따 봐요 단추추!!😚💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-15T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166428"
+   }
   }
  }
 }
