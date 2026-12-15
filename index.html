@@ -1170,7 +1170,8 @@ html[data-mode="dark"] .schedBlock > .subhead { background: #1b1729d9; border-co
      시작 뒤(19:00)에는 '지금 콘서트 중', 끝나면(22:00) 조용히 사라진다.
    · 색은 사이트의 연보라·아이보리 파스텔을 그대로 쓰고, 겨울 느낌은 얇은
      눈꽃·트리 선화와 은은한 빛 번짐으로만 더한다(빨강·초록 원색 없음).
-   · 초 숫자는 tabular-nums 로 폭을 고정해 1초마다 흔들리지 않게 한다.
+   · 남은 시간은 21:56:03 처럼 시·분·초를 한 줄로 잇고, tabular-nums 로 폭을
+     고정해 1초마다 흔들리지 않게 한다.
    ========================================================================== */
 .dday {
   position: relative; isolation: isolate; overflow: hidden;
@@ -1254,17 +1255,13 @@ html[data-mode="dark"] .schedBlock > .subhead { background: #1b1729d9; border-co
 .dday.isLive .ddayClock { display: none; }
 @keyframes ddayPulse { 0%, 100% { opacity: 1; } 50% { opacity: .4; } }
 
-/* 20-4. 남은 시간 — 숫자 칸 세 개(시·분·초). 폭이 변하지 않게 tabular-nums */
-.ddayClock { display: flex; align-items: stretch; gap: .3rem; flex: 0 0 auto; }
-.ddayUnit {
-  display: flex; flex-direction: column; align-items: center; gap: .02rem;
-  min-width: 2.5rem; padding: .24rem .22rem .18rem;
-  border: 1px solid #e3d8f5; border-radius: .62rem;
-  background: linear-gradient(#ffffff, #f8f2ff);
-  box-shadow: 0 .32rem .75rem -.58rem #5b3f8f8c, inset 0 1px 0 #fff;
+/* 20-4. 남은 시간 — 시:분:초를 한 줄로 이어 쓴 형태(21:56:03).
+   폭이 변하지 않게 tabular-nums, 칸이 없어도 1초마다 자리가 흔들리지 않는다. */
+.ddayClock {
+  flex: 0 0 auto; display: inline-block; white-space: nowrap;
+  font-size: 1.125rem; font-weight: 800; line-height: 1.3; letter-spacing: .01em;
+  color: #452a75; font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1;
 }
-.ddayUnit b { font-size: 1.0625rem; font-weight: 800; line-height: 1.2; letter-spacing: .015em; color: #452a75; font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
-.ddayUnit i { font-style: normal; font-size: .8125rem; font-weight: 650; line-height: 1.25; color: #6f6488; letter-spacing: .02em; }
 
 /* 오른쪽 묶음 — D-4· 남은 시간·'치지직에서 보기'. 넓은 화면에서는 셋을
    띠의 오른쪽 끝에 나란히, 좁은 화면에서는 아래 한 줄로 모조리 내린다. */
@@ -1296,14 +1293,12 @@ html[data-mode="dark"] .ddayKicker::before { background: linear-gradient(90deg, 
 html[data-mode="dark"] .ddayTitle { color: #f2eefb; }
 html[data-mode="dark"] .ddaySub { color: #b6adc9; }
 html[data-mode="dark"] .ddaySub b { color: #dcccff; }
-html[data-mode="dark"] .ddayUnit { border-color: #463c67; background: linear-gradient(#302847, #271f3c); box-shadow: 0 .32rem .75rem -.58rem #000000a6, inset 0 1px 0 #ffffff1a; }
-html[data-mode="dark"] .ddayUnit b { color: #eadeff; }
-html[data-mode="dark"] .ddayUnit i { color: #a89ec0; }
+html[data-mode="dark"] .ddayClock { color: #eadeff; }
 html[data-mode="dark"] .ddayGo { color: #cbb6ff; border-bottom-color: #5f4d8d; }
 html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, #5c3aa4); box-shadow: 0 .45rem 1rem -.65rem #000000b8, inset 0 1px 0 #ffffff2b; }
 
 /* 20-7. 폭이 좁아지면 두 줄로 — 위에 트리·글씨, 아래에 D-4·남은 시간·'보기'.
-   제목이 두 줄로 꺾여도 안내 줄과 초 칸이 한 줄씩만 차지해 띠가 길어지지 않는다. */
+   제목이 두 줄로 꺾여도 안내 줄과 남은 시간이 한 줄씩만 차지해 띠가 길어지지 않는다. */
 @container screen-layout (max-width: 850px) {
   .dday {
     display: grid; grid-template-columns: auto minmax(0, 1fr);
@@ -1323,8 +1318,7 @@ html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, 
   .ddayKicker { display: none; }
   .ddayTitle { font-size: .9375rem; letter-spacing: -.01em; }
   .ddaySub { font-size: .8125rem; }
-  .ddayUnit { min-width: 2.25rem; padding: .2rem .18rem .14rem; }
-  .ddayUnit b { font-size: 1rem; }
+  .ddayClock { font-size: 1rem; }
   .ddayArt { width: 2.2rem; height: 2.2rem; }
   .ddayArt svg { width: 1.4rem; height: 1.4rem; }
   .ddayPill { padding: .28rem .62rem; }
@@ -1334,7 +1328,7 @@ html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, 
 @container screen-layout (max-width: 359px) {
   .dday { padding: .6rem .65rem; column-gap: .5rem; }
   .ddayGoMore { display: none; }
-  .ddayUnit { min-width: 2.05rem; }
+  .ddayClock { font-size: .9375rem; letter-spacing: 0; }
   .ddayFoot { gap: .4rem; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1362,7 +1356,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true"><span class="ddayUnit"><b id="ddayH">00</b><i>시간</i></span><span class="ddayUnit"><b id="ddayM">00</b><i>분</i></span><span class="ddayUnit"><b id="ddayS">00</b><i>초</i></span></span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true">00:00:00</span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -2237,7 +2231,7 @@ async function loadDaily(force=false){
 function clock(){
  $('clock').textContent=fmt(Date.now(),{month:'long',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit'})+' KST';
 }
-/* 크리스마스 콘서트 D-day — 시작 전에는 남은 시간을 초까지(D-4 + 시·분·초 칸),
+/* 크리스마스 콘서트 D-day — 시작 전에는 남은 시간을 초까지(D-4 + 시:분:초 한 줄),
    시작 뒤(19:00)에는 '지금 콘서트 중', 끝나면(22:00) 조용히 사라진다.
    22:00을 넘긴 뒤에 페이지를 열어도 띠는 나타나지 않는다. */
 const CONCERT={start:+new Date('2026-12-20T19:00:00+09:00'),end:+new Date('2026-12-20T22:00:00+09:00')};
@@ -2254,9 +2248,8 @@ function ddayTick(){
  const left=Math.max(0,CONCERT.start-now),d=Math.floor(left/86400000),h=Math.floor(left%86400000/3600000),m=Math.floor(left%3600000/60000),s=Math.floor(left%60000/1000);
  const label=d>0?'D-'+d:'D-DAY';
  if(state.textContent!==label)state.textContent=label;
- const pad=v=>String(v).padStart(2,'0');
- const set=(id,v)=>{const n=$(id);if(n&&n.textContent!==v)n.textContent=v};
- set('ddayH',pad(h));set('ddayM',pad(m));set('ddayS',pad(s));
+ const pad=v=>String(v).padStart(2,'0'),clock=el.querySelector('.ddayClock'),text=pad(h)+':'+pad(m)+':'+pad(s);
+ if(clock&&clock.textContent!==text)clock.textContent=text;
 }
 ddayTick();setInterval(ddayTick,1000);
 /* 자동 새로고침 — 탭이 보일 때만. 방송 상태는 1분 경계마다, 공지·다시보기는 3분 간격(각 로더가 스스로 간격을 지킨다). */
