@@ -142,7 +142,7 @@ html[data-view="desktop"] .view-shell { min-width: 64rem; }
   .barTools { gap: .3rem .7rem; }
   .view-picker { gap: .3rem; }
 }
-@container screen-layout (max-width: 1260px) and (min-width: 690.02px) {
+@container screen-layout (max-width: 1100px) and (min-width: 690.02px) {
   .bar { height: auto; min-height: 73px; flex-wrap: wrap; align-items: center; padding: .45rem 0 0; row-gap: .3rem; }
   .barTools { order: 4; width: 100%; padding-bottom: .5rem; }
   .bar nav { height: auto; }
@@ -947,8 +947,8 @@ html[data-mode="dark"] .record .cardlink:focus-visible { text-decoration-color: 
   .view-picker:last-of-type::before { content: "배경"; }
   .view-picker select { flex: 1 1 auto; width: auto; min-width: 0; min-height: 2.5rem; padding: .15rem .3rem; font-size: .8125rem; border-radius: .55rem; }
   .modeToggle { flex: 0 0 auto; min-height: 2.5rem; padding: .3rem .5rem; font-size: .8125rem; }
-  /* 탭: 다섯 칸을 화면 폭에 맞춰 나누고, 한 손으로 누를 수 있게 높이 44px */
-  .bar nav { order: 3; width: 100%; height: auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+  /* 탭: 네 칸을 화면 폭에 맞춰 나누고, 한 손으로 누를 수 있게 높이 44px */
+  .bar nav { order: 3; width: 100%; height: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
   .bar nav button { min-height: 2.75rem; padding: 0; font-size: .875rem; white-space: nowrap; }
 
   /* 17-2. 첫 화면 배너 — 그림은 그대로 두고 글씨·여백만 압축 */
@@ -1164,167 +1164,183 @@ html[data-mode="dark"] .schedBlock > .subhead { background: #1b1729d9; border-co
 /* 19-9. 13px 아래로 남아 있던 작은 이름표 */
 .offBadge { font-size: .75rem; }
 
-/* 20. 크리스마스 콘서트 D-day + 요일·시간대 히트맵 -----------------------------
-   D-day 는 머리글 바로 아래 한 줄, 히트맵은 다섯 번째 탭이다. 색은 사이트의
-   연보라 파스텔을 그대로 쓰고, 진한 칸에서도 글씨가 4.5:1 위로 읽히게 맞췄다. */
-
-/* 20-1. D-day 띠 ------------------------------------------------------------ */
+/* ==========================================================================
+   20. 크리스마스 콘서트 D-day 띠 (2026-12-20 19:00 OUR LITTLE CHRISTMAS)
+   · 머리글 바로 아래 한 줄. 시작 전에는 남은 시간을 초까지(D-4 + 시·분·초),
+     시작 뒤(19:00)에는 '지금 콘서트 중', 끝나면(22:00) 조용히 사라진다.
+   · 색은 사이트의 연보라·아이보리 파스텔을 그대로 쓰고, 겨울 느낌은 얇은
+     눈꽃·트리 선화와 은은한 빛 번짐으로만 더한다(빨강·초록 원색 없음).
+   · 초 숫자는 tabular-nums 로 폭을 고정해 1초마다 흔들리지 않게 한다.
+   ========================================================================== */
 .dday {
-  display: flex; align-items: center; gap: .8rem;
-  margin: 1.05rem 0 0; padding: .65rem .95rem;
-  border: 1px solid #e6dff3; border-radius: .95rem;
-  background: linear-gradient(100deg, #fbf8ff, #f2ebfd 58%, #fdf6f1);
-  box-shadow: 0 .65rem 1.5rem -1.15rem #2b2050a8;
-  min-height: 3.2rem; color: var(--ink-2);
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: center; gap: 1rem;
+  margin: 1.1rem 0 0; padding: .8rem 1.05rem;
+  border: 1px solid #e8e0f4; border-radius: 1.15rem; color: #2a2340;
+  background: radial-gradient(128% 170% at 0% 0%, #ffffff 0%, #fbf7ff 36%, #f5edfd 64%, #fdf6f0 100%);
+  box-shadow: 0 .85rem 1.9rem -1.4rem #3b2a66a8, inset 0 1px 0 #ffffff;
+  transition: transform .18s ease, box-shadow .18s ease;
 }
 .dday[hidden] { display: none; }
-.dday:hover { background: linear-gradient(100deg, #f9f5ff, #ede2fc 58%, #fdf2eb); }
-.ddayMark { flex: 0 0 auto; font-size: 1.1rem; line-height: 1; color: #8b6cc6; }
-.ddayText { display: flex; flex-direction: column; gap: .05rem; min-width: 0; flex: 1 1 auto; }
-.ddayText b {
-  font-size: .9375rem; font-weight: 750; letter-spacing: -.012em; color: var(--ink);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+/* 얇은 그라데이션 테두리 — 흰빛에서 연보라, 살구빛으로 흐르는 한 겹 */
+.dday::before {
+  content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; padding: 1px;
+  pointer-events: none;
+  background: linear-gradient(135deg, #ffffffd9 0%, #e2d3fb 32%, #f8e5d6 66%, #ffffff96 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
 }
-.ddayText small {
-  font-size: .8125rem; color: var(--ink-4);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+/* 위쪽 흰 빛과 왼쪽 아래 연보라 번짐 — 유리에 서리가 앉은 느낌, 오른쪽 빈자리엔
+   아주 작은 눈송이 점 몇 알. */
+.dday::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background:
+    radial-gradient(circle at 60% 26%, #fff 0 1.6px, transparent 2.4px),
+    radial-gradient(circle at 66% 68%, #e4d5fb 0 2.1px, transparent 3px),
+    radial-gradient(circle at 72% 34%, #fff 0 1.3px, transparent 2px),
+    radial-gradient(circle at 78% 76%, #e9dcfd 0 1.8px, transparent 2.6px),
+    radial-gradient(circle at 83% 22%, #fff 0 1.2px, transparent 1.9px),
+    radial-gradient(circle at 87% 62%, #e4d5fb 0 1.7px, transparent 2.5px),
+    radial-gradient(42% 130% at 92% -30%, #ffffffd9, transparent 72%),
+    radial-gradient(34% 120% at 6% 130%, #ece0ffc9, transparent 74%);
 }
-.ddayTime { display: flex; flex-direction: column; align-items: flex-end; gap: .1rem; flex: 0 0 auto; }
-.ddayState {
-  font-size: .8125rem; font-weight: 750; letter-spacing: .01em;
-  color: #53377f; background: #ece2fd; border: 1px solid #ddcdf8;
-  border-radius: .5rem; padding: .05rem .45rem;
-}
-.ddayClock {
-  font-size: 1.0625rem; font-weight: 750; font-variant-numeric: tabular-nums;
-  color: #4d327f; letter-spacing: .01em; white-space: nowrap;
-}
-.ddayGo {
-  flex: 0 0 auto; font-size: .8125rem; font-weight: 700; color: #5f4299;
-  border-bottom: 1px solid #c3aee9; padding-bottom: .05rem; white-space: nowrap;
-}
-.dday.isLive .ddayState { color: #fff; background: #6f4bb0; border-color: #6f4bb0; }
-html[data-mode="dark"] .dday {
-  background: linear-gradient(100deg, #1e1830, #241d3a 58%, #2a2038);
-  border-color: #3a3352; box-shadow: 0 .65rem 1.5rem -1.15rem #000000a8;
-}
-html[data-mode="dark"] .dday:hover { background: linear-gradient(100deg, #221b36, #2a2043 58%, #2e2339); }
-html[data-mode="dark"] .ddayMark { color: #a68ce0; }
-html[data-mode="dark"] .ddayText b { color: #ece8f6; }
-html[data-mode="dark"] .ddayText small { color: #a79eba; }
-html[data-mode="dark"] .ddayState { background: #332a52; border-color: #4b3f74; color: #dccdff; }
-html[data-mode="dark"] .ddayClock { color: #d6c6fb; }
-html[data-mode="dark"] .ddayGo { color: #c6b2f1; border-bottom-color: #5b4a86; }
-html[data-mode="dark"] .dday.isLive .ddayState { background: #6f4bb0; border-color: #8265c9; color: #fff; }
-@container screen-layout (max-width: 690px) {
-  .dday { gap: .6rem; padding: .55rem .7rem; min-height: 0; border-radius: .85rem; margin-top: .8rem; }
-  .ddayMark { display: none; }
-  .ddayText b { font-size: .875rem; }
-  .ddayClock { font-size: 1rem; }
-  .ddayGo { display: none; }
-}
+.dday:hover { transform: translateY(-1px); box-shadow: 0 1.1rem 2.2rem -1.4rem #3b2a66b8, inset 0 1px 0 #ffffff; }
+.dday:active { transform: none; }
 
-/* 20-2. 히트맵 탭 --------------------------------------------------------- */
-.hmPanel { padding: 1rem 1rem 1.1rem; margin-bottom: 1rem; }
-.hmPanelHead { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; margin-bottom: .2rem; }
-.hmPanelHead h2 { margin: 0; font-size: 1.125rem; letter-spacing: -.02em; }
-.hmPanelHead span { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; }
-.hmLead { margin: .3rem 0 .8rem; font-size: .8125rem; line-height: 1.55; color: var(--ink-3); }
-.hmLead b { font-weight: 750; color: var(--ink-2); }
-.hmGrid {
-  display: grid;
-  grid-template-columns: minmax(3.1rem, auto) repeat(7, minmax(0, 1fr));
-  gap: .22rem; align-items: center;
+/* 20-1. 왼쪽 트리 그림 — 얇은 선화에 금빛 별 하나 */
+.ddayArt {
+  flex: 0 0 auto; display: grid; place-items: center;
+  width: 3rem; height: 3rem; border-radius: 999px;
+  border: 1px solid #e7dafb;
+  background: radial-gradient(circle at 50% 32%, #ffffff, #f4ebfd 62%, #e9dbfb);
+  box-shadow: 0 .45rem 1.1rem -.65rem #6b4ba9a8, inset 0 1px 0 #fff;
 }
-.hmHeadCell { font-size: .8125rem; font-weight: 650; color: var(--ink-4); text-align: center; }
-.hmHeadName { text-align: left; font-weight: 700; }
-.hmName {
-  font: inherit; font-size: .8125rem; font-weight: 700; color: var(--ink-2);
-  background: none; border: 0; border-radius: .4rem; padding: .18rem .25rem;
-  min-height: 2.05rem; text-align: left;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+.ddayArt svg { display: block; width: 1.95rem; height: 1.95rem; }
+.ddayTree { stroke: #8264bd; stroke-width: 1.55; stroke-linejoin: round; stroke-linecap: round; fill: none; }
+.ddayStar { fill: #d9ab5c; }
+.ddayFlake { stroke: #bda6e6; stroke-width: 1.3; stroke-linecap: round; fill: none; }
+
+/* 20-2. 가운데 글씨 — 카테고리 한 줄 · 제목 · 날짜 안내 */
+.ddayBody { display: flex; flex-direction: column; gap: .1rem; flex: 1 1 auto; min-width: 0; }
+.ddayKicker {
+  display: flex; align-items: center; gap: .45rem;
+  font-size: .8125rem; font-weight: 750; letter-spacing: .085em; color: #6f4d9c;
+  line-height: 1.45; word-break: keep-all;
 }
-.hmName:hover { background: var(--chip); }
-.hmName.on { background: #ece2fd; color: #43276f; box-shadow: inset 0 0 0 1px #d9c8f6; }
-.hmName .hmFull { display: none; }
-.hmSlotLabel {
-  font-size: .8125rem; font-weight: 650; color: var(--ink-4);
-  font-variant-numeric: tabular-nums; white-space: nowrap;
+.ddayKicker::before { content: ""; flex: 0 0 auto; width: .95rem; height: 1px; background: linear-gradient(90deg, #c8b1ee, #e6d8f8); }
+.ddayTitle {
+  font-size: 1.125rem; font-weight: 800; line-height: 1.34; letter-spacing: -.014em;
+  color: #2a2340; word-break: keep-all; overflow-wrap: break-word;
 }
-.hmCell {
-  display: flex; align-items: center; justify-content: center;
-  width: 100%; min-height: 2.05rem; padding: 0;
-  border: 1px solid transparent; border-radius: .45rem;
-  background: #f4f0fa; color: #6a5a86;
-  font: inherit; font-size: .8125rem; font-weight: 700; font-variant-numeric: tabular-nums;
-  line-height: 1;
+.ddaySub {
+  font-size: .8125rem; line-height: 1.5; color: #5f5578; font-weight: 550;
+  word-break: keep-all; overflow-wrap: break-word;
 }
-.hmCell.lv0 { background: transparent; border: 1px dashed #e2daee; color: #b3a9c6; }
-.hmCell.lv1 { background: #f4eefc; color: #6d5a8c; }
-.hmCell.lv2 { background: #e6d8fa; color: #5f4a86; }
-.hmCell.lv3 { background: #cfb6f1; color: #4a3470; }
-.hmCell.lv4 { background: #b492e2; color: #2c1d47; }
-.hmCell.lv5 { background: #7f57c4; color: #fff; }
-.hmCell:hover { outline: 2px solid #b79ae4; outline-offset: 1px; }
-.hmCell.sel { outline: 2px solid #5f3fa6; outline-offset: 1px; }
-html[data-mode="dark"] .hmName { color: #d8d1e8; }
-html[data-mode="dark"] .hmName:hover { background: #2a2440; }
-html[data-mode="dark"] .hmName.on { background: #3a2f5e; color: #e6dbff; box-shadow: inset 0 0 0 1px #59488a; }
-html[data-mode="dark"] .hmCell { background: #241f36; color: #c2b8d8; }
-html[data-mode="dark"] .hmCell.lv0 { background: transparent; border-color: #332c4a; color: #857b9c; }
-html[data-mode="dark"] .hmCell.lv1 { background: #2a2440; color: #c6bbdd; }
-html[data-mode="dark"] .hmCell.lv2 { background: #3a2f5c; color: #d5caea; }
-html[data-mode="dark"] .hmCell.lv3 { background: #4b3a72; color: #e7dcfa; }
-html[data-mode="dark"] .hmCell.lv4 { background: #5f468e; color: #f4efff; }
-html[data-mode="dark"] .hmCell.lv5 { background: #7a5cba; color: #fff; }
-html[data-mode="dark"] .hmCell:hover { outline-color: #7d64b5; }
-html[data-mode="dark"] .hmCell.sel { outline-color: #b79ae4; }
-.hmLegend { display: flex; align-items: center; gap: .28rem; margin-top: .7rem; font-size: .8125rem; color: var(--ink-4); }
-.hmLegend .hmCell { width: 1.15rem; min-height: .85rem; border-radius: .22rem; flex: 0 0 auto; }
-.hmDetail {
-  margin-top: .8rem; padding: .75rem .85rem;
-  border: 1px solid #e5dff2; border-radius: .85rem; background: #fbf9ff;
+.ddaySub b { font-weight: 750; color: #4b3a78; font-variant-numeric: tabular-nums; }
+
+/* 20-3. D-4 필 — 지금 콘서트 중일 때는 살짝 더 진하게, 앞에 작은 불빛 하나 */
+.ddayPill {
+  flex: 0 0 auto; display: inline-flex; align-items: center;
+  padding: .32rem .72rem; border-radius: 999px;
+  background: linear-gradient(135deg, #7d5bc9, #5f3da8); color: #fff;
+  box-shadow: 0 .45rem 1rem -.65rem #4b2d85b3, inset 0 1px 0 #ffffff3d;
 }
-html[data-mode="dark"] .hmDetail { background: #221c34; border-color: #382f52; }
-.hmDetailHead { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
-.hmDetailHead b { font-size: .9375rem; letter-spacing: -.012em; }
-.hmDetailHead span { font-size: .8125rem; color: var(--ink-4); font-variant-numeric: tabular-nums; }
-.hmDetailHead .hmClose { margin-left: auto; font-size: .8125rem; }
-.hmList { display: grid; gap: .05rem; margin-top: .45rem; }
-.hmItem {
-  display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: .6rem; align-items: baseline;
-  padding: .45rem .1rem; border-top: 1px solid #efecf7;
-  font-size: .875rem; color: var(--ink-2);
+.ddayState { display: inline-flex; align-items: center; gap: .38rem; font-size: .875rem; font-weight: 800; letter-spacing: .03em; font-variant-numeric: tabular-nums; line-height: 1.3; }
+.ddayState::before { content: ""; flex: 0 0 auto; width: .42rem; height: .42rem; border-radius: 999px; background: #e6d8ff; box-shadow: 0 0 0 .11rem #ffffff2e; }
+.dday.isLive .ddayPill { background: linear-gradient(135deg, #8a5fd0, #633bad); }
+.dday.isLive .ddayState::before { background: #ffe0ec; animation: ddayPulse 1.9s ease-in-out infinite; }
+.dday.isLive .ddayClock { display: none; }
+@keyframes ddayPulse { 0%, 100% { opacity: 1; } 50% { opacity: .4; } }
+
+/* 20-4. 남은 시간 — 숫자 칸 세 개(시·분·초). 폭이 변하지 않게 tabular-nums */
+.ddayClock { display: flex; align-items: stretch; gap: .3rem; flex: 0 0 auto; }
+.ddayUnit {
+  display: flex; flex-direction: column; align-items: center; gap: .02rem;
+  min-width: 2.5rem; padding: .24rem .22rem .18rem;
+  border: 1px solid #e3d8f5; border-radius: .62rem;
+  background: linear-gradient(#ffffff, #f8f2ff);
+  box-shadow: 0 .32rem .75rem -.58rem #5b3f8f8c, inset 0 1px 0 #fff;
 }
-.hmItem:first-child { border-top: 0; }
-.hmItem b { font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.hmItem:hover b { color: #5f3fa6; }
-html[data-mode="dark"] .hmItem { border-top-color: #302a45; }
-html[data-mode="dark"] .hmItem:hover b { color: #cbb6ff; }
-.hmWhen, .hmLen { font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.hmWhen { color: var(--ink-4); }
-.hmLen { color: var(--ink-3); }
-.hmMore { margin: .5rem 0 0; font-size: .8125rem; color: var(--ink-4); }
-@container screen-layout (min-width: 560px) {
-  .hmName .hmShort { display: none; }
-  .hmName .hmFull { display: inline; }
-  .hmCell { min-height: 2.35rem; }
+.ddayUnit b { font-size: 1.0625rem; font-weight: 800; line-height: 1.2; letter-spacing: .015em; color: #452a75; font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.ddayUnit i { font-style: normal; font-size: .8125rem; font-weight: 650; line-height: 1.25; color: #6f6488; letter-spacing: .02em; }
+
+/* 오른쪽 묶음 — D-4· 남은 시간·'치지직에서 보기'. 넓은 화면에서는 셋을
+   띠의 오른쪽 끝에 나란히, 좁은 화면에서는 아래 한 줄로 모조리 내린다. */
+.ddayFoot { display: contents; }
+
+/* 20-5. 오른쪽 '치지직에서 보기' */
+.ddayGo { flex: 0 0 auto; display: inline-flex; align-items: center; gap: .22rem; font-size: .8125rem; font-weight: 750; color: #5b3f97; white-space: nowrap; border-bottom: 1px solid #cdb8f0; padding-bottom: .06rem; }
+.ddayGo span { font-size: .8125rem; line-height: 1; }
+
+/* 20-6. 다크 — 밤하늘 톤. 대비는 라이트와 같게 4.5:1 위로 */
+html[data-mode="dark"] .dday {
+  border-color: #3a3352; color: #ece8f6;
+  background: radial-gradient(128% 170% at 0% 0%, #241d38 0%, #221b34 46%, #2b2139 100%);
+  box-shadow: 0 .85rem 1.9rem -1.4rem #000000b8, inset 0 1px 0 #ffffff14;
 }
-@container screen-layout (max-width: 560px) {
-  .hmItem { grid-template-columns: minmax(0, 1fr) auto; column-gap: .5rem; row-gap: .1rem; }
-  .hmItem b { grid-column: 1; grid-row: 1; white-space: normal; }
-  .hmItem .hmWhen { grid-column: 1; grid-row: 2; }
-  .hmItem .hmLen { grid-column: 2; grid-row: 2; justify-self: end; }
+html[data-mode="dark"] .dday:hover { box-shadow: 0 1.1rem 2.2rem -1.4rem #000000c4, inset 0 1px 0 #ffffff1f; }
+html[data-mode="dark"] .dday::before { background: linear-gradient(135deg, #ffffff2b 0%, #6f56a8 34%, #7c5f52 70%, #ffffff12 100%); }
+html[data-mode="dark"] .dday::after {
+  background:
+    radial-gradient(42% 130% at 92% -30%, #b79ae42e, transparent 72%),
+    radial-gradient(34% 120% at 6% 130%, #7c5fc736, transparent 74%);
 }
-@container screen-layout (max-width: 480px) {
-  .bar nav { gap: 0; }
-  .bar nav button { font-size: .8125rem; }
+html[data-mode="dark"] .ddayArt { border-color: #40385c; background: radial-gradient(circle at 50% 34%, #2e2745, #261f3a 66%, #221b34); box-shadow: 0 .4rem 1rem -.65rem #000000a6, inset 0 1px 0 #ffffff14; }
+html[data-mode="dark"] .ddayTree { stroke: #b9a1ec; }
+html[data-mode="dark"] .ddayStar { fill: #eccb8e; }
+html[data-mode="dark"] .ddayFlake { stroke: #8d7cbd; }
+html[data-mode="dark"] .ddayKicker { color: #bda6ee; }
+html[data-mode="dark"] .ddayKicker::before { background: linear-gradient(90deg, #6d56a0, #463a68); }
+html[data-mode="dark"] .ddayTitle { color: #f2eefb; }
+html[data-mode="dark"] .ddaySub { color: #b6adc9; }
+html[data-mode="dark"] .ddaySub b { color: #dcccff; }
+html[data-mode="dark"] .ddayUnit { border-color: #463c67; background: linear-gradient(#302847, #271f3c); box-shadow: 0 .32rem .75rem -.58rem #000000a6, inset 0 1px 0 #ffffff1a; }
+html[data-mode="dark"] .ddayUnit b { color: #eadeff; }
+html[data-mode="dark"] .ddayUnit i { color: #a89ec0; }
+html[data-mode="dark"] .ddayGo { color: #cbb6ff; border-bottom-color: #5f4d8d; }
+html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, #5c3aa4); box-shadow: 0 .45rem 1rem -.65rem #000000b8, inset 0 1px 0 #ffffff2b; }
+
+/* 20-7. 폭이 좁아지면 두 줄로 — 위에 트리·글씨, 아래에 D-4·남은 시간·'보기'.
+   제목이 두 줄로 꺾여도 안내 줄과 초 칸이 한 줄씩만 차지해 띠가 길어지지 않는다. */
+@container screen-layout (max-width: 850px) {
+  .dday {
+    display: grid; grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "art body" "foot foot";
+    align-items: center; column-gap: .7rem; row-gap: .55rem;
+    margin-top: .9rem; padding: .7rem .85rem; border-radius: 1rem;
+  }
+  .ddayArt { grid-area: art; align-self: start; width: 2.5rem; height: 2.5rem; }
+  .ddayArt svg { width: 1.6rem; height: 1.6rem; }
+  .ddayBody { grid-area: body; }
+  .ddayFoot { grid-area: foot; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  .dday::after { background: radial-gradient(42% 130% at 92% -30%, #ffffffd9, transparent 72%), radial-gradient(34% 120% at 6% 130%, #ece0ffc9, transparent 74%); }
+  html[data-mode="dark"] .dday::after { background: radial-gradient(42% 130% at 92% -30%, #b79ae42e, transparent 72%), radial-gradient(34% 120% at 6% 130%, #7c5fc736, transparent 74%); }
 }
-/* 탭이 다섯 개가 되어, 넓은 화면에서도 머리글이 한 줄에 들어오도록 간격만 좀민다. */
-@container screen-layout (min-width: 1260.02px) {
-  .bar { gap: 1.15rem; }
-  .bar nav { gap: .85rem; }
+@container screen-layout (max-width: 430px) {
+  .dday { column-gap: .55rem; row-gap: .5rem; padding: .65rem .75rem; }
+  .ddayKicker { display: none; }
+  .ddayTitle { font-size: .9375rem; letter-spacing: -.01em; }
+  .ddaySub { font-size: .8125rem; }
+  .ddayUnit { min-width: 2.25rem; padding: .2rem .18rem .14rem; }
+  .ddayUnit b { font-size: 1rem; }
+  .ddayArt { width: 2.2rem; height: 2.2rem; }
+  .ddayArt svg { width: 1.4rem; height: 1.4rem; }
+  .ddayPill { padding: .28rem .62rem; }
+  .ddayState { font-size: .8125rem; }
+}
+/* 320px대 아주 좁은 화면 — '치지직'만 남겨 한 줄에 다 들어가게 */
+@container screen-layout (max-width: 359px) {
+  .dday { padding: .6rem .65rem; column-gap: .5rem; }
+  .ddayGoMore { display: none; }
+  .ddayUnit { min-width: 2.05rem; }
+  .ddayFoot { gap: .4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dday { transition: none; }
+  .dday:hover { transform: none; }
+  .dday.isLive .ddayState::before { animation: none; }
 }
 </style><body><script>
 function applyView(value) {
@@ -1346,7 +1362,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="heatmap">히트맵</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" aria-label="STELLIVE : OUR LITTLE CHRISTMAS 온라인 콘서트, 치지직에서 보기" hidden><span class="ddayMark" aria-hidden="true">❄</span><span class="ddayText"><b>STELLIVE : OUR LITTLE CHRISTMAS</b><small>12월 20일 (일) 19:00 · 무료 온라인 콘서트</small></span><span class="ddayTime"><b class="ddayState">D-5</b><span class="ddayClock">00:00:00</span></span><span class="ddayGo" aria-hidden="true">치지직 ↗</span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true"><span class="ddayUnit"><b id="ddayH">00</b><i>시간</i></span><span class="ddayUnit"><b id="ddayM">00</b><i>분</i></span><span class="ddayUnit"><b id="ddayS">00</b><i>초</i></span></span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -2032,128 +2048,6 @@ function ytMoreLink(){
  const label=(ytMember?ytName(ytMember,ch)+' 유튜브에서 더 보기':'스텔라이브 공식 유튜브에서 더 보기')+' ↗';
  return '<a class="sideall chzzkMore" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
 }
-/* ---- 요일·시간대 히트맵 -------------------------------------------------
-   최근 6주 동안 누가 무슨 요일 몇 시에 방송을 켰는지 한 장으로 본다.
-   다시보기의 '공개 시각'은 방송이 끝난 뒤라, 길이(분)를 빼서 시작 시각을 구한다
-   (실제 방송 시작과 10분 안쪽으로 맞는 것을 확인). 시작을 알 수 없는 기록은
-   어림하지 않고 세지 않는다 — 기록이 없는 칸은 빈칸으로 둔다. */
-const HEAT_DAYS=42,HEAT_WEEK=['월','화','수','목','금','토','일'],HEAT_BLOCKS=12;
-let heatMember='',heatCell=null;
-const heatStartOf=e=>{const t=+date(e.start);if(!Number.isFinite(t))return NaN;const m=Number(e.minutes);return e.published&&Number.isFinite(m)?t-m*60000:t};
-/* KST는 서머타임이 없어 9시간을 더해 UTC 값으로 요일·시각을 읽으면 그만이다. */
-const heatClock=ms=>new Date(ms+9*3600000);
-const hmHours=min=>{const h=Math.floor(min/60),m=Math.round(min%60);return (h?h+'시간 ':'')+m+'분'};
-function heatRows(){
- const now=Date.now(),shift=9*3600000;
- const from=Math.floor((now+shift)/86400000)*86400000-shift-(HEAT_DAYS-1)*86400000;
- const out=[];
- for(const e of records()){
-  const st=heatStartOf(e);
-  if(!Number.isFinite(st)||st<from||st>now)continue;
-  const m=members.find(x=>x.name===e.name);
-  if(!m)continue;
-  const d=heatClock(st);
-  out.push({slug:m.slug,name:m.name,day:(d.getUTCDay()+6)%7,block:Math.min(HEAT_BLOCKS-1,Math.floor(d.getUTCHours()/2)),start:st,minutes:Number(e.minutes)||0,title:e.title||'',url:replayUrl(e.url)||''});
- }
- return out;
-}
-function heatAgg(rows,slug){
- const day=Array.from({length:7},()=>({n:0,min:0}));
- const slot=Array.from({length:7},()=>Array.from({length:HEAT_BLOCKS},()=>({n:0,min:0})));
- for(const r of rows){
-  if(slug&&r.slug!==slug)continue;
-  day[r.day].n++;day[r.day].min+=r.minutes;
-  const s=slot[r.day][r.block];s.n++;s.min+=r.minutes;
- }
- return {day,slot};
-}
-/* 진하기 5단계. 값이 없으면 0(빈칸) — 0과 '아주 적음'을 색으로 구분한다.
-   단계 경계는 그 그림에서 가장 긴 칸을 기준으로 잡아, 자료가 쌓여도 농도가 고르게 퍼진다. */
-const hmLvl=(v,max,edges=[.4,.55,.7,.85])=>{
- if(!v||!max)return 0;
- const r=v/max;
- return r>=edges[3]?5:r>=edges[2]?4:r>=edges[1]?3:r>=edges[0]?2:1;
-};
-const hmDayHeads=(first='멤버')=>'<span class="hmHeadCell hmHeadName">'+first+'</span>'+HEAT_WEEK.map(d=>'<span class="hmHeadCell">'+d+'</span>').join('');
-function heatGridA(rows){
- const per={};
- members.forEach(m=>per[m.slug]={min:Array(7).fill(0),n:Array(7).fill(0)});
- for(const r of rows){const p=per[r.slug];if(!p)continue;p.min[r.day]+=r.minutes;p.n[r.day]++}
- let max=0;
- members.forEach(m=>per[m.slug].min.forEach(v=>{if(v>max)max=v}));
- let html='<div class="hmGrid" role="table" aria-label="멤버별 요일별 방송 시간">'+hmDayHeads();
- for(const m of members){
-  const p=per[m.slug];
-  const short=m.name.split(' ').pop();
-  html+='<button class="hmName'+(heatMember===m.slug?' on':'')+'" type="button" data-heatwho="'+m.slug+'" aria-pressed="'+(heatMember===m.slug)+'" title="'+esc(m.name+' — 이 멤버의 시간대만 보기')+'"><span class="hmShort">'+esc(short)+'</span><span class="hmFull">'+esc(m.name)+'</span></button>';
-  p.min.forEach((v,i)=>{
-   const n=p.n[i],sel=heatCell&&heatCell.kind==='m'&&heatCell.slug===m.slug&&heatCell.day===i;
-   html+='<button class="hmCell lv'+hmLvl(v,max)+(sel?' sel':'')+'" type="button" role="cell" data-heatslug="'+m.slug+'" data-heatday="'+i+'" aria-label="'+esc(m.name+' '+HEAT_WEEK[i]+'요일 방송 '+n+'개, 모두 '+hmHours(v))+'"></button>';
-  });
- }
- return html+'</div>';
-}
-function heatGridB(rows){
- const {slot}=heatAgg(rows,heatMember);
- let max=0;
- slot.forEach(day=>day.forEach(c=>{if(c.n>max)max=c.n}));
- let html='<div class="hmGrid" role="table" aria-label="요일별·시간대별 방송 시작 횟수">'+hmDayHeads('시간');
- for(let b=0;b<HEAT_BLOCKS;b++){
-  const from=String(b*2).padStart(2,'0'),to=String(b*2+2).padStart(2,'0');
-  html+='<span class="hmSlotLabel">'+from+'–'+to+'</span>';
-  for(let d=0;d<7;d++){
-   const c=slot[d][b],sel=heatCell&&heatCell.kind==='t'&&heatCell.day===d&&heatCell.block===b;
-   html+='<button class="hmCell lv'+hmLvl(c.n,max,[.1,.22,.38,.58])+(sel?' sel':'')+'" type="button" role="cell" data-heatslot="'+b+'" data-heatday="'+d+'" aria-label="'+esc(HEAT_WEEK[d]+'요일 '+from+'시~'+to+'시 방송 시작 '+c.n+'회')+'"'+(c.n?' title="'+esc(HEAT_WEEK[d]+' '+from+'–'+to+'시 · 시작 '+c.n+'회 · 합 '+hmHours(c.min))+'"':'')+'>'+(c.n?c.n:'')+'</button>';
-  }
- }
- return html+'</div>';
-}
-function heatLegend(){
- return '<p class="hmLegend"><span>적음</span>'+[1,2,3,4,5].map(l=>'<span class="hmCell lv'+l+'" aria-hidden="true"></span>').join('')+'<span>많음</span><span style="margin-left:.4rem">빈칸 = 기록 없음</span></p>';
-}
-function heatList(items,title,sub){
- if(!items.length)return '<div class="hmDetail"><div class="hmDetailHead"><b>'+esc(title)+'</b><span>방송 기록이 없어요</span><button class="quiet hmClose" type="button" data-heatclose="1">닫기</button></div></div>';
- const shown=items.slice(0,40);
- const rows=shown.map(r=>{
-  const when=fmt(r.start,{month:'numeric',day:'numeric'})+' ('+HEAT_WEEK[r.day]+') '+fmt(r.start,{hour:'2-digit',minute:'2-digit'});
-  const inner='<span class="hmWhen">'+when+'</span><b>'+esc(r.title||'제목 없음')+'</b><span class="hmLen">'+lengthText(r.minutes)+'</span>';
-  return r.url?'<a class="hmItem" href="'+esc(r.url)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="hmItem">'+inner+'</div>';
- }).join('');
- const more=items.length>shown.length?'<p class="hmMore">외 '+(items.length-shown.length)+'개는 방송 기록 탭에서 볼 수 있어요.</p>':'';
- return '<div class="hmDetail"><div class="hmDetailHead"><b>'+esc(title)+'</b><span>'+esc(sub)+'</span><button class="quiet hmClose" type="button" data-heatclose="1">닫기</button></div><div class="hmList">'+rows+'</div>'+more+'</div>';
-}
-/* 칸을 누르면 아래에 열리는 목록이 화면 밖이면 부드럽게 끌어온다. */
-function heatReveal(){
- const box=document.querySelector('#content .hmDetail');
- if(!box)return;
- const r=box.getBoundingClientRect();
- if(r.top>=0&&r.bottom<=window.innerHeight)return;
- const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- box.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
-}
-function heatView(){
- const rows=heatRows();
- if(!rows.length)return '<div class="empty">'+(archiveBusy?'방송 기록을 불러오는 중이에요.':'히트맵을 그릴 만큼 최근 6주 방송 기록이 아직 없어요.')+'</div>';
- const all=heatAgg(rows,'');
- const totalMin=rows.reduce((a,r)=>a+r.minutes,0);
- let busyDay=0,busySlot={day:0,block:0,n:0};
- all.day.forEach((d,i)=>{if(d.min>all.day[busyDay].min)busyDay=i});
- all.slot.forEach((day,d)=>day.forEach((c,b)=>{if(c.n>busySlot.n)busySlot={day:d,block:b,n:c.n}}));
- const nameOf=slug=>members.find(m=>m.slug===slug)?.name||'';
- const who=heatMember?nameOf(heatMember):'';
- const lead='<p class="hmLead">최근 6주 · <b>'+rows.length+'개</b> 방송 · 합 <b>'+Math.round(totalMin/60)+'시간</b>. 가장 많이 켠 때는 <b>'+HEAT_WEEK[busySlot.day]+'요일 '+String(busySlot.block*2).padStart(2,'0')+'~'+String(busySlot.block*2+2).padStart(2,'0')+'시</b>('+busySlot.n+'회)'+(who?' · 지금은 <b>'+esc(who)+'</b>만 봐요.':'')+'</p>';
- let detailA='',detailB='';
- if(heatCell&&heatCell.kind==='m'){
-  const list=rows.filter(r=>r.slug===heatCell.slug&&r.day===heatCell.day).sort((a,b)=>b.start-a.start);
-  detailA=heatList(list,nameOf(heatCell.slug)+' · '+HEAT_WEEK[heatCell.day]+'요일',list.length+'개 · '+hmHours(list.reduce((a,r)=>a+r.minutes,0)));
- }else if(heatCell&&heatCell.kind==='t'){
-  const list=rows.filter(r=>r.day===heatCell.day&&r.block===heatCell.block).sort((a,b)=>b.start-a.start);
-  detailB=heatList(list,HEAT_WEEK[heatCell.day]+'요일 '+String(heatCell.block*2).padStart(2,'0')+'~'+String(heatCell.block*2+2).padStart(2,'0')+'시',list.length+'개 · '+hmHours(list.reduce((a,r)=>a+r.minutes,0)));
- }
- const gridA='<section class="panel hmPanel" aria-labelledby="hmA"><div class="hmPanelHead"><h2 id="hmA">요일별 방송 시간</h2><span>멤버 '+members.length+'명 · 가로 월→일</span></div>'+lead+heatGridA(rows)+heatLegend()+'</section>';
- const gridB='<section class="panel hmPanel" aria-labelledby="hmB"><div class="hmPanelHead"><h2 id="hmB">몇 시에 켜는지</h2><span>'+esc(who?who+' · ':'모든 멤버 · ')+'2시간 칸</span></div>'+(who?'':'<p class="hmLead">칸 안의 숫자는 그 요일 그 시간대에 방송을 <b>켠 횟수</b>예요.</p>')+heatGridB(rows)+'</section>';
- return gridA+detailA+gridB+detailB;
-}
 function body(){
  let html='',append='';
  if(page==='live'){
@@ -2179,9 +2073,6 @@ function body(){
  html=rows.length?'<div class="ytGrid">'+rows.slice(0,60).map(ytCard).join('')+'</div>'+ytMoreLink():'<div class="empty">'+(ytBusy?'유튜브 최신 영상을 불러오고 있어요.':ytError?'유튜브 영상을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.':'아직 모은 유튜브 영상이 없어요.')+'</div>';
  const src=ytData&&ytData.updatedAt?((ytRealtime?'유튜브에서 방금 확인 ':'모아 둔 자료 ')+fmt(ytData.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 기준 · '):'';
  $('note').textContent=src+(filtering?rows.length+'개 · ':'')+'최신 영상·쇼츠·커버곡이에요. 제목을 누르면 유튜브로 열려요.';
- }else if(page==='heatmap'){
- html=heatView();
- $('note').textContent='최근 6주(KST) 기록이에요. 시작 시각은 다시보기 공개 시각에서 방송 길이를 뺀 값이라 실제와 10분 안쪽으로 다를 수 있어요. 기록이 없는 칸은 빈칸으로 뒀어요.';
  }else{
  const schedule=page==='schedule';
  // 임시 예정은 최애 멤버를 먼저, 그 다음 시작 시각 순으로 보여 준다.
@@ -2211,16 +2102,16 @@ function body(){
  setHTML($('aside'),(page==='schedule'?'':notices())+showSide());
 }
 function render(){
- page=['archive','schedule','youtube','heatmap'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
+ page=['archive','schedule','youtube'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡',heatmap:'요일·시간대 히트맵'}[page];
- $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶',heatmap:'▦'}[page];
+ $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡'}[page];
+ $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶'}[page];
  $('refresh').hidden=page==='schedule';
  $('refresh').title='지금 바로 새로 확인 (화면이 보이는 동안 1분마다 자동 갱신)';
  const liveBar='<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:f==='즐겨찾기'?' '+favorites.size:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>';
  const ytBar='<div class="filterbar"><div class="filters">'+['전체','커버곡','쇼츠'].map(t=>'<button class="pill '+(t===ytType?'on':'')+'" data-yttype="'+t+'">'+t+'</button>').join('')+'</div><select id="ytmember" aria-label="멤버 선택"><option value="">모든 멤버</option>'+members.map(m=>'<option value="'+m.slug+'" '+(m.slug===ytMember?'selected':'')+'>'+esc(m.name)+'</option>').join('')+'<option value="official" '+(ytMember==='official'?'selected':'')+'>스텔라이브 공식</option></select></div>';
  const dateBar='<div class="filters datefilters" role="group" aria-label="날짜 거름">'+[['','전체'],['today','오늘'],['7d','최근 7일']].map(([value,label])=>'<button class="pill '+(archiveDate===value?'on':'')+'" data-archivedate="'+value+'">'+label+'</button>').join('')+'</div><input type="date" id="archiveday" class="archiveday" aria-label="날짜 직접 고르기" value="'+(/^\d{4}-\d{2}-\d{2}$/.test(archiveDate)?archiveDate:'')+'">';
- $('controls').innerHTML=page==='live'?liveBar:page==='youtube'?ytBar:page==='heatmap'?'':'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="제목 검색" placeholder="제목 검색 (예: 마인크래프트)" value="'+esc(query)+'">'+(page==='archive'?dateBar:'')+'</div>';
+ $('controls').innerHTML=page==='live'?liveBar:page==='youtube'?ytBar:'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="제목 검색" placeholder="제목 검색 (예: 마인크래프트)" value="'+esc(query)+'">'+(page==='archive'?dateBar:'')+'</div>';
  body();
 }
 const stamp=()=>'?_='+Math.floor(Date.now()/60000);
@@ -2306,15 +2197,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(b.dataset.yttype){ytType=b.dataset.yttype;render()}
  if(b.dataset.archivedate!==undefined){archiveDate=b.dataset.archivedate;const day=$('archiveday');if(day)day.value='';document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}
  if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}render()}
- if(b.dataset.heatwho!==undefined){heatMember=heatMember===b.dataset.heatwho?'':b.dataset.heatwho;heatCell=null;body()}
- if(b.dataset.heatclose!==undefined){heatCell=null;body()}
- if(b.dataset.heatday!==undefined&&b.dataset.heatslot!==undefined){const day=+b.dataset.heatday,block=+b.dataset.heatslot,on=heatCell&&heatCell.kind==='t'&&heatCell.day===day&&heatCell.block===block;heatCell=on?null:{kind:'t',day,block};body();heatReveal()}
- if(b.dataset.heatday!==undefined&&b.dataset.heatslug){const day=+b.dataset.heatday,slug=b.dataset.heatslug,on=heatCell&&heatCell.kind==='m'&&heatCell.day===day&&heatCell.slug===slug;heatCell=on?null:{kind:'m',day,slug};body();heatReveal()}
- if(b.id==='refresh'){loadDaily(true);if(page==='archive'||page==='heatmap')loadArchive(true);else if(page==='youtube')loadYouTube(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
+ if(b.id==='refresh'){loadDaily(true);if(page==='archive')loadArchive(true);else if(page==='youtube')loadYouTube(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
 });
 document.addEventListener('change',e=>{if(e.target.id==='group'){group=e.target.value;body()}if(e.target.id==='member'){archiveMember=e.target.value;setTheme(members.find(m=>m.name===archiveMember)?.slug||'');body()}if(e.target.id==='ytmember'){ytMember=e.target.value;body()}if(e.target.id==='archiveday'){archiveDate=e.target.value;document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}});
 document.addEventListener('input',e=>{if(e.target.id==='query'){query=e.target.value;body()}});
-function navigate(){query='';archiveMember='';archiveDate='';heatCell=null;render();if(page==='archive'||page==='heatmap')loadArchive();if(page==='youtube')loadYouTube();window.scrollTo(0,0)}
+function navigate(){query='';archiveMember='';archiveDate='';render();if(page==='archive')loadArchive();if(page==='youtube')loadYouTube();window.scrollTo(0,0)}
 let timer,dailyBusy=false;
 // 실시간 소스(Vercel 서버리스 함수)에서 받았는지 — 안내 문구가 달라진다.
 let dailyRealtime=false;
@@ -2350,21 +2237,26 @@ async function loadDaily(force=false){
 function clock(){
  $('clock').textContent=fmt(Date.now(),{month:'long',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit'})+' KST';
 }
-/* 크리스마스 콘서트 D-day — 시작 전에는 남은 시간을 초까지, 시작 뒤에는 '지금 콘서트 중',
-   끝나면(2026-12-20 22:00 KST) 조용히 사라진다. 날짜가 지나도 코드가 깨지지 않는다. */
+/* 크리스마스 콘서트 D-day — 시작 전에는 남은 시간을 초까지(D-4 + 시·분·초 칸),
+   시작 뒤(19:00)에는 '지금 콘서트 중', 끝나면(22:00) 조용히 사라진다.
+   22:00을 넘긴 뒤에 페이지를 열어도 띠는 나타나지 않는다. */
 const CONCERT={start:+new Date('2026-12-20T19:00:00+09:00'),end:+new Date('2026-12-20T22:00:00+09:00')};
 function ddayTick(){
  const el=$('dday');
  if(!el)return;
  const now=Date.now();
  if(now>=CONCERT.end){el.hidden=true;return}
- el.hidden=false;
- const on=now>=CONCERT.start,state=el.querySelector('.ddayState'),tick=el.querySelector('.ddayClock');
+ if(el.hidden)el.hidden=false;
+ const on=now>=CONCERT.start;
  el.classList.toggle('isLive',on);
- if(on){state.textContent='지금 콘서트 중';tick.textContent='치지직에서 보기 ↗';return}
- const left=CONCERT.start-now,d=Math.floor(left/86400000),h=Math.floor(left%86400000/3600000),m=Math.floor(left%3600000/60000),s=Math.floor(left%60000/1000);
- state.textContent=d>0?'D-'+d:'D-DAY';
- tick.textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+ const state=el.querySelector('.ddayState');
+ if(on){if(state.textContent!=='지금 콘서트 중')state.textContent='지금 콘서트 중';return}
+ const left=Math.max(0,CONCERT.start-now),d=Math.floor(left/86400000),h=Math.floor(left%86400000/3600000),m=Math.floor(left%3600000/60000),s=Math.floor(left%60000/1000);
+ const label=d>0?'D-'+d:'D-DAY';
+ if(state.textContent!==label)state.textContent=label;
+ const pad=v=>String(v).padStart(2,'0');
+ const set=(id,v)=>{const n=$(id);if(n&&n.textContent!==v)n.textContent=v};
+ set('ddayH',pad(h));set('ddayM',pad(m));set('ddayS',pad(s));
 }
 ddayTick();setInterval(ddayTick,1000);
 /* 자동 새로고침 — 탭이 보일 때만. 방송 상태는 1분 경계마다, 공지·다시보기는 3분 간격(각 로더가 스스로 간격을 지킨다). */
