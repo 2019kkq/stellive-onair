@@ -151,15 +151,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165552"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "사키하네 후야",
-   "title": "흠흠... · 방송 예정",
-   "start": "2026-12-14T12:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1165563"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "하나코 나나",
@@ -420,5 +411,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T22:51:09+09:00"
+ "updatedAt": "2026-12-16T00:25:29+09:00"
 }

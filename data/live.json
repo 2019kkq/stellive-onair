@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T22:51:09+09:00",
+ "updatedAt": "2026-12-16T00:25:29+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -45,11 +45,10 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "블러디 포우킨 롤토체스",
    "start": "2026-12-15 18:53:22",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22770806/record/62960685/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
