@@ -4178,6 +4178,38 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166349"
    }
+  },
+  "1166405": {
+   "menuId": 252,
+   "written": "2026-12-15T15:15:44+09:00",
+   "readable": true,
+   "subject": "4시에 오꺠요~!!!",
+   "body": "오늘은 4시이이이~ \n 오늘은 7시에 장마군선생님께 영국영어를 배우는 시간을 가져보게되었어요! \n 수다도 떨구 이것저것 게임같은것도 하다가 7시에 합방!!! \n 밥먹구 달려오깨 좀이따보쟈~",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "4시에 오꺠요~!!!",
+    "start": "2026-12-15T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166405"
+   }
+  },
+  "1166396": {
+   "menuId": 253,
+   "written": "2026-12-15T14:48:27+09:00",
+   "readable": true,
+   "subject": "리코 오늘 방송",
+   "body": "오늘 방송 3시에 킬까봐요오옷 \n 헤헷 \n 말한대로 오늘 메이플 직업 추천받고~ 듄켈 스토리보고~ 할고에요! \n 곧 만나요오!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "리코 오늘 방송",
+    "start": "2026-12-15T15:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166396"
+   }
   }
  }
 }

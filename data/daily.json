@@ -10,6 +10,24 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166349"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "4시에 오꺠요~!!!",
+   "start": "2026-12-15T16:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166405"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "리코 오늘 방송",
+   "start": "2026-12-15T15:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166396"
+  },
+  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -385,16 +403,6 @@
   },
   {
    "kind": "notice",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 휴방!!",
-   "start": "2026-12-01T15:17:08+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152725"
-  },
-  {
-   "kind": "notice",
    "official": true,
    "name": "스텔라이브",
    "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
@@ -414,5 +422,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T14:09:38+09:00"
+ "updatedAt": "2026-12-15T15:51:39+09:00"
 }
