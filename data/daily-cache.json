@@ -4242,6 +4242,48 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166428"
    }
+  },
+  "1166556": {
+   "menuId": 250,
+   "written": "2026-12-15T19:25:58+09:00",
+   "readable": true,
+   "subject": "방 휴 지 지 공 휴 방 공",
+   "body": "오늘은 휴방임니다!! \n 열일즁!! \n 내일마난욧!! \n 화이ㅣㄷㅇ!!!!! \n 끼약",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "방 휴 지 지 공 휴 방 공",
+    "start": "2026-12-15T19:25:58+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166556"
+   }
+  },
+  "1166554": {
+   "menuId": 430,
+   "written": "2026-12-15T19:22:59+09:00",
+   "readable": true,
+   "subject": "오늘은 휴방!!",
+   "body": "공지가 늦엇네요...ㅎㅁㅎ \n 오늘은 휴방입니다!!!! \n 랑이 지금 일하는즁이야 \n 으우우우아앙 살짝 졸리당 \n 호치 오늘두 홧탱이야!!!!!!!!!! \n 낼보쟈🧡",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘은 휴방!!",
+    "start": "2026-12-15T19:22:59+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166554"
+   }
+  },
+  "1166509": {
+   "menuId": 149,
+   "written": "2026-12-15T17:59:17+09:00",
+   "readable": false,
+   "subject": "ㅇ늘도",
+   "body": "",
+   "record": null
   }
  }
 }

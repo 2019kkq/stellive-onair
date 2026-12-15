@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T17:54:31+09:00",
+ "updatedAt": "2026-12-15T19:37:35+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,10 +14,11 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "바람폈어?그럼죽어",
-   "start": "2026-12-14 19:27:42",
-   "category": ""
+   "status": "live",
+   "title": "인생이참힘들지요그럴땐",
+   "start": "2026-12-15 19:28:15",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22771946/record/62962334/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -44,23 +45,24 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "쿠리미 이가 터져 죽습니다",
-   "start": "2026-12-14 20:58:57",
-   "category": ""
+   "status": "live",
+   "title": "칸 아이 햅 어 컵 옵 트ㅔ에이 w. 장마군, 티뭉, 나나",
+   "start": "2026-12-15 18:53:22",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22770806/record/62960685/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "7시 합방 전까지",
+   "title": "장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)",
    "start": "2026-12-15 16:00:52",
-   "category": "오버워치",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22768087/record/62956255/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "듄켈 스토리 감상하기, 참고로 리코는 듄켈 진짜 드릅게 안좋아함.. 안좋은 추억이 있음",
+   "title": "마르코프 찍먹 처음 뉴비이ㅣ이ㅣ- 등쟝",
    "start": "2026-12-15 15:00:01",
-   "category": "메이플스토리",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22767312/record/62954573/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
