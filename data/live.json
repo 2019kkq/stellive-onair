@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:37:35+09:00",
+ "updatedAt": "2026-12-15T21:07:51+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -78,10 +78,11 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "뿌레디........",
-   "start": "2026-12-13 19:59:49",
-   "category": ""
+   "status": "live",
+   "title": "화요리히요리하요링!",
+   "start": "2026-12-15 21:00:19",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22775227/record/62967042/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
