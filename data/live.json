@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T21:07:51+09:00",
+ "updatedAt": "2026-12-15T22:51:09+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -17,7 +17,7 @@
    "status": "live",
    "title": "인생이참힘들지요그럴땐",
    "start": "2026-12-15 19:28:15",
-   "category": "저스트 채팅",
+   "category": "끝나지않는NowLoading",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22771946/record/62962334/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
@@ -46,17 +46,16 @@
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
-   "title": "칸 아이 햅 어 컵 옵 트ㅔ에이 w. 장마군, 티뭉, 나나",
+   "title": "블러디 포우킨 롤토체스",
    "start": "2026-12-15 18:53:22",
-   "category": "저스트 채팅",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22770806/record/62960685/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)",
    "start": "2026-12-15 16:00:52",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22768087/record/62956255/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
@@ -79,9 +78,9 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "화요리히요리하요링!",
+   "title": "깡 깡 깡 깡 깡 깡",
    "start": "2026-12-15 21:00:19",
-   "category": "저스트 채팅",
+   "category": "포지택스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22775227/record/62967042/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {

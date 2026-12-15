@@ -401,16 +401,6 @@
   },
   {
    "kind": "notice",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "너무나 늦은 휴방 공지 .....!!!",
-   "start": "2026-12-01T22:05:53+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153119"
-  },
-  {
-   "kind": "notice",
    "official": true,
    "name": "스텔라이브",
    "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
@@ -430,5 +420,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T19:37:35+09:00"
+ "updatedAt": "2026-12-15T22:51:09+09:00"
 }
