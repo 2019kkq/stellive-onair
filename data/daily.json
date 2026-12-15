@@ -114,34 +114,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164983"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시라유키 히나",
-   "title": "오늘은 아무래도 · 방송 예정",
-   "start": "2026-12-13T20:32:41+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164924",
-   "timeUnknown": true
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-13T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164748"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "일요일 ! ! · 방송 예정",
-   "start": "2026-12-13T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164718"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -452,5 +424,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-15T07:55:04+09:00"
+ "updatedAt": "2026-12-15T09:04:51+09:00"
 }
