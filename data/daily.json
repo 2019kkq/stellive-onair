@@ -12,6 +12,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "토키노 메리",
+   "title": "꺄아아 커버곡이라니이 · 방송 예정",
+   "start": "2026-12-16T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167043"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "오늘은용!! · 방송 예정",
    "start": "2026-12-16T15:30:00+09:00",
@@ -383,5 +392,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-16T14:27:03+09:00"
+ "updatedAt": "2026-12-16T15:11:28+09:00"
 }
