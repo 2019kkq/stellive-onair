@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:11:16+09:00",
+ "updatedAt": "2026-12-16T16:15:29+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -62,16 +62,18 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
+   "status": "live",
    "title": "안냥하세요",
-   "start": "2026-12-14 15:46:28",
-   "category": ""
+   "start": "2026-12-16 15:21:51",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22785664/record/62981112/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "오늘도 진득하게 취해보자",
-   "start": "2026-12-14 15:00:34",
-   "category": ""
+   "status": "live",
+   "title": "안뇽하세용",
+   "start": "2026-12-16 15:29:54",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22785761/record/62981244/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
