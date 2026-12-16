@@ -19,6 +19,15 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166990"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!!",
+   "start": "2026-12-16T15:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167009"
+  },
+  {
    "kind": "notice",
    "official": false,
    "name": "하나코 나나",
@@ -374,5 +383,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-16T13:45:08+09:00"
+ "updatedAt": "2026-12-16T14:27:03+09:00"
 }
