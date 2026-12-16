@@ -4438,6 +4438,22 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167138",
     "timeUnknown": true
    }
+  },
+  "1167253": {
+   "menuId": 251,
+   "written": "2026-12-16T20:18:24+09:00",
+   "readable": true,
+   "subject": "10시!!",
+   "body": "10시쯤에 봐요 오눌은!! \n 최대한 빨리 기다리면서 \n 집가기 권법!!!!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "10시!!",
+    "start": "2026-12-16T22:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167253"
+   }
   }
  }
 }

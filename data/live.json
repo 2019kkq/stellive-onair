@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-16T20:02:12+09:00",
+ "updatedAt": "2026-12-16T20:48:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "한국공포겜을 해볼까요 ㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎ",
+   "title": "공포겜 해줬자나",
    "start": "2026-12-16 18:23:03",
-   "category": "애프터라이트: 디 아파트먼트",
+   "category": "레이튼 교수와 증기의 신세계",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22788532/record/62985551/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -77,14 +77,15 @@
    "status": "live",
    "title": "목 아끼기 챌린지 1일차",
    "start": "2026-12-16 15:29:54",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22785761/record/62981244/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "좋은 새벽입니다.",
-   "start": "2026-12-15 21:00:19",
-   "category": ""
+   "status": "live",
+   "title": "크헉 반가워요!",
+   "start": "2026-12-16 20:30:39",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22792761/record/62993682/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
