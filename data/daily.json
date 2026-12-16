@@ -140,15 +140,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166428"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "4시에 오꺠요~!!!",
-   "start": "2026-12-15T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166405"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -419,5 +410,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-17T03:30:46+09:00"
+ "updatedAt": "2026-12-17T04:16:52+09:00"
 }
