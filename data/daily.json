@@ -1,6 +1,24 @@
 {
  "records": [
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "수요일 ! ! · 방송 예정",
+   "start": "2026-12-16T20:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166986"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘은용!! · 방송 예정",
+   "start": "2026-12-16T15:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166990"
+  },
+  {
    "kind": "notice",
    "official": false,
    "name": "하나코 나나",
@@ -356,5 +374,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-16T12:15:08+09:00"
+ "updatedAt": "2026-12-16T13:45:08+09:00"
 }

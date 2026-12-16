@@ -4301,6 +4301,38 @@
     "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166963"
    }
+  },
+  "1166990": {
+   "menuId": 430,
+   "written": "2026-12-16T13:21:03+09:00",
+   "readable": true,
+   "subject": "오늘은용!!",
+   "body": "3:30 \n 에 오께요 \n 호손실 채워~!!~!!~!!!!🥹",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘은용!! · 방송 예정",
+    "start": "2026-12-16T15:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166990"
+   }
+  },
+  "1166986": {
+   "menuId": 431,
+   "written": "2026-12-16T13:17:11+09:00",
+   "readable": true,
+   "subject": "수요일 ! !",
+   "body": "오후 8:30 방송입니다아!! \n 목욜 아침~낮일정 + 합방이 있어서 \n 오늘은 짧방이 될 꺼 같아요..!!! \n 수요일도 따뜻하게 보내구!!🔥 \n 이따가 밤에 같이 인사해요 도릿🦉🌸",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "수요일 ! ! · 방송 예정",
+    "start": "2026-12-16T20:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166986"
+   }
   }
  }
 }
