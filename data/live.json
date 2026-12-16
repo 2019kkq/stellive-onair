@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:48:50+09:00",
+ "updatedAt": "2026-12-16T21:31:23+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -21,11 +21,10 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "끝나지 않는 로딩,,",
    "start": "2026-12-16 16:22:18",
-   "category": "끝나지않는NowLoading",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22786525/record/62982273/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -89,9 +88,9 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "그냥 놀면서 하는 노래바앙 [히히 홍련화 많이 들어주세요!!]",
+   "title": "오랜만에 마끼끼 [히히 홍련화 많이 들어주세요!!]",
    "start": "2026-12-16 17:29:38",
-   "category": "음악/노래",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22787489/record/62983768/thumbnail/image_480.jpg"
   }
  }
