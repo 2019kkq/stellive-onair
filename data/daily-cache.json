@@ -4284,6 +4284,23 @@
    "subject": "ㅇ늘도",
    "body": "",
    "record": null
+  },
+  "1166963": {
+   "menuId": 252,
+   "written": "2026-12-16T12:15:10+09:00",
+   "readable": true,
+   "subject": "튜데이 휴방...",
+   "body": "오늘은 일하고 집에서 일하고 \n 컨디션관리하고 하겠숩니다 \n 요즘따라 목욕이 왜이렇게 좋을까요... \n 기침이 나와서 좀 쫄고있어요 히리이ㅣㅇㅇ \n 다들 감기조심하세요",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "튜데이 휴방...",
+    "start": "2026-12-16T12:15:10+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166963"
+   }
   }
  }
 }
