@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-16T23:27:26+09:00",
+ "updatedAt": "2026-12-17T00:17:11+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "롤 마이크 키기 ㅋㅌ",
    "start": "2026-12-16 18:23:03",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22788532/record/62985551/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -50,7 +49,7 @@
    "status": "live",
    "title": "나 왓슈",
    "start": "2026-12-16 22:26:50",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22796250/record/62998248/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
@@ -61,9 +60,9 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "7시 합방 (강지, 이춘향, 남봉)",
+   "title": "마르코프로 후열",
    "start": "2026-12-16 18:03:47",
-   "category": "프랫폴",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22788225/record/62984976/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
@@ -80,9 +79,9 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "내가 구해줄께",
+   "title": "「 도파민디 톡스 」",
    "start": "2026-12-16 20:30:39",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22792761/record/62993682/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
