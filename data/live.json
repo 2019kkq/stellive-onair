@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T22:35:02+09:00",
+ "updatedAt": "2026-12-16T23:27:26+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -73,11 +73,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "목 아끼기 챌린지 1일차",
    "start": "2026-12-16 15:29:54",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22785761/record/62981244/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
@@ -87,11 +86,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22792761/record/62993682/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "오랜만에 마끼끼 [히히 홍련화 많이 들어주세요!!]",
    "start": "2026-12-16 17:29:38",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22787489/record/62983768/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
