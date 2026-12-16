@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T04:54:36+09:00",
+ "updatedAt": "2026-12-17T05:32:26+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -56,11 +56,10 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "마르코프로 후열",
    "start": "2026-12-16 18:03:47",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22788225/record/62984976/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
