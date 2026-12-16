@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:16:21+09:00",
+ "updatedAt": "2026-12-16T18:18:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -27,10 +27,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22786525/record/62982273/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "간단자장가",
-   "start": "2026-12-14 21:18:56",
-   "category": ""
+   "status": "live",
+   "title": "재밋는 망상 하는 날",
+   "start": "2026-12-16 18:18:05",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22788451/record/62985419/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -39,10 +40,11 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "롤체한판",
-   "start": "2026-12-14 18:00:52",
-   "category": ""
+   "status": "live",
+   "title": "뇌빠진 여우신이 왔어",
+   "start": "2026-12-16 17:59:26",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22787991/record/62984674/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -57,16 +59,17 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "마르코프 찍먹 처음 뉴비이ㅣ이ㅣ- 등쟝",
-   "start": "2026-12-15 15:00:01",
-   "category": ""
+   "status": "live",
+   "title": "욘사 왔어요오!! 7시 합방",
+   "start": "2026-12-16 18:03:47",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22788225/record/62984976/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "레이튼 신작 해보께요",
+   "title": "오랜만에 스텔마꾸끼",
    "start": "2026-12-16 15:21:51",
-   "category": "레이튼 교수와 증기의 신세계",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22785664/record/62981112/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
@@ -83,10 +86,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "끝나지 않는 로딩 죽어보쟈",
-   "start": "2026-12-15 17:03:07",
-   "category": ""
+   "status": "live",
+   "title": "그냥 놀면서 하는 노래바앙 [히히 홍련화 많이 들어주세요!!]",
+   "start": "2026-12-16 17:29:38",
+   "category": "음악/노래",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22787489/record/62983768/thumbnail/image_480.jpg"
   }
  }
 }
