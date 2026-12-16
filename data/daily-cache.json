@@ -4365,6 +4365,46 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167043"
    }
+  },
+  "1167112": {
+   "menuId": 251,
+   "written": "2026-12-16T16:53:21+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 9시에! \n 오고 싶긴한데 오늘 일정이 \n 조금 늦게 끝날수도 있어서 10시에 \n 올 수도 있을 것 같슙니다🥺 \n 9시에 최대한 오는게 목표라서 \n 혹시라도 늦게되면 글 적을게요! \n 늦게와도 우리 꼭 얼굴은 봅쉬다 \n 히히 \n 좀 이따 봐요 쿠리미들~",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-16T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167112"
+   }
+  },
+  "1167098": {
+   "menuId": 151,
+   "written": "2026-12-16T16:32:50+09:00",
+   "readable": false,
+   "subject": "오노ㅜ은",
+   "body": "",
+   "record": null
+  },
+  "1167087": {
+   "menuId": 253,
+   "written": "2026-12-16T16:18:45+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "6시에 킬게요오!! \n 합방이 7시에 있슙니댜아ㅏㅏ 좀따보ㅓ요옹💚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-16T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167087"
+   }
   }
  }
 }
