@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:20:20+09:00",
+ "updatedAt": "2026-12-17T22:27:21+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -16,17 +16,16 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "콘ㅁㄱ서트 3일 전애 비상사태 발생",
+   "title": "미워도 다시 한 번",
    "start": "2026-12-17 20:20:38",
-   "category": "저스트 채팅",
+   "category": "끝나지않는NowLoading",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22811154/record/63020584/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
-   "title": "축구장 벗겨진 페인트 ... 그리고 마시로",
+   "status": "off",
+   "title": "ㄴ냔얀야",
    "start": "2026-12-17 14:49:57",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22804212/record/63008932/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -37,9 +36,9 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "메쨔메쨔호러합뱅입니댜 (W.리제, 히요리, 린, 토아, 리코)",
+   "title": "갈틱뽄후열입니댜 (W.리제, 히요리, 린, 토아, 리코)",
    "start": "2026-12-17 16:58:03",
-   "category": "종합 게임",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22805880/record/63012076/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -79,7 +78,7 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "졸려어어어어",
+   "title": "나 500살이지만 에이징커브 아니야",
    "start": "2026-12-17 21:00:35",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22812509/record/63022661/thumbnail/image_480.jpg"
