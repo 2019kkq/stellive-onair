@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:41:59+09:00",
+ "updatedAt": "2026-12-17T21:20:20+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -78,10 +78,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22806649/record/63013549/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "목 아끼기 챌린지 1일차",
-   "start": "2026-12-16 15:29:54",
-   "category": ""
+   "status": "live",
+   "title": "졸려어어어어",
+   "start": "2026-12-17 21:00:35",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22812509/record/63022661/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
