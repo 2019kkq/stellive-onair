@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:49:35+09:00",
+ "updatedAt": "2026-12-18T01:27:19+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,11 +14,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "미워도 다시 한 번",
    "start": "2026-12-17 20:20:38",
-   "category": "끝나지않는NowLoading",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22811154/record/63020584/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -27,11 +26,10 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
+   "status": "off",
    "title": "7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)",
    "start": "2026-12-17 18:29:18",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22807488/record/63014916/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -42,9 +40,9 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "메뿌리 듀블할까 호영할까",
+   "title": "듀뿌키",
    "start": "2026-12-17 17:00:39",
-   "category": "메이플스토리",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22805968/record/63012184/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
