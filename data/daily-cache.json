@@ -4494,6 +4494,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167782"
    }
+  },
+  "1167822": {
+   "menuId": 429,
+   "written": "2026-12-17T14:16:37+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!",
+   "body": "6:00 에 만나욧 🐷🩷 \n 이따 보쟈",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!",
+    "start": "2026-12-17T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167822"
+   }
   }
  }
 }
