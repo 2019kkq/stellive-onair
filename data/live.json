@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T20:02:05+09:00",
+ "updatedAt": "2026-12-17T20:41:59+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "야구공 주운 게임",
+   "title": "X스오 하세기",
    "start": "2026-12-17 17:33:57",
-   "category": "볼 보이 시뮬레이터",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22806405/record/63013013/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -15,10 +15,11 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "인생이참힘들지요그럴땐",
-   "start": "2026-12-15 19:28:15",
-   "category": ""
+   "status": "live",
+   "title": "콘ㅁㄱ서트 3일 전애 비상사태 발생",
+   "start": "2026-12-17 20:20:38",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22811154/record/63020584/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
