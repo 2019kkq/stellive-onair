@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-17T16:53:15+09:00",
+ "updatedAt": "2026-12-17T17:41:46+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "롤 마이크 키기 ㅋㅌ",
-   "start": "2026-12-16 18:23:03",
-   "category": ""
+   "status": "live",
+   "title": "스텔 친구들에게 게임 선물 해주기 ㅋ",
+   "start": "2026-12-17 17:33:57",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22806405/record/63013013/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -33,16 +34,18 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "실버팰리스 찍먹!",
-   "start": "2026-12-14 16:43:28",
-   "category": ""
+   "status": "live",
+   "title": "저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저 왔어요 !! 저",
+   "start": "2026-12-17 16:58:03",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22805880/record/63012076/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "뇌장착 여우신",
-   "start": "2026-12-16 17:59:26",
-   "category": ""
+   "status": "live",
+   "title": "하ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ위",
+   "start": "2026-12-17 17:00:39",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22805968/record/63012184/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -51,10 +54,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "장마군님한테 실전 영국영어 배우는중 ㅋㅋ (w. 린, 티뭉님, 장마군님)",
-   "start": "2026-12-15 16:00:52",
-   "category": ""
+   "status": "live",
+   "title": "마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ",
+   "start": "2026-12-17 17:00:46",
+   "category": "마법소녀의 마녀재판",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22805974/record/63012192/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
