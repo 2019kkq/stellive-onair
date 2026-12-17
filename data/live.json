@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T15:55:41+09:00",
+ "updatedAt": "2026-12-17T16:53:15+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -21,7 +21,7 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "X털",
+   "title": "공포의 야키니쿠.....",
    "start": "2026-12-17 14:49:57",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22804212/record/63008932/thumbnail/image_480.jpg"
@@ -57,10 +57,11 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "마르코프로 후열",
-   "start": "2026-12-16 18:03:47",
-   "category": ""
+   "status": "live",
+   "title": "소환수를 부리는 못말리는 배쭈양",
+   "start": "2026-12-17 16:23:56",
+   "category": "메이플스토리",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22805443/record/63011453/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
