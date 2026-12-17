@@ -4462,6 +4462,22 @@
    "subject": "선물 추전 ~!",
    "body": "",
    "record": null
+  },
+  "1167749": {
+   "menuId": 251,
+   "written": "2026-12-17T10:18:46+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 7시쯤에 옵니다! \n 오늘은 멤버들이랑 \n 멧챠 코와이한 게임을 할거에용 \n 좀 이따 봐요 쿠리미들!! \n (그리고 18~20일은 휴방이에요!)",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-20T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167749"
+   }
   }
  }
 }
