@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T04:18:00+09:00",
+ "updatedAt": "2026-12-18T04:54:51+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -74,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "여섯잎클로버 찾을 수 있을지도...",
    "start": "2026-12-17 18:30:46",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22807540/record/63015050/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
