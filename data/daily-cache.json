@@ -4526,6 +4526,64 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167832"
    }
+  },
+  "1167868": {
+   "menuId": 253,
+   "written": "2026-12-17T15:34:16+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "4시 30분에 오겠습니댜아ㅏ 좀따봐요오!!! \n 오늘은 7시에 합방 있어요!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-17T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167868"
+   }
+  },
+  "1167860": {
+   "menuId": 130,
+   "written": "2026-12-17T15:31:12+09:00",
+   "readable": false,
+   "subject": "스텔라이브 공식 카페 게시판 개편 및 크리에이터 카페 전환 안내",
+   "body": "",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "스텔라이브 공식 카페 게시판 개편 및 크리에이터 카페 전환 안내",
+    "start": "2026-12-17T15:31:12+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860"
+   }
+  },
+  "1167856": {
+   "menuId": 152,
+   "written": "2026-12-17T15:26:04+09:00",
+   "readable": false,
+   "subject": "땁삐입니댯",
+   "body": "",
+   "record": null
+  },
+  "1167847": {
+   "menuId": 432,
+   "written": "2026-12-17T15:20:07+09:00",
+   "readable": true,
+   "subject": "오늘은 ㅠㅠㅠㅜㅜ",
+   "body": "오늘은 휴방이에요 여러분😭 \n 목요일 무사히 보내구 우리는 내일 만나요오 \n 💛💛💛💛",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "휴방 · 오늘은 ㅠㅠㅠㅜㅜ",
+    "start": "2026-12-17T15:20:07+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167847"
+   }
   }
  }
 }
