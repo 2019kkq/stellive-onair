@@ -4651,6 +4651,22 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1168211",
     "timeUnknown": true
    }
+  },
+  "1168292": {
+   "menuId": 430,
+   "written": "2026-12-17T17:59:45+09:00",
+   "readable": true,
+   "subject": "오늘 방송 공지",
+   "body": "호치들 마니 기다려찌 ㅜㅜ \n 원래 오늘 낮에 일정 하나 하구, \n 저녁쯤에 오려구했었는데 \n 이게 좀 마니 늦어져떠🥺 \n 9:00에 오께요!!!! \n 기다려조서 고마워 \n 오늘만 늦게오께요 \n 보링 애플 드립니다🍎",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘 방송 공지",
+    "start": "2026-12-17T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1168292"
+   }
   }
  }
 }

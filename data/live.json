@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T17:41:46+09:00",
+ "updatedAt": "2026-12-17T18:30:04+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "스텔 친구들에게 게임 선물 해주기 ㅋ",
+   "title": "ㅈ 토르",
    "start": "2026-12-17 17:33:57",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22806405/record/63013013/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -22,16 +22,17 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "공포의 야키니쿠.....",
+   "title": "축구장 벗겨진 페인트 ... 그리고 마시로",
    "start": "2026-12-17 14:49:57",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22804212/record/63008932/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "붕스 남은 앰포리어스 밀기",
-   "start": "2026-12-16 18:18:05",
-   "category": ""
+   "status": "live",
+   "title": "7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)",
+   "start": "2026-12-17 18:29:18",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22807488/record/63014916/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -42,7 +43,7 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "하ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ위",
+   "title": "[광고] 크랙!! 여우신이 아카데미에 소환수로 빙의했다!!",
    "start": "2026-12-17 17:00:39",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22805968/record/63012184/thumbnail/image_480.jpg"
@@ -68,10 +69,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22805443/record/63011453/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "오랜만에 스텔마꾸끼",
-   "start": "2026-12-16 15:21:51",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세요",
+   "start": "2026-12-17 17:52:17",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22806649/record/63013549/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
