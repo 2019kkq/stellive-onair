@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T23:21:01+09:00",
+ "updatedAt": "2026-12-18T00:08:23+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "X스오 하세기",
    "start": "2026-12-17 17:33:57",
-   "category": "리그 오브 레전드",
+   "category": "음악/노래",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22806405/record/63013013/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -31,14 +31,14 @@
    "status": "live",
    "title": "7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)",
    "start": "2026-12-17 18:29:18",
-   "category": "리그 오브 레전드",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22807488/record/63014916/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "뉴비 받아라 ~",
+   "title": "흑흑ㅎ긓ㄱ흑ㅎㄱ흑ㅎㄱ흑흑ㅎㄱ흑ㅎ 너무 슬퍼서 바스라진 따비에요..",
    "start": "2026-12-17 16:58:03",
-   "category": "메이플스토리",
+   "category": "실버 팰리스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22805880/record/63012076/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -49,11 +49,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22805968/record/63012184/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "증칼 조금만",
    "start": "2026-12-17 18:56:29",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22808079/record/63015999/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
@@ -69,17 +68,16 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22805443/record/63011453/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
-   "title": "X털",
+   "status": "off",
+   "title": "재미써따",
    "start": "2026-12-17 17:52:17",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22806649/record/63013549/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
    "title": "아줌마가 뭐가 좋다고..^^*~",
    "start": "2026-12-17 21:00:35",
-   "category": "슬리더리오",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22812509/record/63022661/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
