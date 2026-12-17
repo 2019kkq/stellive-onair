@@ -4478,6 +4478,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167749"
    }
+  },
+  "1167782": {
+   "menuId": 431,
+   "written": "2026-12-17T12:12:34+09:00",
+   "readable": true,
+   "subject": "목요일 ! !",
+   "body": "오늘은.. 오후 6:30 생방송이에요!! \n 7시에는 공겜합방이 잇습니다👻🕸️ \n 오후 잘 보내구서 밥도 맛잇게 먹구! \n 저녁방송으로 만나요 도릿!!🔥",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "목요일 ! ! · 방송 예정",
+    "start": "2026-12-17T18:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167782"
+   }
   }
  }
 }
