@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:27:19+09:00",
+ "updatedAt": "2026-12-18T02:13:35+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -39,11 +39,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22805880/record/63012076/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "듀뿌키",
    "start": "2026-12-17 17:00:39",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22805968/record/63012184/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -78,9 +77,9 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "히요리 갤러리 오픈",
+   "title": "듀오링고 공포 게임 . .....",
    "start": "2026-12-17 18:30:46",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22807540/record/63015050/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
