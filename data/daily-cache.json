@@ -4510,6 +4510,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167822"
    }
+  },
+  "1167832": {
+   "menuId": 252,
+   "written": "2026-12-17T14:46:01+09:00",
+   "readable": true,
+   "subject": "5시 방송입니다~",
+   "body": "안녕 침대에서 일어나야지 생각만 1시간째 하고 미동도 없는 하나코 나나입니다 \n 오늘 마마재할건데요 \n 5시에오겠습니다 \n 아 밥뭐먹지 이게 요즘 제일 어려운 난제같아요 \n 나중에 봅시다 여유있으시면 메뉴추천좀 해주세요",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "5시 방송입니다~",
+    "start": "2026-12-17T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167832"
+   }
   }
  }
 }
