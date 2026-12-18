@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T13:58:12+09:00",
+ "updatedAt": "2026-12-18T14:41:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -50,10 +50,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "마마재 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ",
-   "start": "2026-12-17 17:00:46",
-   "category": ""
+   "status": "live",
+   "title": "오늘은 낮방이야~",
+   "start": "2026-12-18 14:30:45",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22822034/record/63035553/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
