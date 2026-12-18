@@ -4723,6 +4723,46 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169278"
    }
+  },
+  "1169339": {
+   "menuId": 432,
+   "written": "2026-12-18T16:01:10+09:00",
+   "readable": true,
+   "subject": "오늘!!",
+   "body": "5시에 올께요오 \n 좀 이따 보자요옹!!!😚💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!! · 방송 예정",
+    "start": "2026-12-18T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169339"
+   }
+  },
+  "1169321": {
+   "menuId": 253,
+   "written": "2026-12-18T15:46:17+09:00",
+   "readable": true,
+   "subject": "오늘 방송!!",
+   "body": "4시에 올게요오오!! 좀따봐요옹 \n 지금 밥먹뉸즁!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송!!",
+    "start": "2026-12-18T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169321"
+   }
+  },
+  "1169314": {
+   "menuId": 152,
+   "written": "2026-12-18T15:39:45+09:00",
+   "readable": false,
+   "subject": "하아아잇 따비입니댯",
+   "body": "",
+   "record": null
   }
  }
 }
