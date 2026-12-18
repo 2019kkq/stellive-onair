@@ -13,6 +13,15 @@
    "kind": "schedule",
    "official": false,
    "name": "코가네 랑",
+   "title": "오늘방송은요!!!!!!!",
+   "start": "2026-12-18T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169216"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
    "title": "오늘 방송 공지",
    "start": "2026-12-17T21:00:00+09:00",
    "minutes": null,
@@ -384,5 +393,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-18T10:49:38+09:00"
+ "updatedAt": "2026-12-18T13:58:12+09:00"
 }

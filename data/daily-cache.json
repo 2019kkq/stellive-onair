@@ -4683,6 +4683,30 @@
    "subject": "2026. 12. 17.",
    "body": "",
    "record": null
+  },
+  "1169216": {
+   "menuId": 430,
+   "written": "2026-12-18T13:48:06+09:00",
+   "readable": true,
+   "subject": "오늘방송은요!!!!!!!",
+   "body": "4:30에 옵니닷 \n 이따보쟈 호치얌😝‼️",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘방송은요!!!!!!!",
+    "start": "2026-12-18T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169216"
+   }
+  },
+  "1169211": {
+   "menuId": 252,
+   "written": "2026-12-18T13:40:29+09:00",
+   "readable": true,
+   "subject": "오늘 2시 30분!",
+   "body": "굿모닝 오늘은 낮방 잠시 할 것 같아용 \n 밥 먹고 달려가깨",
+   "record": null
   }
  }
 }
