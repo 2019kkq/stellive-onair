@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:58:36+09:00",
+ "updatedAt": "2026-12-19T01:37:05+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -82,11 +82,10 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "짠!!!! 짠!!!!!! 짜....짠~~ ㅎㅎ",
    "start": "2026-12-18 16:58:14",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22823866/record/63039255/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
