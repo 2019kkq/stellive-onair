@@ -4763,6 +4763,23 @@
    "subject": "하아아잇 따비입니댯",
    "body": "",
    "record": null
+  },
+  "1169396": {
+   "menuId": 250,
+   "written": "2026-12-18T17:05:12+09:00",
+   "readable": true,
+   "subject": "오느른 휴방!!!",
+   "body": "오늘은 휴방임니다!!! \n 목도 좀 쉬고 일도 좀 하고! \n 콘서트에서 보자 나리씨 \n 밥 잘 챙겨머꼬 잘 보내고 있어 \n 이따 저나하자요🤔",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오느른 휴방!!!",
+    "start": "2026-12-18T17:05:12+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169396"
+   }
   }
  }
 }

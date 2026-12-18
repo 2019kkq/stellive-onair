@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:35:11+09:00",
+ "updatedAt": "2026-12-18T17:27:17+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "ㄴ냔얀야",
-   "start": "2026-12-17 14:49:57",
-   "category": ""
+   "status": "live",
+   "title": "안넝하세요어",
+   "start": "2026-12-18 16:46:49",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22823734/record/63039041/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -71,7 +72,7 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "랑이와찌이이이",
+   "title": "J-POP 노래 월드컵!!!",
    "start": "2026-12-18 16:30:35",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22823538/record/63038744/thumbnail/image_480.jpg"
@@ -83,10 +84,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "오랜만에 마끼끼 [히히 홍련화 많이 들어주세요!!]",
-   "start": "2026-12-16 17:29:38",
-   "category": ""
+   "status": "live",
+   "title": "하? 난닷떼? 우리 벌써 두 달이라구?",
+   "start": "2026-12-18 16:58:14",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22823866/record/63039255/thumbnail/image_480.jpg"
   }
  }
 }
