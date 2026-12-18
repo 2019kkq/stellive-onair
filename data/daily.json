@@ -10,6 +10,15 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167749"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "금요일 . . ! ! · 방송 예정",
+   "start": "2026-12-18T23:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169467"
+  },
+  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -430,5 +439,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-18T18:18:36+09:00"
+ "updatedAt": "2026-12-18T19:06:55+09:00"
 }
