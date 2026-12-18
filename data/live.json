@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T22:50:03+09:00",
+ "updatedAt": "2026-12-18T23:33:57+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,11 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "늙크크도 메이플 관광이 가능합니까",
    "start": "2026-12-18 17:54:56",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22824700/record/63040858/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
