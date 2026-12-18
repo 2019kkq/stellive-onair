@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:27:17+09:00",
+ "updatedAt": "2026-12-18T18:18:36+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,11 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "실버 팰리스!",
-   "start": "2026-12-14 11:55:07",
-   "category": ""
+   "status": "live",
+   "title": "늙크크도 메이플 관광이 가능합니까",
+   "start": "2026-12-18 17:54:56",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22824700/record/63040858/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -21,9 +22,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "안넝하세요어",
+   "title": "기차에서 괴물 가려내는 게임",
    "start": "2026-12-18 16:46:49",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22823734/record/63039041/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -52,9 +53,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "오늘은 낮방이야~ 깡깡까앙",
+   "title": "오늘은 낮방이야~",
    "start": "2026-12-18 14:30:45",
-   "category": "포지택스",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22822034/record/63035553/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -85,9 +86,9 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "하? 난닷떼? 우리 벌써 두 달이라구?",
+   "title": "짠!!!! 짠!!!!!! 짜....짠~~ ㅎㅎ",
    "start": "2026-12-18 16:58:14",
-   "category": "저스트 채팅",
+   "category": "퓨키 가디스 샷 트릭",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22823866/record/63039255/thumbnail/image_480.jpg"
   }
  }
