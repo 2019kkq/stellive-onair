@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:15:49+09:00",
+ "updatedAt": "2026-12-19T02:51:15+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -56,11 +56,10 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "도망 아닙니다. 동의합니다, 빨리 끝내고 메이플 재획 하겠습니다",
    "start": "2026-12-18 16:03:45",
-   "category": "끝나지않는NowLoading",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22823235/record/63038265/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
