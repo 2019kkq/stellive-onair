@@ -19,6 +19,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170213"
   },
   {
+   "kind": "notice",
+   "official": true,
+   "name": "스텔라이브",
+   "title": "STELLIVE : OUR LITTLE CHRISTMAS D-1!",
+   "start": "2026-12-19T19:00:54+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170442"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "토키노 메리",
@@ -372,5 +382,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-19T16:26:21+09:00"
+ "updatedAt": "2026-12-19T19:03:19+09:00"
 }
