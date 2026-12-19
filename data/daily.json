@@ -13,6 +13,15 @@
    "kind": "schedule",
    "official": false,
    "name": "하나요 히요리",
+   "title": "토요일 ! ! · 방송 예정",
+   "start": "2026-12-19T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170213"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
    "title": "금요일 . . ! ! · 방송 예정",
    "start": "2026-12-18T23:00:00+09:00",
    "minutes": null,
@@ -355,5 +364,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-19T09:00:32+09:00"
+ "updatedAt": "2026-12-19T13:36:53+09:00"
 }
