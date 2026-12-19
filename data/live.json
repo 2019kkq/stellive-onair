@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:26:21+09:00",
+ "updatedAt": "2026-12-19T17:10:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -63,9 +63,9 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세요",
+   "title": "드디어 산나비 !!!!!!!!!",
    "start": "2026-12-19 16:23:02",
-   "category": "저스트 채팅",
+   "category": "산나비",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22842826/record/63115153/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
@@ -82,10 +82,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "짠!!!! 짠!!!!!! 짜....짠~~ ㅎㅎ",
-   "start": "2026-12-18 16:58:14",
-   "category": ""
+   "status": "live",
+   "title": "극T의 마이리틀퍼피. 울 일이 있나?",
+   "start": "2026-12-19 16:36:35",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22843007/record/63115940/thumbnail/image_480.jpg"
   }
  }
 }
