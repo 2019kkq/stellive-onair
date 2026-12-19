@@ -4829,6 +4829,38 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170213"
    }
+  },
+  "1170299": {
+   "menuId": 432,
+   "written": "2026-12-19T15:18:30+09:00",
+   "readable": true,
+   "subject": "오늘은!!",
+   "body": "4시 30분에 올게요오!! \n 조금 이따 만나요!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘은!! · 방송 예정",
+    "start": "2026-12-19T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170299"
+   }
+  },
+  "1170293": {
+   "menuId": 429,
+   "written": "2026-12-19T15:10:58+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!!",
+   "body": "4:30 에 만나요 ! 🐷 \n ㅎ.ㅎ.ㅎ",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!!",
+    "start": "2026-12-19T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170293"
+   }
   }
  }
 }
