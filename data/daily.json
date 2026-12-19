@@ -103,15 +103,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169216"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방송!!",
-   "start": "2026-12-18T16:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169321"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -382,5 +373,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-19T19:03:19+09:00"
+ "updatedAt": "2026-12-20T04:20:03+09:00"
 }
