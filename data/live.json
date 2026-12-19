@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:44:40+09:00",
+ "updatedAt": "2026-12-19T23:14:48+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -82,11 +82,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22847463/record/63123730/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "잡지식 월드컵...",
    "start": "2026-12-19 16:36:35",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22843007/record/63115940/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
