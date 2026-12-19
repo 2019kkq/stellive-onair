@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:10:32+09:00",
+ "updatedAt": "2026-12-19T17:51:23+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -85,7 +85,7 @@
    "status": "live",
    "title": "극T의 마이리틀퍼피. 울 일이 있나?",
    "start": "2026-12-19 16:36:35",
-   "category": "저스트 채팅",
+   "category": "마이 리틀 퍼피",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22843007/record/63115940/thumbnail/image_480.jpg"
   }
  }
