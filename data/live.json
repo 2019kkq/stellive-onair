@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:14:31+09:00",
+ "updatedAt": "2026-12-19T22:06:41+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -83,9 +83,9 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "극T의 마이리틀퍼피. 울 일이 있나?",
+   "title": "잡지식 월드컵...",
    "start": "2026-12-19 16:36:35",
-   "category": "마이 리틀 퍼피",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22843007/record/63115940/thumbnail/image_480.jpg"
   }
  }
