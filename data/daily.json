@@ -85,15 +85,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169396"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘!! · 방송 예정",
-   "start": "2026-12-18T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169339"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -364,5 +355,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-20T04:52:14+09:00"
+ "updatedAt": "2026-12-20T05:20:07+09:00"
 }
