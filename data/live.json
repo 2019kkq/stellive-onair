@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:20:07+09:00",
+ "updatedAt": "2026-12-20T05:54:37+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -74,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "크 헉",
    "start": "2026-12-19 20:00:33",
-   "category": "리그 오브 레전드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22847463/record/63123730/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
