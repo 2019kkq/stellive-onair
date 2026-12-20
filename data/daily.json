@@ -59,24 +59,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170442"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘은!! · 방송 예정",
-   "start": "2026-12-19T16:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170299"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-12-19T16:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170293"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "시즈키 토아",
@@ -357,5 +339,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-21T00:40:31+09:00"
+ "updatedAt": "2026-12-21T04:45:09+09:00"
 }
