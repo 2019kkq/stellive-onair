@@ -12,11 +12,66 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 21일 방송 일정!",
+   "start": "2026-12-21T19:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173734"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "토키노 메리",
+   "title": "오늘!! · 방송 예정",
+   "start": "2026-12-21T17:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173737"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!!",
+   "start": "2026-12-21T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173732"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘 방송!-!",
+   "start": "2026-12-21T16:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173728"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나코 나나",
    "title": "안뇽~ 오늘은용 · 방송 예정",
    "start": "2026-12-21T16:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173706"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송!",
+   "start": "2026-12-21T16:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173742"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아라하시 타비",
+   "title": "오늘 방송은",
+   "start": "2026-12-21T15:07:04+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173723",
+   "timeUnknown": true
   },
   {
    "kind": "schedule",
@@ -338,5 +393,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-21T14:41:49+09:00"
+ "updatedAt": "2026-12-21T15:42:25+09:00"
 }
