@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-21T15:42:25+09:00",
+ "updatedAt": "2026-12-21T17:05:35+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "X스오 하세기",
-   "start": "2026-12-17 17:33:57",
-   "category": ""
+   "status": "live",
+   "title": "크리스마스 콘서트 어땠어요!!!!",
+   "start": "2026-12-21 16:03:05",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22877828/record/63212341/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -14,16 +15,18 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "미워도 다시 한 번",
-   "start": "2026-12-17 20:20:38",
-   "category": ""
+   "status": "live",
+   "title": "평생오므리면서살게요 그래도 썰은 풀게요",
+   "start": "2026-12-21 16:49:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22878275/record/63213078/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "미야옹",
-   "start": "2026-12-18 16:46:49",
-   "category": ""
+   "status": "live",
+   "title": "콘서트 잼게 봐주셔서 고맙습니댜아",
+   "start": "2026-12-21 16:38:01",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22878174/record/63212917/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -50,28 +53,32 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "오늘은 낮방이야~",
-   "start": "2026-12-18 14:30:45",
-   "category": ""
+   "status": "live",
+   "title": "세상의 싸이코패스들을 모아 재판하다",
+   "start": "2026-12-21 16:00:38",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22877770/record/63212268/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "도망 아닙니다. 동의합니다, 빨리 끝내고 메이플 재획 하겠습니다",
-   "start": "2026-12-18 16:03:45",
-   "category": ""
+   "status": "live",
+   "title": "어제 콘서트 마치고 온 용사",
+   "start": "2026-12-21 15:53:35",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22877626/record/63212077/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "드디어 산나비 !!!!!!!!!",
-   "start": "2026-12-19 16:23:02",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세요",
+   "start": "2026-12-21 16:31:06",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22878106/record/63212793/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "J-POP 노래 월드컵!!!",
-   "start": "2026-12-18 16:30:35",
-   "category": ""
+   "status": "live",
+   "title": "좀 더 예쁜 웃음을 보여줘 🧡",
+   "start": "2026-12-21 16:30:29",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22878092/record/63212774/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",

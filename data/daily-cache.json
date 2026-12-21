@@ -5099,6 +5099,23 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173723",
     "timeUnknown": true
    }
+  },
+  "1173866": {
+   "menuId": 149,
+   "written": "2026-12-21T16:44:09+09:00",
+   "readable": false,
+   "subject": "오늘 뱡송",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "오늘 뱡송 · 방송 예정",
+    "start": "2026-12-21T16:44:09+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173866",
+    "timeUnknown": true
+   }
   }
  }
 }
