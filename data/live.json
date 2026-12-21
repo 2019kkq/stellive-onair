@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:19:11+09:00",
+ "updatedAt": "2026-12-22T04:14:33+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -56,11 +56,10 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "재획하러 다시왔어요",
    "start": "2026-12-21 15:53:35",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22877626/record/63212077/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -75,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "동전소리가 좋네에....",
    "start": "2026-12-21 20:30:37",
-   "category": "빌스 머스트 비 페이드",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22883532/record/63221789/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
