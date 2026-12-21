@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:54:09+09:00",
+ "updatedAt": "2026-12-21T20:39:15+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -24,9 +24,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "냄새나는 비키니시티",
+   "title": "내가 그냥 게 잡는 게장수여? 사람을 멀로보고",
    "start": "2026-12-21 16:38:01",
-   "category": "종합 게임",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22878174/record/63212917/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -44,10 +44,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22879371/record/63215077/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "듀뿌키",
-   "start": "2026-12-17 17:00:39",
-   "category": ""
+   "status": "live",
+   "title": "팡파라ㅏ파라파ㅏ팡파레팡파레",
+   "start": "2026-12-21 20:01:09",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22882603/record/63220258/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -64,7 +65,7 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "드디어 재획하자",
+   "title": "재획하러 다시왔어요",
    "start": "2026-12-21 15:53:35",
    "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22877626/record/63212077/thumbnail/image_480.jpg"
@@ -73,7 +74,7 @@
    "status": "live",
    "title": "콜옵 !!!!!!",
    "start": "2026-12-21 16:31:06",
-   "category": "콜 오브 듀티 4: 모던 워페어"
+   "category": "콜 오브 듀티: 모던 워페어 4"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
@@ -82,10 +83,11 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "크 헉",
-   "start": "2026-12-19 20:00:33",
-   "category": ""
+   "status": "live",
+   "title": "월요리방송하나요?",
+   "start": "2026-12-21 20:30:37",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22883532/record/63221789/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
