@@ -4969,6 +4969,39 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173612"
    }
+  },
+  "1173706": {
+   "menuId": 252,
+   "written": "2026-12-21T14:39:09+09:00",
+   "readable": true,
+   "subject": "안뇽~ 오늘은용",
+   "body": "4시에 올게용 \n 어제 즐겁게 보낸 이야기를 하자",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "안뇽~ 오늘은용 · 방송 예정",
+    "start": "2026-12-21T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173706"
+   }
+  },
+  "1173680": {
+   "menuId": 134,
+   "written": "2026-12-21T14:00:43+09:00",
+   "readable": false,
+   "subject": "오늘 월요일 방송 공쥐",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 월요일 방송 공쥐",
+    "start": "2026-12-21T14:00:43+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173680",
+    "timeUnknown": true
+   }
   }
  }
 }
