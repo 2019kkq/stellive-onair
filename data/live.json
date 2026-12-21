@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-21T17:05:35+09:00",
+ "updatedAt": "2026-12-21T18:03:39+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "크리스마스 콘서트 어땠어요!!!!",
+   "title": "스텔 3디 무대 월드컵",
    "start": "2026-12-21 16:03:05",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22877828/record/63212341/thumbnail/image_480.jpg"
@@ -23,9 +23,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "콘서트 잼게 봐주셔서 고맙습니댜아",
+   "title": "황무지에서 낚시 하는 게임",
    "start": "2026-12-21 16:38:01",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22878174/record/63212917/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -35,10 +35,11 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "흑흑ㅎ긓ㄱ흑ㅎㄱ흑ㅎㄱ흑흑ㅎㄱ흑ㅎ 너무 슬퍼서 바스라진 따비에요..",
-   "start": "2026-12-17 16:58:03",
-   "category": ""
+   "status": "live",
+   "title": "✨STELLIVE - FANFARE!✨",
+   "start": "2026-12-21 18:01:03",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22879371/record/63215077/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -54,30 +55,29 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "세상의 싸이코패스들을 모아 재판하다",
+   "title": "1500피스 앨범커버 퍼즐",
    "start": "2026-12-21 16:00:38",
-   "category": "저스트 채팅",
+   "category": "퍼즐 투게더",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22877770/record/63212268/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "어제 콘서트 마치고 온 용사",
+   "title": "드디어 재획하자",
    "start": "2026-12-21 15:53:35",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22877626/record/63212077/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세요",
+   "title": "콜옵 !!!!!!",
    "start": "2026-12-21 16:31:06",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22878106/record/63212793/thumbnail/image_480.jpg"
+   "category": "콜 오브 듀티 4: 모던 워페어"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "좀 더 예쁜 웃음을 보여줘 🧡",
+   "title": "똔무쨔 💩🪠",
    "start": "2026-12-21 16:30:29",
-   "category": "저스트 채팅",
+   "category": "토일렛 8",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22878092/record/63212774/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -87,10 +87,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "잡지식 월드컵...",
-   "start": "2026-12-19 16:36:35",
-   "category": ""
+   "status": "live",
+   "title": "좋은 저녁이다>< 💛6시 명조 커버곡 공개💛",
+   "start": "2026-12-21 17:27:43",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22878783/record/63213962/thumbnail/image_480.jpg"
   }
  }
 }

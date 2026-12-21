@@ -3,6 +3,15 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-21T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173972"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나요 히요리",
    "title": "월요일 ! ! · 방송 예정",
    "start": "2026-12-21T20:30:00+09:00",
@@ -17,6 +26,15 @@
    "start": "2026-12-21T19:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173734"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "이나리!!!!!! 시간수정 · 방송 예정",
+   "start": "2026-12-21T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173967"
   },
   {
    "kind": "schedule",
@@ -383,5 +401,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-21T17:05:44+09:00"
+ "updatedAt": "2026-12-21T18:03:49+09:00"
 }
