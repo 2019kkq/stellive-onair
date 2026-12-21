@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-21T21:27:27+09:00",
+ "updatedAt": "2026-12-21T22:37:46+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "스텔 3디 무대 월드컵",
+   "title": "우리는우리",
    "start": "2026-12-21 16:03:05",
-   "category": "저스트 채팅",
+   "category": "음악/노래",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22877828/record/63212341/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -23,17 +23,16 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22878275/record/63213078/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "호앵",
    "start": "2026-12-21 16:38:01",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22878174/record/63212917/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
    "title": "콘서트 준비 썰풀이, 후야님과 듀엣을 하게된 이유.??",
    "start": "2026-12-21 19:21:40",
-   "category": "저스트 채팅",
+   "category": "전략적 팀 전투",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22881233/record/63218258/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -45,9 +44,9 @@
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "팡파라ㅏ파라파ㅏ팡파레팡파레",
+   "title": "6석펫 만들기;;;;;;;;;;;;;;;;;;;;;;;;;;;",
    "start": "2026-12-21 20:01:09",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22882603/record/63220258/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
@@ -58,11 +57,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22884490/record/63223275/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "1500피스 앨범커버 퍼즐",
    "start": "2026-12-21 16:00:38",
-   "category": "퍼즐 투게더",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22877770/record/63212268/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
@@ -85,16 +83,16 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "월요리방송하나요?",
+   "title": "제가 앞장설께요,",
    "start": "2026-12-21 20:30:37",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22883532/record/63221789/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "명조pv 월드컵!! 💛명조 커버곡 많관부!!💛",
+   "title": "스텔 마끼끼!!! 💛명조 커버곡 많관부!!💛",
    "start": "2026-12-21 17:27:43",
-   "category": "명조:워더링 웨이브",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22878783/record/63213962/thumbnail/image_480.jpg"
   }
  }
