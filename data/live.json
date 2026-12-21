@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:00:44+09:00",
+ "updatedAt": "2026-12-21T19:54:09+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -9,10 +9,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22877828/record/63212341/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "늙크크도 메이플 관광이 가능합니까",
-   "start": "2026-12-18 17:54:56",
-   "category": ""
+   "status": "live",
+   "title": "콘서트.. 어땠나요...헤헤...하하...히히....☃️❄️",
+   "start": "2026-12-21 19:22:43",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22881259/record/63218304/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
@@ -29,16 +30,17 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22878174/record/63212917/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "7시 멧챠무서운 메챠공겜합방 (w. 스텔애들)",
-   "start": "2026-12-17 18:29:18",
-   "category": ""
+   "status": "live",
+   "title": "콘서트 준비 썰풀이, 후야님과 듀엣을 하게된 이유.??",
+   "start": "2026-12-21 19:21:40",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22881233/record/63218258/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "✨STELLIVE - FANFARE!✨",
+   "title": "✨쌀먹한 200으로 호영키우기 !✨",
    "start": "2026-12-21 18:01:03",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22879371/record/63215077/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -74,11 +76,10 @@
    "category": "콜 오브 듀티 4: 모던 워페어"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "똔무쨔 💩🪠",
    "start": "2026-12-21 16:30:29",
-   "category": "토일렛 8",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22878092/record/63212774/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
