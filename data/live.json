@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-21T22:37:46+09:00",
+ "updatedAt": "2026-12-21T23:28:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "우리는우리",
    "start": "2026-12-21 16:03:05",
-   "category": "음악/노래",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22877828/record/63212341/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
-   "title": "콘서트.. 어땠나요...헤헤...하하...히히....☃️❄️",
+   "title": "김밥먹으면서 실버팰리스 메인스밀기☃️❄️",
    "start": "2026-12-21 19:22:43",
-   "category": "저스트 채팅",
+   "category": "실버 팰리스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22881259/record/63218304/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
@@ -53,7 +53,7 @@
    "status": "live",
    "title": "오호호~ 메리크리스마스되기4일전~",
    "start": "2026-12-21 21:00:31",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22884490/record/63223275/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
@@ -71,9 +71,10 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "콜옵 !!!!!!",
+   "title": "콜옵 끝 !!!!!!",
    "start": "2026-12-21 16:31:06",
-   "category": "콜 오브 듀티: 모던 워페어 4"
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22878106/record/63212793/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
@@ -92,7 +93,7 @@
    "status": "live",
    "title": "스텔 마끼끼!!! 💛명조 커버곡 많관부!!💛",
    "start": "2026-12-21 17:27:43",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22878783/record/63213962/thumbnail/image_480.jpg"
   }
  }
