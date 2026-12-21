@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:11:14+09:00",
+ "updatedAt": "2026-12-22T01:58:53+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -27,18 +27,16 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
+   "status": "off",
    "title": "콘서트 준비 썰풀이, 후야님과 듀엣을 하게된 이유.??",
    "start": "2026-12-21 19:21:40",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22881233/record/63218258/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "✨쌀먹한 200으로 호영키우기 !✨",
    "start": "2026-12-21 18:01:03",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22879371/record/63215077/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
@@ -48,11 +46,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22882603/record/63220258/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "오호호~ 메리크리스마스되기4일전~",
    "start": "2026-12-21 21:00:31",
-   "category": "마인크래프트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22884490/record/63223275/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
@@ -90,7 +87,7 @@
    "status": "live",
    "title": "스텔 마끼끼!!! 💛명조 커버곡 많관부!!💛",
    "start": "2026-12-21 17:27:43",
-   "category": "마인크래프트",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22878783/record/63213962/thumbnail/image_480.jpg"
   }
  }
