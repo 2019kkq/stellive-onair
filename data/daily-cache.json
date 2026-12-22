@@ -5164,6 +5164,23 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173967"
    }
+  },
+  "1174941": {
+   "menuId": 130,
+   "written": "2026-12-22T12:00:09+09:00",
+   "readable": false,
+   "subject": "2026 시즈키 토아 생일 한정 굿즈 판매 마감 임박 안내",
+   "body": "",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "시즈키 토아",
+    "title": "2026 시즈키 토아 생일 한정 굿즈 판매 마감 임박 안내",
+    "start": "2026-12-22T12:00:09+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
+   }
   }
  }
 }
