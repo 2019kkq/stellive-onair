@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:30:37+09:00",
+ "updatedAt": "2026-12-22T21:16:08+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -15,10 +15,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22895497/record/63238775/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "메이플 직업 고르기",
-   "start": "2026-12-21 16:49:28",
-   "category": ""
+   "status": "live",
+   "title": "나 안면근육돌아왔어",
+   "start": "2026-12-22 20:32:11",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22900886/record/63247940/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -48,17 +49,17 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22895539/record/63238823/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "오호호~ 메리크리스마스되기4일전~",
-   "start": "2026-12-21 21:00:31",
-   "category": ""
+   "status": "live",
+   "title": "낮잠자고 코가 막혀도 쌀먹하는",
+   "start": "2026-12-22 20:59:03",
+   "category": "종합 게임",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22901636/record/63249160/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹",
    "start": "2026-12-22 14:59:50",
-   "category": "실버 팰리스",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22894064/record/63236592/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
@@ -76,9 +77,9 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "좋은 저녁!!!!!!!",
+   "title": "무섭지 않습니다.",
    "start": "2026-12-22 20:00:14",
-   "category": "저스트 채팅",
+   "category": "더 캐빈 팩토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22899683/record/63246030/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {

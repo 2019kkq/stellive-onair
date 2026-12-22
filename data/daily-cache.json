@@ -5350,6 +5350,22 @@
    "subject": "안뇽",
    "body": "",
    "record": null
+  },
+  "1175325": {
+   "menuId": 431,
+   "written": "2026-12-22T20:42:04+09:00",
+   "readable": true,
+   "subject": "긴급 공지 !",
+   "body": "오늘 9시 방송 > 9:30 방송에서 만나요 여러분!! \n 급하게 마무리할 일로 ㅠㅡㅠ 미안해요 도리..! \n 잘 끝내구서 올께요!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "긴급 공지 ! · 방송 예정",
+    "start": "2026-12-22T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175325"
+   }
   }
  }
 }
