@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:16:08+09:00",
+ "updatedAt": "2026-12-22T22:26:11+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -9,14 +9,14 @@
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
-   "title": "아주르 프로밀리아 신캐 치요 만나러 가기☃️❄️",
+   "title": "매일김밥먹음☃️❄️",
    "start": "2026-12-22 16:59:30",
-   "category": "아주르 프로밀리아",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22895497/record/63238775/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "나 안면근육돌아왔어",
+   "title": "메이플사변",
    "start": "2026-12-22 20:32:11",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22900886/record/63247940/thumbnail/image_480.jpg"
@@ -70,23 +70,24 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "힐링하쟈",
+   "title": "협곡에 가쟈",
    "start": "2026-12-22 15:55:58",
-   "category": "리프 잇 얼론",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22894662/record/63237541/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
    "title": "무섭지 않습니다.",
    "start": "2026-12-22 20:00:14",
-   "category": "더 캐빈 팩토리",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22899683/record/63246030/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "동전소리가 좋네에....",
-   "start": "2026-12-21 20:30:37",
-   "category": ""
+   "status": "live",
+   "title": "방송하나요히요리입니다",
+   "start": "2026-12-22 21:30:35",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22902775/record/63250730/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
