@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:06:36+09:00",
+ "updatedAt": "2026-12-23T01:55:56+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,11 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "매일김밥먹음☃️❄️",
    "start": "2026-12-22 16:59:30",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22895497/record/63238775/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
@@ -35,11 +34,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22897059/record/63241794/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
-   "title": "명끼끼 5장 1막 시작합니다 ! 가자 신연방으로(*/ω＼*)",
+   "status": "off",
+   "title": "빅 대 디",
    "start": "2026-12-22 16:24:42",
-   "category": "명조:워더링 웨이브",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22895073/record/63238131/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -48,11 +46,10 @@
    "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "live",
+   "status": "off",
    "title": "낮잠자고 코가 막혀도 쌀먹하는",
    "start": "2026-12-22 20:59:03",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22901636/record/63249160/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "off",
@@ -64,7 +61,7 @@
    "status": "live",
    "title": "오랜만에 젠레스 스토리보기",
    "start": "2026-12-22 17:00:51",
-   "category": "젠레스 존 제로",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22895556/record/63238849/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
