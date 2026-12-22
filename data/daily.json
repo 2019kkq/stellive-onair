@@ -1,6 +1,33 @@
 {
  "records": [
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나요 히요리",
+   "title": "화요일 ! ! · 방송 예정",
+   "start": "2026-12-22T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174987"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 22일 방송 일정!",
+   "start": "2026-12-22T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175002"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "안녕하세요 여러분 오늘은~ · 방송 예정",
+   "start": "2026-12-22T15:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174982"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "시즈키 토아",
@@ -402,5 +429,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-22T12:28:01+09:00"
+ "updatedAt": "2026-12-22T14:19:42+09:00"
 }
