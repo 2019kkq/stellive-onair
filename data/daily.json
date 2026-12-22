@@ -12,6 +12,24 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-22T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175080"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘의 방송",
+   "start": "2026-12-22T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175103"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 22일 방송 일정!",
    "start": "2026-12-22T17:00:00+09:00",
@@ -26,6 +44,15 @@
    "start": "2026-12-22T17:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175046"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "오늘오늘오늘오늘오늘오늘오늘!!!!!!!!!!!!!!!!!!!!!!!! · 방송 예정",
+   "start": "2026-12-22T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175071"
   },
   {
    "kind": "schedule",
@@ -427,5 +454,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-22T16:18:48+09:00"
+ "updatedAt": "2026-12-22T17:23:24+09:00"
 }
