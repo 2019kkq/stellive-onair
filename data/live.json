@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:15:00+09:00",
+ "updatedAt": "2026-12-22T19:06:43+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -27,10 +27,11 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "콘서트 준비 썰풀이, 후야님과 듀엣을 하게된 이유.??",
-   "start": "2026-12-21 19:21:40",
-   "category": ""
+   "status": "live",
+   "title": "치요 커버곡 최초공개 같이보러왔다요",
+   "start": "2026-12-22 18:31:36",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22897059/record/63241794/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -68,9 +69,9 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "부마얌 ㅎ....ㅎ",
+   "title": "힐링하쟈",
    "start": "2026-12-22 15:55:58",
-   "category": "종합 게임",
+   "category": "리프 잇 얼론",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22894662/record/63237541/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
