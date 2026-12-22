@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T00:15:23+09:00",
+ "updatedAt": "2026-12-23T01:06:36+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -42,11 +42,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22895073/record/63238131/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "live",
+   "status": "off",
    "title": "오마오마갓",
    "start": "2026-12-22 17:00:19",
-   "category": "이나리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22895539/record/63238823/thumbnail/image_480.jpg"
+   "category": ""
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "live",
@@ -76,9 +75,9 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "무섭지 않습니다.",
+   "title": "부~자가 되어보자",
    "start": "2026-12-22 20:00:14",
-   "category": "저스트 채팅",
+   "category": "스크릿치 스크래치",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22899683/record/63246030/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
