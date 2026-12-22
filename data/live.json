@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:28:00+09:00",
+ "updatedAt": "2026-12-22T13:23:54+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -20,10 +20,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "호앵",
-   "start": "2026-12-21 16:38:01",
-   "category": ""
+   "status": "live",
+   "title": "뱀서 스텔라이브 버전 팬게임",
+   "start": "2026-12-22 12:57:36",
+   "category": "종합 게임",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22892643/record/63234661/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
