@@ -5366,6 +5366,23 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175325"
    }
+  },
+  "1175533": {
+   "menuId": 432,
+   "written": "2026-12-22T23:48:47+09:00",
+   "readable": true,
+   "subject": "오늘 ㅜㅠㅠ",
+   "body": "미안해요 단추,파스텔 \n 오늘 일정이 많이 늦어지는 바람에 \n 못 올 것 같아서 공지로 말씀드려요오 \n 기다려주셔서 감사하구 미안해요😭💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘 ㅜㅠㅠ · 방송 예정",
+    "start": "2026-12-22T23:48:47+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175533",
+    "timeUnknown": true
+   }
   }
  }
 }
