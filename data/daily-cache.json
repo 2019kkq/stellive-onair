@@ -5229,6 +5229,46 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174982"
    }
+  },
+  "1175046": {
+   "menuId": 253,
+   "written": "2026-12-22T15:50:13+09:00",
+   "readable": true,
+   "subject": "오늘 방소옹",
+   "body": "5시에 킬게여어!!!🥱💚",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방소옹 · 방송 예정",
+    "start": "2026-12-22T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175046"
+   }
+  },
+  "1175042": {
+   "menuId": 152,
+   "written": "2026-12-22T15:35:49+09:00",
+   "readable": false,
+   "subject": "따비이ㅣㅣ",
+   "body": "",
+   "record": null
+  },
+  "1175040": {
+   "menuId": 429,
+   "written": "2026-12-22T15:22:25+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!",
+   "body": "4:00 🩷 \n 곧 보쟈요",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!",
+    "start": "2026-12-22T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175040"
+   }
   }
  }
 }

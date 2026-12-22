@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:09:21+09:00",
+ "updatedAt": "2026-12-22T16:18:48+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -52,9 +52,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "두 번 다시 가챠겜을 하지 않겠다고 생각 했건만",
+   "title": "두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹",
    "start": "2026-12-22 14:59:50",
-   "category": "저스트 채팅",
+   "category": "실버 팰리스",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22894064/record/63236592/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -64,10 +64,11 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "콜옵 끝 !!!!!!",
-   "start": "2026-12-21 16:31:06",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세요",
+   "start": "2026-12-22 15:55:58",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22894662/record/63237541/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
