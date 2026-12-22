@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T06:34:46+09:00",
+ "updatedAt": "2026-12-23T07:17:54+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -74,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "바다로 가볼까나요",
    "start": "2026-12-22 21:30:35",
-   "category": "우미가리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22902775/record/63250730/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
