@@ -3,6 +3,16 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "네네코 마시로",
+   "title": "오늘 방송",
+   "start": "2026-12-23T12:24:33+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1175972",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "오늘 ㅜㅠㅠ · 방송 예정",
    "start": "2026-12-22T23:48:47+09:00",
@@ -353,5 +363,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-23T09:05:54+09:00"
+ "updatedAt": "2026-12-23T12:46:49+09:00"
 }
