@@ -103,24 +103,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-21T21:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173972"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "월요일 ! ! · 방송 예정",
-   "start": "2026-12-21T20:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173612"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "토키노 메리",
@@ -371,5 +353,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-23T07:54:53+09:00"
+ "updatedAt": "2026-12-23T09:05:54+09:00"
 }
