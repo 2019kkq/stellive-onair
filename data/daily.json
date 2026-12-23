@@ -1,6 +1,16 @@
 {
  "records": [
   {
+   "kind": "notice",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "휴방 공지 !!!!!",
+   "start": "2026-12-23T16:26:37+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176071"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "네네코 마시로",
@@ -324,26 +334,6 @@
   },
   {
    "kind": "notice",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "지 공 방 휴 방 공 지 !",
-   "start": "2026-12-09T16:03:36+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160860"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 휴방",
-   "start": "2026-12-09T16:01:23+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1160856"
-  },
-  {
-   "kind": "notice",
    "official": true,
    "name": "스텔라이브",
    "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
@@ -363,5 +353,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-23T12:46:49+09:00"
+ "updatedAt": "2026-12-23T16:39:05+09:00"
 }
