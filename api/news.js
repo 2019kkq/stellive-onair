@@ -1,14 +1,19 @@
 /**
- * 스텔라 온에어 실시간 소식(뉴스) API (Vercel Serverless Function)
+ * 스텔라 온에어 실시간 뉴스 API (Vercel Serverless Function)
  *
  * GET /api/news → { updatedAt: "2026-12-25T02:40:00+09:00",
- *                   items: [ { id, source, category?, name?, title, start, timeUnknown?, url, thumbnail? } ] }
+ *                   items: [ { id, source, sources, ids, category?, name?, title, start,
+ *                              timeUnknown?, url, thumbnail?, links: [ { source, id, title, start, url, ... } ] } ] }
  *
  * 소스
  *  1. 공식 뉴스  https://stellive.me/news
- *  2. 네이버 카페 공지사항  menuid=130  (공식 뉴스와 같은 글이면 공식 뉴스만 남긴다)
+ *  2. 네이버 카페 공지사항  menuid=130
  *  3. 공식 유튜브 채널(스텔라이브)의 새 영상 중 [스텔라 핫클립]·쇼츠를 뺀 소식
  *     + 멤버 14명 채널의 커버곡(쇼츠 제외)
+ *
+ * 같은 소식이 공식 뉴스·카페 공지·유튜브에 나뉘어 올라오면(제목이 같거나 비슷하거나, 가까운 시각에
+ * 같은 핵심 낱말을 씀) 카드 하나로 묶어 sources·links 에 출처를 모두 남긴다.
+ * 카드의 id 는 대표 항목의 id 이고, ids 에 묶인 항목 id 를 모두 적어 둔다(사이트의 '새 소식' 판정용).
  *
  * scripts/update_news.py 와 같은 규칙·같은 JSON 구조(data/news.json)라서 index.html 은
  * /api/news 와 data/news.json 중 어느 쪽을 받아도 같은 코드로 그린다.
@@ -19,6 +24,7 @@
  *
  * 삭제 반영: 소스를 한 번이라도 읽으면 그 소스 항목은 이번에 읽은 목록으로 통째로 바꾼다.
  * 원본에서 글이 내려가면 다음 호출부터 뉴스 탭에서도 사라진다(저장해 둔 항목과 합쳐 두지 않는다).
+ * 묶인 카드에서는 그 출처만 빠지고 나머지 출처는 남으며, 모든 출처가 사라지면 카드도 사라진다.
  * 다만 네트워크 오류·일시적 차단으로 그 소스를 못 읽었을 때만 저장된 스냅샷 항목을 유지한다.
  * 전부 실패하면 스냅샷만 no-store 로 돌려준다.
  */
@@ -325,6 +331,33 @@ async function collectYoutube(nowMs, members) {
 }
 
 // ---------------------------------------------------------------- 중복 정리·합치기
+// scripts/update_news.py 와 같은 규칙이어야 한다(테스트: scripts/tests/test_news_merge.py·.js).
+const SOURCE_ORDER = { official: 0, cafe: 1, youtube: 2 };
+const SAME_TITLE_DAYS = 3; // 제목이 사실상 같으면 같은 소식으로 보는 최대 간격
+const KEYWORD_HOURS = 1; // 핵심 낱말을 2개 이상 함께 쓰면 같은 소식으로 보는 최대 간격
+const STRONG_KEYWORD_MINUTES = 30; // 뚜렷한 핵심 낱말 1개만 같아도 같은 소식으로 보는 최대 간격
+
+// 어느 제목에나 흔히 붙는 말 — 핵심 낱말에서 뺀다.
+const GENERIC_WORDS = new Set([
+  'stellive', 'official', 'cover', 'mv', 'video', 'shorts', 'the', 'and', 'for',
+  'with', 'special', 'performance', 'coming', 'soon', 'our', 'ver',
+  '스텔라이브', '스텔라', '공식', '안내', '공개', '발매', '판매', '예고', '오픈',
+  '마감', '임박', '기념', '관련', '영상', '사진', '소식', '추가', '품목', '깜짝',
+  '선물', '커버', '버전', '공지', '이벤트', '콘서트', '굿즈', '생일',
+]);
+const LATIN_WORD = /^[a-z][a-z0-9]+$/;
+const KOREAN_WORD = /^[가-힣]{2,}$/;
+const YT_URL = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/))([\w-]{11})/;
+
+/** 주소를 비교하기 좋게 다듬는다. 유튜브 주소는 영상 ID 만 남김(같은 영상 = 같은 주소). */
+function urlKey(url) {
+  const text = String(url || '').trim();
+  if (!text) return '';
+  const match = YT_URL.exec(text);
+  if (match) return 'youtube:' + match[1];
+  return text.split('#')[0].replace(/\/+$/, '').toLowerCase();
+}
+
 function titleKey(title) {
   return htmlUnescape(String(title || ''))
     .toLowerCase()
@@ -338,66 +371,210 @@ function bigrams(text) {
   return set;
 }
 
-function similarTitle(a, b) {
+/** 제목이 사실상 같은지: 2 = 정규화한 제목까지 같음, 1 = 비슷함, 0 = 다름. */
+function titleSimilarity(a, b) {
   const ka = titleKey(a);
   const kb = titleKey(b);
-  if (!ka || !kb) return false;
-  if (ka === kb) return true;
+  if (!ka || !kb) return 0;
+  if (ka === kb) return 2;
   const short = ka.length <= kb.length ? ka : kb;
   const long = ka.length <= kb.length ? kb : ka;
-  if (long.includes(short) && short.length / long.length >= 0.75) return true;
+  if (long.includes(short) && short.length / long.length >= 0.75) return 1;
   const sa = bigrams(ka);
   const sb = bigrams(kb);
   let shared = 0;
   for (const gram of sa) if (sb.has(gram)) shared += 1;
   const union = sa.size + sb.size - shared;
-  return union > 0 && shared / union >= 0.72;
+  return union > 0 && shared / union >= 0.72 ? 1 : 0;
 }
 
-/** 카페 공지가 공식 뉴스와 같은 소식이면 카페 쪽을 뺀다.
- *  공식 뉴스에 시각이 없으면(timeUnknown) 카페 글의 시각을 옮겨 정확한 순서로 둔다. */
-function dedupe(items) {
-  const ordered = items.slice().sort((a, b) => (a.start < b.start ? 1 : a.start > b.start ? -1 : 0));
-  const officials = ordered.filter((it) => it.source === 'official');
-  const kept = [];
-  for (const item of ordered) {
-    if (item.source === 'cafe') {
-      const when = Date.parse(item.start);
-      const match = officials.find((other) => {
-        const gap = Math.abs(Date.parse(other.start) - when);
-        return gap <= 3 * DAY_MS && similarTitle(item.title, other.title);
-      });
-      if (match) {
-        if (match.timeUnknown) {
-          match.start = item.start;
-          delete match.timeUnknown;
-        }
-        continue;
-      }
-    }
-    kept.push(item);
+function similarTitle(a, b) {
+  return titleSimilarity(a, b) > 0;
+}
+
+/** 제목에서 핵심 낱말(고유어·이름·작품명)만 뽑는다. 흔한 말은 뺀다. */
+function keywords(title) {
+  const text = htmlUnescape(String(title || '')).toLowerCase();
+  const out = new Set();
+  for (const word of text.match(/[a-z][a-z0-9]+/g) || []) {
+    if (word.length >= 3 && !GENERIC_WORDS.has(word)) out.add(word);
   }
-  return kept;
+  for (const word of text.match(/[가-힣]{2,}/g) || []) {
+    if (!GENERIC_WORDS.has(word)) out.add(word);
+  }
+  return out;
+}
+
+/** 한 낱말만 같아도 같은 소식으로 볼 만큼 뚜렷한 낱말(긴 라틴 낱말·긴 한글 낱말). */
+function strongKeywords(words) {
+  const out = [];
+  for (const word of words) {
+    if ((LATIN_WORD.test(word) && word.length >= 5) || (KOREAN_WORD.test(word) && word.length >= 3)) {
+      out.push(word);
+    }
+  }
+  return out;
+}
+
+/** 두 항목이 같은 소식인지 — { score, kind, gap } 또는 null.
+ *  5 같은 URL · 4 제목이 정규화할 때까지 같음(3일) · 3 제목이 비슷함(3일) ·
+ *  2 핵심 낱말 2개 이상 함께 씀(1시간) · 1 뚜렷한 핵심 낱말 1개 함께 씀(30분) */
+function matchStrength(a, b) {
+  const gap = Math.abs(Date.parse(a.start) - Date.parse(b.start));
+  if (urlKey(a.url) && urlKey(a.url) === urlKey(b.url)) return { score: 5, kind: 'url', gap };
+  const same = titleSimilarity(a.title || '', b.title || '');
+  if (same && gap <= SAME_TITLE_DAYS * DAY_MS) {
+    return { score: same === 2 ? 4 : 3, kind: 'title', gap };
+  }
+  const ka = keywords(a.title || '');
+  const shared = new Set();
+  for (const word of keywords(b.title || '')) if (ka.has(word)) shared.add(word);
+  if (gap <= KEYWORD_HOURS * 3600000 && shared.size >= 2) return { score: 2, kind: 'keyword', gap };
+  if (gap <= STRONG_KEYWORD_MINUTES * 60000 && strongKeywords(shared).length) {
+    return { score: 1, kind: 'strong', gap };
+  }
+  return null;
+}
+
+/** 같은 소식을 다루는 항목들을 카드 하나로 묶는다.
+ *  대표(제목·링크)는 공식 뉴스 → 카페 → 유튜브 순으로 고르고, 시각은 시각을 아는 항목 중
+ *  가장 이른 때로 둔다. 출처마다 누를 수 있는 링크(links)를 모두 남긴다. */
+function makeCard(group) {
+  const ordered = group.slice().sort((a, b) => {
+    const oa = SOURCE_ORDER[a.source] === undefined ? 9 : SOURCE_ORDER[a.source];
+    const ob = SOURCE_ORDER[b.source] === undefined ? 9 : SOURCE_ORDER[b.source];
+    if (oa !== ob) return oa - ob;
+    if (a.start !== b.start) return a.start < b.start ? -1 : 1;
+    return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
+  });
+  const primary = ordered[0];
+  const links = ordered.map((it) => {
+    const link = { source: it.source, id: it.id, title: it.title || '', start: it.start || '', url: it.url || '' };
+    if (it.category) link.category = it.category;
+    if (it.name) link.name = it.name;
+    if (it.thumbnail) link.thumbnail = it.thumbnail;
+    if (it.timeUnknown) link.timeUnknown = true;
+    return link;
+  });
+  const known = ordered.filter((it) => !it.timeUnknown).map((it) => it.start);
+  const timeUnknown = known.length === 0;
+  const start = (timeUnknown ? ordered.map((it) => it.start) : known).reduce((m, s) => (s < m ? s : m));
+  const card = {
+    id: primary.id,
+    source: primary.source,
+    sources: links.map((link) => link.source),
+    ids: links.map((link) => link.id),
+    category: (ordered.find((it) => it.category) || {}).category || '',
+    title: primary.title || '',
+    start,
+    url: primary.url || '',
+    links,
+  };
+  if (timeUnknown) card.timeUnknown = true;
+  const named = ordered.find((it) => it.name);
+  if (named) card.name = named.name;
+  const thumbed = ordered.find((it) => it.thumbnail);
+  if (thumbed) card.thumbnail = thumbed.thumbnail;
+  return card;
+}
+
+/** 출처가 다르면서 같은 소식을 다루는 항목끼리 묶어 카드 목록으로 만든다.
+ *  한 카드에는 한 출처의 항목을 하나씩만 넣는다(출처 배지와 링크가 1:1 이 된다).
+ *  확실한 짝부터 차례로 이어 붙이고, 이미 같은 출처가 들어 있는 카드끼리는 합치지 않는다. */
+function groupItems(items) {
+  const list = (items || []).filter((it) => it && it.id && it.source && it.start);
+  const parent = new Map();
+  const groups = new Map();
+  const sources = new Map();
+  for (const it of list) {
+    parent.set(it.id, it.id);
+    groups.set(it.id, [it]);
+    sources.set(it.id, new Set([it.source]));
+  }
+  const find = (x) => {
+    let cur = x;
+    while (parent.get(cur) !== cur) cur = parent.get(cur);
+    return cur;
+  };
+  const edges = [];
+  for (let i = 0; i < list.length; i += 1) {
+    for (let j = i + 1; j < list.length; j += 1) {
+      const a = list[i];
+      const b = list[j];
+      if (a.source === b.source) continue;
+      const m = matchStrength(a, b);
+      if (m) edges.push({ score: m.score, gap: m.gap, a: a.id, b: b.id });
+    }
+  }
+  edges.sort((x, y) => {
+    if (x.score !== y.score) return y.score - x.score;
+    if (x.gap !== y.gap) return x.gap - y.gap;
+    if (x.a !== y.a) return x.a < y.a ? -1 : 1;
+    return x.b < y.b ? -1 : x.b > y.b ? 1 : 0;
+  });
+  for (const edge of edges) {
+    let ra = find(edge.a);
+    let rb = find(edge.b);
+    if (ra === rb) continue;
+    const sa = sources.get(ra);
+    const sb = sources.get(rb);
+    let collide = false;
+    for (const s of sb) if (sa.has(s)) collide = true;
+    if (collide) continue;
+    if (ra > rb) {
+      const t = ra;
+      ra = rb;
+      rb = t;
+    }
+    parent.set(rb, ra);
+    groups.get(ra).push(...groups.get(rb));
+    groups.delete(rb);
+    for (const s of sources.get(rb)) sources.get(ra).add(s);
+    sources.delete(rb);
+  }
+  return [...groups.values()].map(makeCard);
+}
+
+/** 저장해 둔 news.json(카드 목록)에서 원래 출처별 항목을 다시 꺼낸다. */
+function previousItems(previous) {
+  const out = [];
+  for (const card of previous || []) {
+    if (!card || !card.id) continue;
+    if (Array.isArray(card.links) && card.links.length) {
+      for (const link of card.links) {
+        if (link && link.id && link.source) out.push(Object.assign({}, link));
+      }
+    } else {
+      const item = {};
+      for (const key of Object.keys(card)) {
+        if (key !== 'sources' && key !== 'ids' && key !== 'links') item[key] = card[key];
+      }
+      out.push(item);
+    }
+  }
+  return out;
 }
 
 function trim(items, nowMs) {
   const cutoff = nowMs - WINDOW_DAYS * DAY_MS;
   return items
     .filter((it) => it && it.start && Date.parse(it.start) >= cutoff)
-    .sort((a, b) => (a.start < b.start ? 1 : a.start > b.start ? -1 : 0))
+    .sort((a, b) => {
+      if (a.start !== b.start) return a.start < b.start ? 1 : -1;
+      return a.id < b.id ? 1 : a.id > b.id ? -1 : 0;
+    })
     .slice(0, MAX_ITEMS);
 }
 
 function merge(previous, live, okSources, nowMs) {
   const byId = new Map();
-  for (const item of previous || []) {
-    if (!item || !item.id) continue;
+  for (const item of previousItems(previous)) {
     if (!okSources.has(item.source)) byId.set(item.id, item); // 못 읽은 소스는 저장해 둔 항목을 그대로
   }
   for (const item of live) {
     if (item && item.id) byId.set(item.id, item);
   }
-  return trim(dedupe([...byId.values()]), nowMs);
+  return trim(groupItems([...byId.values()]), nowMs);
 }
 
 module.exports = async function handler(req, res) {
@@ -461,5 +638,9 @@ module.exports = async function handler(req, res) {
 module.exports.parseNewsList = parseNewsList;
 module.exports.parseNewsDetailTime = parseNewsDetailTime;
 module.exports.similarTitle = similarTitle;
-module.exports.dedupe = dedupe;
+module.exports.titleSimilarity = titleSimilarity;
+module.exports.keywords = keywords;
+module.exports.matchStrength = matchStrength;
+module.exports.groupItems = groupItems;
+module.exports.previousItems = previousItems;
 module.exports.merge = merge;

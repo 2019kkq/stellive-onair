@@ -1362,8 +1362,9 @@ html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, 
   .dday.isLive .ddayState::before { animation: none; }
 }
 /* ==========================================================================
-   21. 뉴스 탭 — 스텔라이브 소식 타임라인 (2026-12-25)
+   21. 뉴스 탭 — 스텔라이브 뉴스 타임라인 (2026-12-25)
    출처: 공식 뉴스(stellive.me/news) · 카페 공지 · 공식/멤버 유튜브(커버곡).
+   같은 소식이 여러 출처에 올라오면 카드 하나로 묶어(links) 출처 배지마다 원문 링크를 단다.
    날짜별로 묶어 최신순으로 보여 주고, 새로 들어온 항목에는 '새 소식' 표시를 단다.
    빨간 강조는 쓰지 않고 사이트의 연보라·아이보리 파스텔 톤만 쓴다.
    ========================================================================== */
@@ -1405,6 +1406,9 @@ html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, 
 .newsBadge.official { background: #ede6fc; border-color: #d8c8f5; color: #4d2d86; }
 .newsBadge.cafe { background: #e7f7ef; border-color: #bfe6d3; color: #0a6b45; }
 .newsBadge.youtube { background: #fdeceb; border-color: #f4c9c9; color: #9b1c1c; }
+a.newsBadge { text-decoration: none; cursor: pointer; }
+a.newsBadge:hover, a.newsBadge:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
+.newsBadgeGo { margin-left: .16rem; font-weight: 800; font-size: .75rem; }
 .newsNew {
   display: inline-flex; align-items: center; padding: .08rem .5rem; border-radius: 999px;
   background: #fff4d6; border: 1px solid #ecd59c; color: #7a5306;
@@ -2214,7 +2218,7 @@ function body(){
  const rows=newsRows(),filtering=newsSource!=='전체';
  html=rows.length?newsGroups(rows):'<div class="empty">'+(newsBusy&&!newsData?'소식을 불러오고 있어요.':newsError?'소식을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.':filtering?'조건에 맞는 소식이 없어요.':'아직 모은 소식이 없어요.')+'</div>';
  const src=newsData&&newsData.updatedAt?((newsRealtime?'방금 확인 ':'모아 둔 자료 ')+fmt(newsData.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 기준 · '):'';
- $('note').textContent=src+(filtering?rows.length+'건 · ':'')+'최근 30일 소식이에요. 화면이 보이는 동안 1분마다 새 소식을 확인하고, 제목을 누르면 원문이 새 창으로 열려요.';
+ $('note').textContent=src+(filtering?rows.length+'건 · ':'')+'최근 30일 소식이에요. 여러 출처에 함께 올라온 같은 소식은 하나로 묶었어요. 화면이 보이는 동안 1분마다 새 소식을 확인하고, 제목이나 출처 배지를 누르면 원문이 새 창으로 열려요.';
  }else{
  const schedule=page==='schedule';
  // 임시 예정은 최애 멤버를 먼저, 그 다음 시작 시각 순으로 보여 준다.
@@ -2246,7 +2250,7 @@ function body(){
 function render(){
  page=['archive','schedule','youtube','news'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡',news:'스텔라이브 소식'}[page];
+ $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡',news:'스텔라이브 뉴스'}[page];
  $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶',news:'◈'}[page];
  $('refresh').hidden=page==='schedule';
  $('refresh').title=page==='news'?'지금 바로 새 소식 확인 (화면이 보이는 동안 1분마다 자동 갱신)':'지금 바로 새로 확인 (화면이 보이는 동안 1분마다 자동 갱신)';
@@ -2335,29 +2339,41 @@ async function loadYouTube(force=false){
  finally{ytBusy=false;if(page==='youtube')body()}
 }
 /* ---- 뉴스 탭: api/news (Vercel) 또는 data/news.json (GitHub Pages) ----
-   응답은 { updatedAt, items: [ { id, source, category, name, title, start, url, thumbnail, timeUnknown } ] } 모양이다. */
+   응답은 { updatedAt, items: [ { id, source, sources, ids, category, name, title, start, url, thumbnail, timeUnknown, links: [ { source, id, title, start, url } ] } ] } 모양이다.
+   같은 소식이 여러 출처에 올라오면 카드 하나로 묶여 sources·links 에 출처가 모두 들어 있고,
+   필터(전체/공식 뉴스/카페/유튜브)는 sources 에 그 출처가 있는지로 거른다. */
 function newsItems(){return (newsData&&Array.isArray(newsData.items))?newsData.items:[]}
+const newsSourcesOf=it=>Array.isArray(it.sources)&&it.sources.length?it.sources:(it.source?[it.source]:[]);
 function newsRows(){
- return newsItems().filter(it=>it&&it.title&&(newsSource==='전체'||it.source===newsSource)&&Number.isFinite(+date(it.start)))
+ return newsItems().filter(it=>it&&it.title&&(newsSource==='전체'||newsSourcesOf(it).includes(newsSource))&&Number.isFinite(+date(it.start)))
   .sort((a,b)=>date(b.start)-date(a.start));
 }
 /* 처음 받았을 때 이미 있던 항목은 '새 소식'에서 빼고, 그 뒤에 새로 들어온 항목만 표시한다.
-   처음 연 경우에는 24시간 안에 올라온 것만 '새 소식'으로 단다(지난 소식이 전부 새 소식으로 보이지 않게). */
+   처음 연 경우에는 24시간 안에 올라온 것만 '새 소식'으로 단다(지난 소식이 전부 새 소식으로 보이지 않게).
+   묶인 카드는 ids(묶인 항목 id 전부)를 본다 — 한 출처가 붙거나 빠져도 이미 본 카드가 새 소식으로 깜박이지 않는다. */
 function registerNewsFresh(items){
- const first=newsSeen.size===0,now=Date.now();
+ const first=newsSeen.size===0,now=Date.now(),ids=[];
  for(const it of items){
-  if(!it||!it.id||newsSeen.has(it.id))continue;
-  if(!first||now-+date(it.start)<24*3600000)newsNewIds.add(it.id);
+  if(!it)continue;
+  const members=Array.isArray(it.ids)&&it.ids.length?it.ids:(it.id?[it.id]:[]);
+  let fresh=false;
+  for(const id of members){
+   ids.push(id);
+   if(!newsSeen.has(id))fresh=true;
+  }
+  if(fresh&&(!first||now-+date(it.start)<24*3600000))newsNewIds.add(it.id);
  }
- const ids=items.map(it=>it&&it.id).filter(Boolean);
- newsSeen=new Set([...ids,...newsSeen].slice(0,300));
+ newsSeen=new Set([...new Set(ids),...newsSeen].filter(Boolean).slice(0,300));
  try{localStorage.stellaNewsSeen=JSON.stringify([...newsSeen])}catch{}
 }
 const newsTitleOf=it=>it.source==='youtube'?ytTitle(it.title):it.title;
+const newsLinksOf=it=>{const ls=Array.isArray(it.links)?it.links.filter(l=>l&&l.url):[];return ls.length?ls:[{source:it.source,title:it.title,url:it.url}]};
 function newsRow(it){
- const src=NEWS_SOURCES[it.source]||it.source,isNew=newsNewIds.has(it.id),title=newsTitleOf(it);
+ const links=newsLinksOf(it),merged=links.length>1,isNew=newsNewIds.has(it.id),title=newsTitleOf(it);
  const thumb=it.thumbnail?'<img class="newsThumb" src="'+esc(it.thumbnail)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="">':'';
- const meta=['<span class="newsBadge '+esc(it.source)+'">'+esc(src)+'</span>'];
+ const meta=[merged
+  ?links.map(l=>{const label=NEWS_SOURCES[l.source]||l.source,lt=l.title||title;return '<a class="newsBadge '+esc(l.source)+'" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(label+' · '+lt)+'" aria-label="'+esc(label+' 원문 열기: '+lt)+'">'+esc(label)+'<span class="newsBadgeGo" aria-hidden="true">↗</span></a>'}).join('')
+  :'<span class="newsBadge '+esc(it.source)+'">'+esc(NEWS_SOURCES[it.source]||it.source)+'</span>'];
  if(isNew)meta.push('<span class="newsNew">새 소식</span>');
  if(it.category)meta.push('<span class="newsCat">'+esc(it.category)+'</span>');
  if(it.name)meta.push('<span class="newsWho">'+esc(it.name)+'</span>');

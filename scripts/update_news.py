@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""스텔라이브 소식을 한 타임라인으로 모아 data/news.json 에 쓴다.
+"""스텔라이브 뉴스를 한 타임라인으로 모아 data/news.json 에 쓴다.
 
 소스
   1. 공식 뉴스  https://stellive.me/news  (공지·이벤트·굿즈·음악·콘텐츠)
-  2. 네이버 카페 공지사항  menuid=130  (공식 뉴스와 같은 글이면 공식 뉴스만 남긴다)
+  2. 네이버 카페 공지사항  menuid=130
   3. 공식 유튜브 채널(스텔라이브)의 새 영상 중 [스텔라 핫클립] 같은 일상 클립을 뺀 소식
      + 멤버 14명 채널의 커버곡(쇼츠 제외)
 
 방송 예고·휴방 같은 일상 글은 넣지 않고, 컴백·콘서트·굿즈·공지·커버곡·이벤트처럼
 "소식" 성격만 남긴다. 최근 30일 안의 것만, 최신순으로 최대 60건.
 
+같은 소식이 공식 뉴스·카페 공지·유튜브에 나뉘어 올라오면(제목이 같거나 비슷하거나,
+가까운 시각에 같은 핵심 낱말을 씀) 카드 하나로 묶어 sources·links 에 출처를 모두 남긴다.
+
 소스를 한 번이라도 읽으면 그 소스 항목은 이번에 읽은 목록으로 통째로 바꾼다.
-원본에서 글이 내려가거나 삭제되면 다음 갱신부터 news.json 에서도 사라진다.
+원본에서 글이 내려가거나 삭제되면 다음 갱신부터 news.json 에서도 사라지고,
+묶인 카드에서는 그 출처만 빠진다(모든 출처가 사라지면 카드도 사라진다).
 오류·차단으로 그 소스를 못 읽었을 때만 저장해 둔 목록을 유지한다.
 
 Vercel 배포에서는 api/news.js 가 같은 일을 실시간으로 하며(CDN 60초 캐시),
@@ -312,6 +316,35 @@ def collect_youtube(now):
 
 
 # ---------------------------------------------------------------- 합치기·중복 정리
+SOURCE_ORDER = {"official": 0, "cafe": 1, "youtube": 2}
+SAME_TITLE_DAYS = 3          # 제목이 사실상 같으면 같은 소식으로 보는 최대 간격
+KEYWORD_HOURS = 1            # 핵심 낱말을 2개 이상 함께 쓰면 같은 소식으로 보는 최대 간격
+STRONG_KEYWORD_MINUTES = 30  # 뚜렷한 핵심 낱말 1개만 같아도 같은 소식으로 보는 최대 간격
+
+# 어느 제목에나 흔히 붙는 말 — 핵심 낱말에서 뺀다.
+GENERIC_WORDS = {
+    "stellive", "official", "cover", "mv", "video", "shorts", "the", "and", "for",
+    "with", "special", "performance", "coming", "soon", "our", "ver",
+    "스텔라이브", "스텔라", "공식", "안내", "공개", "발매", "판매", "예고", "오픈",
+    "마감", "임박", "기념", "관련", "영상", "사진", "소식", "추가", "품목", "깜짝",
+    "선물", "커버", "버전", "공지", "이벤트", "콘서트", "굿즈", "생일",
+}
+LATIN_WORD = re.compile(r"[a-z][a-z0-9]+")
+KOREAN_WORD = re.compile(r"[가-힣]{2,}")
+YT_URL = re.compile(r"(?:youtu\.be/|youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|embed/))([\w-]{11})")
+
+
+def url_key(url):
+    """주소를 비교하기 좋게 다듬는다. 유튜브 주소는 영상 ID 만 남김(같은 영상 = 같은 주소)."""
+    text = (url or "").strip()
+    if not text:
+        return ""
+    match = YT_URL.search(text)
+    if match:
+        return "youtube:" + match.group(1)
+    return text.split("#", 1)[0].rstrip("/").lower()
+
+
 def title_key(title):
     return re.sub(r"[^0-9a-z가-힣]", "", html_lib.unescape(title or "").lower())
 
@@ -320,66 +353,177 @@ def bigrams(text):
     return {text[i:i + 2] for i in range(len(text) - 1)} or {text}
 
 
-def similar_title(a, b):
+def title_similarity(a, b):
+    """제목이 사실상 같은지: 2 = 정규화한 제목까지 같음, 1 = 비슷함, 0 = 다름."""
     ka, kb = title_key(a), title_key(b)
     if not ka or not kb:
-        return False
+        return 0
     if ka == kb:
-        return True
+        return 2
     short, long_ = (ka, kb) if len(ka) <= len(kb) else (kb, ka)
     if short in long_ and len(short) / len(long_) >= 0.75:
-        return True
+        return 1
     sa, sb = bigrams(ka), bigrams(kb)
-    return len(sa & sb) / len(sa | sb) >= 0.72
+    return 1 if len(sa & sb) / len(sa | sb) >= 0.72 else 0
 
 
-def dedupe(items):
-    """카페 공지가 공식 뉴스와 같은 소식이면 카페 쪽을 뺀다.
+def similar_title(a, b):
+    return title_similarity(a, b) > 0
 
-    공식 뉴스 목록에는 날짜만 있어 시각을 모르는 항목(timeUnknown)이 있는데,
-    같은 소식이 카페에 시각과 함께 올라와 있으면 그 시각을 공식 뉴스 항목에 옮겨 둔다.
+
+def keywords(title):
+    """제목에서 핵심 낱말(고유어·이름·작품명)만 뽑는다. 흔한 말은 뺀다."""
+    text = html_lib.unescape(title or "").lower()
+    latin = {w for w in LATIN_WORD.findall(text) if len(w) >= 3 and w not in GENERIC_WORDS}
+    korean = {w for w in KOREAN_WORD.findall(text) if w not in GENERIC_WORDS}
+    return latin | korean
+
+
+def strong_keywords(words):
+    """한 낱말만 같아도 같은 소식으로 볼 만큼 뚜렷한 낱말(긴 라틴 낱말·긴 한글 낱말)."""
+    return {w for w in words
+            if (LATIN_WORD.fullmatch(w) and len(w) >= 5)
+            or (KOREAN_WORD.fullmatch(w) and len(w) >= 3)}
+
+
+def match_strength(a, b):
+    """두 항목이 같은 소식인지 — (점수, 종류, 시각 차이 초) 또는 None.
+
+    점수가 클수록 확실한 짝이다.
+      5 같은 URL
+      4 제목이 정규화할 때까지 같음        (3일 안)
+      3 제목이 비슷함                      (3일 안)
+      2 핵심 낱말 2개 이상 함께 씀         (1시간 안)
+      1 뚜렷한 핵심 낱말 1개 함께 씀        (30분 안)
     """
-    ordered = sorted(items, key=lambda row: row["start"], reverse=True)
-    officials = [it for it in ordered if it.get("source") == "official"]
-    kept = []
-    for item in ordered:
-        if item.get("source") == "cafe":
-            when = datetime.fromisoformat(item["start"])
-            match = None
-            for other in officials:
-                gap = datetime.fromisoformat(other["start"]) - when
-                if abs(gap.total_seconds()) <= 3 * 86400 and similar_title(
-                        item.get("title", ""), other.get("title", "")):
-                    match = other
-                    break
-            if match is not None:
-                if match.get("timeUnknown"):
-                    match["start"] = item["start"]
-                    match.pop("timeUnknown", None)
+    gap = abs((datetime.fromisoformat(a["start"]) - datetime.fromisoformat(b["start"])).total_seconds())
+    if url_key(a.get("url")) and url_key(a.get("url")) == url_key(b.get("url")):
+        return 5, "url", gap
+    same = title_similarity(a.get("title", ""), b.get("title", ""))
+    if same and gap <= SAME_TITLE_DAYS * 86400:
+        return (4 if same == 2 else 3), "title", gap
+    shared = keywords(a.get("title", "")) & keywords(b.get("title", ""))
+    if gap <= KEYWORD_HOURS * 3600 and len(shared) >= 2:
+        return 2, "keyword", gap
+    if gap <= STRONG_KEYWORD_MINUTES * 60 and strong_keywords(shared):
+        return 1, "strong", gap
+    return None
+
+
+def make_card(group):
+    """같은 소식을 다루는 항목들을 카드 하나로 묶는다.
+
+    대표(제목·링크)는 공식 뉴스 → 카페 → 유튜브 순으로 고르고, 시각은 시각을 아는
+    항목 중 가장 이른 때로 둔다. 출처마다 누를 수 있는 링크(links)를 모두 남긴다.
+    """
+    ordered = sorted(group, key=lambda it: (SOURCE_ORDER.get(it.get("source"), 9), it.get("start", ""), it["id"]))
+    primary = ordered[0]
+    links = []
+    for it in ordered:
+        link = {"source": it["source"], "id": it["id"], "title": it.get("title", ""),
+                "start": it.get("start", ""), "url": it.get("url", "")}
+        for key in ("category", "name", "thumbnail"):
+            if it.get(key):
+                link[key] = it[key]
+        if it.get("timeUnknown"):
+            link["timeUnknown"] = True
+        links.append(link)
+    known = [it["start"] for it in ordered if not it.get("timeUnknown")]
+    time_unknown = not known
+    start = min(known) if known else min(it["start"] for it in ordered)
+    card = {
+        "id": primary["id"],
+        "source": primary["source"],
+        "sources": [link["source"] for link in links],
+        "ids": [link["id"] for link in links],
+        "category": next((it.get("category") for it in ordered if it.get("category")), ""),
+        "title": primary.get("title", ""),
+        "start": start,
+        "url": primary.get("url", ""),
+        "links": links,
+    }
+    if time_unknown:
+        card["timeUnknown"] = True
+    name = next((it.get("name") for it in ordered if it.get("name")), "")
+    if name:
+        card["name"] = name
+    thumbnail = next((it.get("thumbnail") for it in ordered if it.get("thumbnail")), "")
+    if thumbnail:
+        card["thumbnail"] = thumbnail
+    return card
+
+
+def group_items(items):
+    """출처가 다르면서 같은 소식을 다루는 항목끼리 묶어 카드 목록으로 만든다.
+
+    한 카드에는 한 출처의 항목을 하나씩만 넣는다(출처 배지와 링크가 1:1 이 된다).
+    확실한 짝부터 차례로 이어 붙이고, 이미 같은 출처가 들어 있는 카드끼리는 합치지 않는다.
+    그래서 '발매 예고'와 '발매'처럼 다른 공지가 함께 있는 카페 글을 통해
+    서로 다른 공식 뉴스 두 개가 한 카드로 섞이지 않는다.
+    """
+    items = [it for it in items or [] if it and it.get("id") and it.get("source") and it.get("start")]
+    parent = {it["id"]: it["id"] for it in items}
+    groups = {it["id"]: [it] for it in items}
+    sources = {it["id"]: {it["source"]} for it in items}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    edges = []
+    for i, a in enumerate(items):
+        for b in items[i + 1:]:
+            if a["source"] == b["source"]:
                 continue
-        kept.append(item)
-    return kept
+            match = match_strength(a, b)
+            if match:
+                edges.append((-match[0], match[2], a["id"], b["id"]))
+    edges.sort()
+    for _, _, a_id, b_id in edges:
+        ra, rb = find(a_id), find(b_id)
+        if ra == rb or sources[ra] & sources[rb]:
+            continue
+        if ra > rb:
+            ra, rb = rb, ra
+        parent[rb] = ra
+        groups[ra].extend(groups.pop(rb))
+        sources[ra] |= sources.pop(rb)
+    return [make_card(group) for group in groups.values()]
 
 
-def trim(items, now):
+def previous_items(previous):
+    """저장해 둔 news.json(카드 목록)에서 원래 출처별 항목을 다시 꺼낸다."""
+    out = []
+    for card in previous or []:
+        if not card or not card.get("id"):
+            continue
+        links = card.get("links")
+        if isinstance(links, list) and links:
+            out.extend(dict(link) for link in links if link and link.get("id") and link.get("source"))
+        else:
+            out.append({key: value for key, value in card.items() if key not in ("sources", "ids", "links")})
+    return out
+
+
+def trim(cards, now):
     cutoff = now - timedelta(days=WINDOW_DAYS)
-    out = [it for it in items
+    out = [it for it in cards
            if it.get("start") and datetime.fromisoformat(it["start"]) >= cutoff]
-    out.sort(key=lambda row: row["start"], reverse=True)
+    out.sort(key=lambda row: (row["start"], row["id"]), reverse=True)
     return out[:MAX_ITEMS]
 
 
 def merge(previous, live, ok_sources, now):
     by_id = {}
-    for item in previous:
-        if not item or not item.get("id"):
-            continue
+    for item in previous_items(previous):
         if item.get("source") not in ok_sources:
             by_id[item["id"]] = item  # 이번에 못 읽은 소스는 저장해 둔 항목을 그대로 쓴다.
     for item in live:
         if item and item.get("id"):
             by_id[item["id"]] = item
-    return trim(dedupe(list(by_id.values())), now)
+    return trim(group_items(list(by_id.values())), now)
 
 
 def main():

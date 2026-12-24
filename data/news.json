@@ -1,412 +1,1234 @@
 {
- "updatedAt": "2026-12-25T02:47:21+09:00",
+ "updatedAt": "2026-12-25T03:30:16+09:00",
  "items": [
   {
    "id": "yt:C9J1wADTHWs",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:C9J1wADTHWs"
+   ],
    "category": "커버곡",
-   "name": "네네코 마시로",
    "title": "후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover",
    "start": "2026-12-25T02:30:40+09:00",
    "url": "https://www.youtube.com/watch?v=C9J1wADTHWs",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:C9J1wADTHWs",
+     "title": "후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover",
+     "start": "2026-12-25T02:30:40+09:00",
+     "url": "https://www.youtube.com/watch?v=C9J1wADTHWs",
+     "category": "커버곡",
+     "name": "네네코 마시로",
+     "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg"
+    }
+   ],
+   "name": "네네코 마시로",
    "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg"
   },
   {
    "id": "yt:-ZzdM-prO8w",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:-ZzdM-prO8w"
+   ],
    "category": "커버곡",
-   "name": "아라하시 타비",
    "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
    "start": "2026-12-25T00:21:29+09:00",
    "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:-ZzdM-prO8w",
+     "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
+     "start": "2026-12-25T00:21:29+09:00",
+     "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+     "category": "커버곡",
+     "name": "아라하시 타비",
+     "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
+    }
+   ],
+   "name": "아라하시 타비",
    "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
   },
   {
    "id": "yt:9FNFLI3izMo",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:9FNFLI3izMo"
+   ],
    "category": "커버곡",
-   "name": "하나코 나나",
    "title": "Santa Tell Me [Ariana Grande] / 하나코 나나 COVER",
    "start": "2026-12-24T21:00:09+09:00",
    "url": "https://www.youtube.com/watch?v=9FNFLI3izMo",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:9FNFLI3izMo",
+     "title": "Santa Tell Me [Ariana Grande] / 하나코 나나 COVER",
+     "start": "2026-12-24T21:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=9FNFLI3izMo",
+     "category": "커버곡",
+     "name": "하나코 나나",
+     "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg"
+    }
+   ],
+   "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg"
   },
   {
    "id": "cafe:1177174",
    "source": "cafe",
-   "category": "",
-   "title": "STELLIVE : OUR LITTLE CHRISTMAS 콘서트 다시보기 공개 및 배경화면 배포 안내",
-   "start": "2026-12-24T19:01:38+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
-  },
-  {
-   "id": "yt:oQoYUMd_AhQ",
-   "source": "youtube",
+   "sources": [
+    "cafe",
+    "youtube"
+   ],
+   "ids": [
+    "cafe:1177174",
+    "yt:oQoYUMd_AhQ"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
-   "title": "STELLIVE : OUR LITTLE CHRISTMAS 🎄 우리만의 소중한 크리스마스",
+   "title": "STELLIVE : OUR LITTLE CHRISTMAS 콘서트 다시보기 공개 및 배경화면 배포 안내",
    "start": "2026-12-24T19:00:31+09:00",
-   "url": "https://www.youtube.com/watch?v=oQoYUMd_AhQ",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1177174",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 콘서트 다시보기 공개 및 배경화면 배포 안내",
+     "start": "2026-12-24T19:01:38+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
+    },
+    {
+     "source": "youtube",
+     "id": "yt:oQoYUMd_AhQ",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 🎄 우리만의 소중한 크리스마스",
+     "start": "2026-12-24T19:00:31+09:00",
+     "url": "https://www.youtube.com/watch?v=oQoYUMd_AhQ",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg"
   },
   {
    "id": "yt:vxcPsriAAj0",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vxcPsriAAj0"
+   ],
    "category": "커버곡",
-   "name": "유즈하 리코",
    "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
    "start": "2026-12-24T18:00:07+09:00",
    "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vxcPsriAAj0",
+     "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+     "start": "2026-12-24T18:00:07+09:00",
+     "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+     "category": "커버곡",
+     "name": "유즈하 리코",
+     "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
+    }
+   ],
+   "name": "유즈하 리코",
    "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
   },
   {
    "id": "yt:rZux_UZC9RI",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:rZux_UZC9RI"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
    "title": "STELLIVE - Christmas just makes me happy 【Special Performance Video】",
    "start": "2026-12-24T00:00:10+09:00",
    "url": "https://www.youtube.com/watch?v=rZux_UZC9RI",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:rZux_UZC9RI",
+     "title": "STELLIVE - Christmas just makes me happy 【Special Performance Video】",
+     "start": "2026-12-24T00:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=rZux_UZC9RI",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg"
   },
   {
    "id": "cafe:1176149",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1176149"
+   ],
    "category": "",
    "title": "[강지x유니] どっちが好き？ coming soon",
    "start": "2026-12-23T19:00:11+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176149"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176149",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1176149",
+     "title": "[강지x유니] どっちが好き？ coming soon",
+     "start": "2026-12-23T19:00:11+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176149"
+    }
+   ]
   },
   {
    "id": "yt:vPYXOD9Q-Ek",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vPYXOD9Q-Ek"
+   ],
    "category": "커버곡",
-   "name": "아카네 리제",
    "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
    "start": "2026-12-22T19:00:08+09:00",
    "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vPYXOD9Q-Ek",
+     "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
+     "start": "2026-12-22T19:00:08+09:00",
+     "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg"
+    }
+   ],
+   "name": "아카네 리제",
    "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg"
   },
   {
    "id": "news:288380",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:288380",
+    "cafe:1174941"
+   ],
    "category": "굿즈",
    "title": "2026 시즈키 토아 생일 한정 굿즈 판매 마감 임박 안내",
    "start": "2026-12-22T12:00:09+09:00",
-   "url": "https://stellive.me/news/288380"
+   "url": "https://stellive.me/news/288380",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288380",
+     "title": "2026 시즈키 토아 생일 한정 굿즈 판매 마감 임박 안내",
+     "start": "2026-12-22T00:00:00+09:00",
+     "url": "https://stellive.me/news/288380",
+     "category": "굿즈",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1174941",
+     "title": "2026 시즈키 토아 생일 한정 굿즈 판매 마감 임박 안내",
+     "start": "2026-12-22T12:00:09+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
+    }
+   ]
   },
   {
    "id": "yt:P030aTaTgyY",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:P030aTaTgyY"
+   ],
    "category": "커버곡",
-   "name": "토키노 메리",
    "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
    "start": "2026-12-21T18:00:09+09:00",
    "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:P030aTaTgyY",
+     "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-21T18:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg"
   },
   {
    "id": "news:288336",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe",
+    "youtube"
+   ],
+   "ids": [
+    "news:288336",
+    "cafe:1173153",
+    "yt:FyfWg4CLLJE"
+   ],
    "category": "음악",
    "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 및 'FANFARE!' MV 공개 안내",
-   "start": "2026-12-21T00:05:16+09:00",
-   "url": "https://stellive.me/news/288336"
-  },
-  {
-   "id": "yt:FyfWg4CLLJE",
-   "source": "youtube",
-   "category": "영상",
-   "name": "스텔라이브",
-   "title": "STELLIVE - FANFARE! [Official MV]",
    "start": "2026-12-21T00:00:11+09:00",
-   "url": "https://www.youtube.com/watch?v=FyfWg4CLLJE",
+   "url": "https://stellive.me/news/288336",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288336",
+     "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 및 'FANFARE!' MV 공개 안내",
+     "start": "2026-12-21T00:00:00+09:00",
+     "url": "https://stellive.me/news/288336",
+     "category": "음악",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1173153",
+     "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 및 'FANFARE!' MV 공개 안내",
+     "start": "2026-12-21T00:05:16+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173153"
+    },
+    {
+     "source": "youtube",
+     "id": "yt:FyfWg4CLLJE",
+     "title": "STELLIVE - FANFARE! [Official MV]",
+     "start": "2026-12-21T00:00:11+09:00",
+     "url": "https://www.youtube.com/watch?v=FyfWg4CLLJE",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg"
   },
   {
    "id": "news:288334",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:288334",
+    "cafe:1173018"
+   ],
    "category": "음악",
    "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 예고",
    "start": "2026-12-20T23:30:48+09:00",
-   "url": "https://stellive.me/news/288334"
+   "url": "https://stellive.me/news/288334",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288334",
+     "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 예고",
+     "start": "2026-12-20T00:00:00+09:00",
+     "url": "https://stellive.me/news/288334",
+     "category": "음악",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1173018",
+     "title": "크리스마스 캐럴 앨범 < Our Little Christmas > 발매 예고",
+     "start": "2026-12-20T23:30:48+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1173018"
+    }
+   ]
   },
   {
    "id": "news:288331",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:288331",
+    "cafe:1172489"
+   ],
    "category": "콘텐츠",
    "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 깜짝 추가 품목 공개!",
    "start": "2026-12-20T22:00:20+09:00",
-   "url": "https://stellive.me/news/288331"
+   "url": "https://stellive.me/news/288331",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288331",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 깜짝 추가 품목 공개!",
+     "start": "2026-12-20T00:00:00+09:00",
+     "url": "https://stellive.me/news/288331",
+     "category": "콘텐츠",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1172489",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 깜짝 추가 품목 공개!",
+     "start": "2026-12-20T22:00:20+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1172489"
+    }
+   ]
   },
   {
    "id": "news:17363",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe",
+    "youtube"
+   ],
+   "ids": [
+    "news:17363",
+    "cafe:1170442",
+    "yt:Q3EzXhoZqFQ"
+   ],
    "category": "콘텐츠",
    "title": "STELLIVE : OUR LITTLE CHRISTMAS D-1!",
-   "start": "2026-12-19T19:00:54+09:00",
-   "url": "https://stellive.me/news/17363"
-  },
-  {
-   "id": "yt:Q3EzXhoZqFQ",
-   "source": "youtube",
-   "category": "영상",
-   "name": "스텔라이브",
-   "title": "[STELLIVE : OUR LITTLE CHRISTMAS] D-1!",
    "start": "2026-12-19T19:00:05+09:00",
-   "url": "https://www.youtube.com/watch?v=Q3EzXhoZqFQ",
+   "url": "https://stellive.me/news/17363",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:17363",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS D-1!",
+     "start": "2026-12-19T00:00:00+09:00",
+     "url": "https://stellive.me/news/17363",
+     "category": "콘텐츠",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1170442",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS D-1!",
+     "start": "2026-12-19T19:00:54+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1170442"
+    },
+    {
+     "source": "youtube",
+     "id": "yt:Q3EzXhoZqFQ",
+     "title": "[STELLIVE : OUR LITTLE CHRISTMAS] D-1!",
+     "start": "2026-12-19T19:00:05+09:00",
+     "url": "https://www.youtube.com/watch?v=Q3EzXhoZqFQ",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg"
   },
   {
    "id": "cafe:1167860",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1167860"
+   ],
    "category": "",
    "title": "스텔라이브 공식 카페 게시판 개편 및 크리에이터 카페 전환 안내",
    "start": "2026-12-17T15:31:12+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1167860",
+     "title": "스텔라이브 공식 카페 게시판 개편 및 크리에이터 카페 전환 안내",
+     "start": "2026-12-17T15:31:12+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860"
+    }
+   ]
   },
   {
    "id": "yt:uZELKBLxx5k",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:uZELKBLxx5k"
+   ],
    "category": "커버곡",
-   "name": "토키노 메리",
    "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
    "start": "2026-12-16T17:45:50+09:00",
    "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:uZELKBLxx5k",
+     "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-16T17:45:50+09:00",
+     "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg"
   },
   {
    "id": "cafe:1164983",
    "source": "cafe",
-   "category": "",
-   "title": "OUR LITTLE CHRISTMAS 콘서트 INFO 영상 공개!",
-   "start": "2026-12-13T21:01:26+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164983"
-  },
-  {
-   "id": "yt:AOxrVs39eRc",
-   "source": "youtube",
+   "sources": [
+    "cafe",
+    "youtube"
+   ],
+   "ids": [
+    "cafe:1164983",
+    "yt:AOxrVs39eRc"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
-   "title": "[STELLIVE : OUR LITTLE CHRISTMAS] 우리들의 작은 크리스마스🎄",
+   "title": "OUR LITTLE CHRISTMAS 콘서트 INFO 영상 공개!",
    "start": "2026-12-13T21:00:07+09:00",
-   "url": "https://www.youtube.com/watch?v=AOxrVs39eRc",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164983",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1164983",
+     "title": "OUR LITTLE CHRISTMAS 콘서트 INFO 영상 공개!",
+     "start": "2026-12-13T21:01:26+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164983"
+    },
+    {
+     "source": "youtube",
+     "id": "yt:AOxrVs39eRc",
+     "title": "[STELLIVE : OUR LITTLE CHRISTMAS] 우리들의 작은 크리스마스🎄",
+     "start": "2026-12-13T21:00:07+09:00",
+     "url": "https://www.youtube.com/watch?v=AOxrVs39eRc",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg"
   },
   {
    "id": "yt:wdoM12AJtpk",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:wdoM12AJtpk"
+   ],
    "category": "커버곡",
-   "name": "아카네 리제",
    "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
    "start": "2026-12-13T20:00:10+09:00",
    "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:wdoM12AJtpk",
+     "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
+     "start": "2026-12-13T20:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg"
+    }
+   ],
+   "name": "아카네 리제",
    "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg"
   },
   {
    "id": "news:17270",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:17270",
+    "cafe:1164807"
+   ],
    "category": "이벤트",
    "title": "STELLIVE : OUR LITTLE CHRISTMAS 공연 안내",
    "start": "2026-12-13T19:00:09+09:00",
-   "url": "https://stellive.me/news/17270"
+   "url": "https://stellive.me/news/17270",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:17270",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 공연 안내",
+     "start": "2026-12-13T00:00:00+09:00",
+     "url": "https://stellive.me/news/17270",
+     "category": "이벤트",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1164807",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 공연 안내",
+     "start": "2026-12-13T19:00:09+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164807"
+    }
+   ]
   },
   {
    "id": "yt:TCPva25tZg8",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:TCPva25tZg8"
+   ],
    "category": "커버곡",
-   "name": "하나코 나나",
    "title": "잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER",
    "start": "2026-12-12T19:50:06+09:00",
    "url": "https://www.youtube.com/watch?v=TCPva25tZg8",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:TCPva25tZg8",
+     "title": "잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER",
+     "start": "2026-12-12T19:50:06+09:00",
+     "url": "https://www.youtube.com/watch?v=TCPva25tZg8",
+     "category": "커버곡",
+     "name": "하나코 나나",
+     "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg"
+    }
+   ],
+   "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg"
   },
   {
    "id": "yt:0Je_hJ22rEo",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:0Je_hJ22rEo"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
    "title": "하나코 나나, 신의상 공개! - [신의상 공개 티저]",
    "start": "2026-12-11T18:00:09+09:00",
    "url": "https://www.youtube.com/watch?v=0Je_hJ22rEo",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:0Je_hJ22rEo",
+     "title": "하나코 나나, 신의상 공개! - [신의상 공개 티저]",
+     "start": "2026-12-11T18:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=0Je_hJ22rEo",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg"
   },
   {
    "id": "cafe:1162277",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1162277"
+   ],
    "category": "",
    "title": "스텔라이브 공식 온라인 스토어 멤버십 연동 안내",
    "start": "2026-12-11T12:00:49+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162277"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162277",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1162277",
+     "title": "스텔라이브 공식 온라인 스토어 멤버십 연동 안내",
+     "start": "2026-12-11T12:00:49+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162277"
+    }
+   ]
   },
   {
    "id": "news:17225",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:17225",
+    "cafe:1162276"
+   ],
    "category": "공지",
    "title": "스텔라이브 공식 온라인 스토어 오픈 안내",
    "start": "2026-12-11T12:00:36+09:00",
-   "url": "https://stellive.me/news/17225"
+   "url": "https://stellive.me/news/17225",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:17225",
+     "title": "스텔라이브 공식 온라인 스토어 오픈 안내",
+     "start": "2026-12-11T00:00:00+09:00",
+     "url": "https://stellive.me/news/17225",
+     "category": "공지",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1162276",
+     "title": "스텔라이브 공식 온라인 스토어 오픈 안내",
+     "start": "2026-12-11T12:00:36+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1162276"
+    }
+   ]
   },
   {
    "id": "news:17195",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:17195",
+    "cafe:1161467"
+   ],
    "category": "굿즈",
    "title": "토아의 생일 기념 깜짝 선물 공개! 🐷",
    "start": "2026-12-10T12:00:12+09:00",
-   "url": "https://stellive.me/news/17195"
+   "url": "https://stellive.me/news/17195",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:17195",
+     "title": "토아의 생일 기념 깜짝 선물 공개! 🐷",
+     "start": "2026-12-10T00:00:00+09:00",
+     "url": "https://stellive.me/news/17195",
+     "category": "굿즈",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1161467",
+     "title": "토아의 생일 기념 깜짝 선물 공개! 🐷",
+     "start": "2026-12-10T12:00:12+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1161467"
+    }
+   ]
   },
   {
    "id": "cafe:1159018",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1159018"
+   ],
    "category": "",
    "title": "스텔라이브 및 브레이브그룹 코리아 채용 공고 안내",
    "start": "2026-12-07T13:35:22+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159018"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159018",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1159018",
+     "title": "스텔라이브 및 브레이브그룹 코리아 채용 공고 안내",
+     "start": "2026-12-07T13:35:22+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1159018"
+    }
+   ]
   },
   {
    "id": "cafe:1158980",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1158980"
+   ],
    "category": "",
    "title": "스텔라이브 클리셰 하나코 나나 신의상 공개!",
    "start": "2026-12-07T12:01:24+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1158980",
+     "title": "스텔라이브 클리셰 하나코 나나 신의상 공개!",
+     "start": "2026-12-07T12:01:24+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158980"
+    }
+   ]
   },
   {
    "id": "news:17113",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:17113",
+    "cafe:1158232"
+   ],
    "category": "이벤트",
    "title": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
    "start": "2026-12-06T19:00:37+09:00",
-   "url": "https://stellive.me/news/17113"
+   "url": "https://stellive.me/news/17113",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:17113",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
+     "start": "2026-12-06T00:00:00+09:00",
+     "url": "https://stellive.me/news/17113",
+     "category": "이벤트",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1158232",
+     "title": "STELLIVE : OUR LITTLE CHRISTMAS 포스터 공개",
+     "start": "2026-12-06T19:00:37+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1158232"
+    }
+   ]
   },
   {
    "id": "cafe:1154827",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1154827"
+   ],
    "category": "",
    "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 예약 판매 마감 임박 안내",
    "start": "2026-12-03T14:04:23+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1154827",
+     "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 예약 판매 마감 임박 안내",
+     "start": "2026-12-03T14:04:23+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1154827"
+    }
+   ]
   },
   {
    "id": "cafe:1153635",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1153635"
+   ],
    "category": "",
    "title": "카카오 이모티콘 '강지는 오늘도 땡깡지' 판매 종료 안내",
    "start": "2026-12-02T12:01:07+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153635"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153635",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1153635",
+     "title": "카카오 이모티콘 '강지는 오늘도 땡깡지' 판매 종료 안내",
+     "start": "2026-12-02T12:01:07+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1153635"
+    }
+   ]
   },
   {
    "id": "cafe:1152748",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1152748"
+   ],
    "category": "",
    "title": "<STELLA MODE:ON> 굿즈 실물 사진 공개!",
    "start": "2026-12-01T16:01:18+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1152748",
+     "title": "<STELLA MODE:ON> 굿즈 실물 사진 공개!",
+     "start": "2026-12-01T16:01:18+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748"
+    }
+   ]
   },
   {
    "id": "news:16976",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:16976",
+    "cafe:1152618"
+   ],
    "category": "굿즈",
    "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
    "start": "2026-12-01T12:00:03+09:00",
-   "url": "https://stellive.me/news/16976"
+   "url": "https://stellive.me/news/16976",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:16976",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
+     "start": "2026-12-01T00:00:00+09:00",
+     "url": "https://stellive.me/news/16976",
+     "category": "굿즈",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1152618",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
+     "start": "2026-12-01T12:00:03+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152618"
+    }
+   ]
   },
   {
    "id": "news:16974",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:16974",
+    "cafe:1152597"
+   ],
    "category": "이벤트",
    "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
    "start": "2026-12-01T11:00:05+09:00",
-   "url": "https://stellive.me/news/16974"
+   "url": "https://stellive.me/news/16974",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:16974",
+     "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
+     "start": "2026-12-01T00:00:00+09:00",
+     "url": "https://stellive.me/news/16974",
+     "category": "이벤트",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1152597",
+     "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
+     "start": "2026-12-01T11:00:05+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
+    }
+   ]
   },
   {
    "id": "yt:-QANJOkKlHc",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:-QANJOkKlHc"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
    "title": "To You, My Light",
    "start": "2026-11-30T18:30:26+09:00",
    "url": "https://www.youtube.com/watch?v=-QANJOkKlHc",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:-QANJOkKlHc",
+     "title": "To You, My Light",
+     "start": "2026-11-30T18:30:26+09:00",
+     "url": "https://www.youtube.com/watch?v=-QANJOkKlHc",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg"
   },
   {
    "id": "cafe:1151816",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1151816"
+   ],
    "category": "",
    "title": "소속 아티스트 권익 보호 및 법적 대응 관련 안내",
    "start": "2026-11-30T17:53:20+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1151816",
+     "title": "소속 아티스트 권익 보호 및 법적 대응 관련 안내",
+     "start": "2026-11-30T17:53:20+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816"
+    }
+   ]
   },
   {
    "id": "cafe:1151742",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1151742"
+   ],
    "category": "",
    "title": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
    "start": "2026-11-30T17:00:19+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1151742",
+     "title": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
+     "start": "2026-11-30T17:00:19+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
+    }
+   ]
   },
   {
    "id": "news:16917",
    "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:16917",
+    "cafe:1151570"
+   ],
    "category": "굿즈",
    "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
-   "start": "2026-11-30T00:00:00+09:00",
-   "timeUnknown": true,
-   "url": "https://stellive.me/news/16917"
+   "start": "2026-11-30T12:00:02+09:00",
+   "url": "https://stellive.me/news/16917",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:16917",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
+     "start": "2026-11-30T00:00:00+09:00",
+     "url": "https://stellive.me/news/16917",
+     "category": "굿즈",
+     "timeUnknown": true
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1151570",
+     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
+     "start": "2026-11-30T12:00:02+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151570"
+    }
+   ]
   },
   {
    "id": "cafe:1150774",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1150774"
+   ],
    "category": "",
    "title": "12.20 Coming Soon!",
    "start": "2026-11-29T19:00:06+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1150774",
+     "title": "12.20 Coming Soon!",
+     "start": "2026-11-29T19:00:06+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1150774"
+    }
+   ]
   },
   {
    "id": "yt:2h-xow2kpDs",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:2h-xow2kpDs"
+   ],
    "category": "커버곡",
-   "name": "토키노 메리",
    "title": "시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover",
    "start": "2026-11-29T18:00:10+09:00",
    "url": "https://www.youtube.com/watch?v=2h-xow2kpDs",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:2h-xow2kpDs",
+     "title": "시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-11-29T18:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=2h-xow2kpDs",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
   },
   {
    "id": "yt:rFOYNcD51S0",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:rFOYNcD51S0"
+   ],
    "category": "커버곡",
-   "name": "아오쿠모 린",
    "title": "Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover",
    "start": "2026-11-28T20:30:11+09:00",
    "url": "https://www.youtube.com/watch?v=rFOYNcD51S0",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:rFOYNcD51S0",
+     "title": "Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover",
+     "start": "2026-11-28T20:30:11+09:00",
+     "url": "https://www.youtube.com/watch?v=rFOYNcD51S0",
+     "category": "커버곡",
+     "name": "아오쿠모 린",
+     "thumbnail": "https://i.ytimg.com/vi/rFOYNcD51S0/mqdefault.jpg"
+    }
+   ],
+   "name": "아오쿠모 린",
    "thumbnail": "https://i.ytimg.com/vi/rFOYNcD51S0/mqdefault.jpg"
   },
   {
    "id": "yt:ygBvTmjKkMI",
    "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:ygBvTmjKkMI"
+   ],
    "category": "영상",
-   "name": "스텔라이브",
    "title": "아오쿠모 린, 신의상 공개! - [신의상 공개 티저]",
    "start": "2026-11-27T18:00:38+09:00",
    "url": "https://www.youtube.com/watch?v=ygBvTmjKkMI",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:ygBvTmjKkMI",
+     "title": "아오쿠모 린, 신의상 공개! - [신의상 공개 티저]",
+     "start": "2026-11-27T18:00:38+09:00",
+     "url": "https://www.youtube.com/watch?v=ygBvTmjKkMI",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/ygBvTmjKkMI/mqdefault.jpg"
+    }
+   ],
+   "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/ygBvTmjKkMI/mqdefault.jpg"
   },
   {
    "id": "cafe:1148327",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1148327"
+   ],
    "category": "",
    "title": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
    "start": "2026-11-27T17:02:08+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1148327",
+     "title": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
+     "start": "2026-11-27T17:02:08+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327"
+    }
+   ]
   },
   {
    "id": "cafe:1148175",
    "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1148175"
+   ],
    "category": "",
    "title": "[아주르 프로밀리아] 시라유키 히나 - ‘별빛 걸음(Starlight Step)’ 발매",
    "start": "2026-11-27T12:04:41+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175"
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1148175",
+     "title": "[아주르 프로밀리아] 시라유키 히나 - ‘별빛 걸음(Starlight Step)’ 발매",
+     "start": "2026-11-27T12:04:41+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148175"
+    }
+   ]
   }
  ]
 }
