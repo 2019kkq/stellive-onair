@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:48:46+09:00",
+ "updatedAt": "2026-12-24T17:41:48+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -22,10 +22,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "뱀서 스텔라이브 버전 팬게임",
-   "start": "2026-12-22 12:57:36",
-   "category": ""
+   "status": "live",
+   "title": "꼬앵이 왔써요",
+   "start": "2026-12-24 17:02:14",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22931452/record/63297605/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -58,22 +59,25 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "오랜만에 젠레스 스토리보기",
-   "start": "2026-12-22 17:00:51",
-   "category": ""
+   "status": "live",
+   "title": "무슨일이 있었찌 (목소리가 잘 안나올슈도 아마도)",
+   "start": "2026-12-24 17:25:39",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22931776/record/63298336/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "협곡에 가쟈",
-   "start": "2026-12-22 15:55:58",
-   "category": ""
+   "status": "live",
+   "title": "스텔 회식 하고왔어욧 !!!",
+   "start": "2026-12-24 16:53:12",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22931252/record/63297330/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "부~자가 되어보자",
-   "start": "2026-12-22 20:00:14",
-   "category": ""
+   "status": "live",
+   "title": "스텔 회식 다녀와떠~~~>ㅁ<",
+   "start": "2026-12-24 17:29:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22931821/record/63298466/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -82,10 +86,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "스텔 마끼끼!!! 💛명조 커버곡 많관부!!💛",
-   "start": "2026-12-21 17:27:43",
-   "category": ""
+   "status": "live",
+   "title": "💛스텔 회식 하고 왔따잉💛 메리메리 크리스마스 이브!!",
+   "start": "2026-12-24 17:20:49",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22931718/record/63298140/thumbnail/image_480.jpg"
   }
  }
 }

@@ -5555,6 +5555,71 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176870"
    }
+  },
+  "1177007": {
+   "menuId": 431,
+   "written": "2026-12-24T17:33:38+09:00",
+   "readable": true,
+   "subject": "목요일 ! !",
+   "body": "하요링~👻오늘은!!! \n 8:30 방송입니다!!! \n 크리스마스 이브!! 같이 보내요 도리이..🎄🎅✨",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "목요일 ! ! · 방송 예정",
+    "start": "2026-12-24T20:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177007"
+   }
+  },
+  "1176994": {
+   "menuId": 151,
+   "written": "2026-12-24T17:23:49+09:00",
+   "readable": false,
+   "subject": "오누루은",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아카네 리제",
+    "title": "오누루은 · 방송 예정",
+    "start": "2026-12-24T17:23:49+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176994",
+    "timeUnknown": true
+   }
+  },
+  "1176970": {
+   "menuId": 250,
+   "written": "2026-12-24T17:11:19+09:00",
+   "readable": true,
+   "subject": "부우우우우ㅜ우우키!!",
+   "body": "6시!!!!! \n 이따보자요 \n 메리 크리스마스 이브!!🎄",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "부우우우우ㅜ우우키!! · 방송 예정",
+    "start": "2026-12-24T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176970"
+   }
+  },
+  "1176965": {
+   "menuId": 253,
+   "written": "2026-12-24T17:06:05+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "5시 30분에 할게요오!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-24T17:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176965"
+   }
   }
  }
 }

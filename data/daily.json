@@ -3,11 +3,29 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나요 히요리",
+   "title": "목요일 ! ! · 방송 예정",
+   "start": "2026-12-24T20:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177007"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나코 나나",
    "title": "오늘은 아마도 8시!",
    "start": "2026-12-24T20:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176843"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "부우우우우ㅜ우우키!! · 방송 예정",
+   "start": "2026-12-24T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176970"
   },
   {
    "kind": "schedule",
@@ -26,6 +44,25 @@
    "start": "2026-12-24T17:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176924"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송",
+   "start": "2026-12-24T17:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176965"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아카네 리제",
+   "title": "오누루은 · 방송 예정",
+   "start": "2026-12-24T17:23:49+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176994",
+   "timeUnknown": true
   },
   {
    "kind": "schedule",
@@ -315,5 +352,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-24T16:48:46+09:00"
+ "updatedAt": "2026-12-24T17:41:48+09:00"
 }
