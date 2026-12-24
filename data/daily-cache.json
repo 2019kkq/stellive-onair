@@ -5661,6 +5661,23 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
    }
+  },
+  "1177276": {
+   "menuId": 252,
+   "written": "2026-12-24T19:58:55+09:00",
+   "readable": true,
+   "subject": "10분 정도 늦을 것 같아용용",
+   "body": "커버곡 자막만 금방 달고 바로 올게요",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "10분 정도 늦을 것 같아용용 · 방송 예정",
+    "start": "2026-12-24T19:58:55+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177276",
+    "timeUnknown": true
+   }
   }
  }
 }

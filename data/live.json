@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T19:30:24+09:00",
+ "updatedAt": "2026-12-24T20:21:21+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -10,30 +10,31 @@
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "live",
-   "title": "🎅크리스마스에는 게임이 빠질 수 없지!☃️❄️",
+   "title": "🎅자석펫 처음으로 도전해보기!☃️❄️",
    "start": "2026-12-24 16:48:06",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22931183/record/63297227/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "26년 12월 23일. 스텔라이브 단체 오프만남 사변.",
+   "title": "오프 썰 풀 건데 너무 강한 말은 하지 마.................................................................",
    "start": "2026-12-24 18:57:46",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22933559/record/63301662/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "꼬앵이 왔써요",
+   "title": "면접 지원자 서류 확인 하는 공포게임",
    "start": "2026-12-24 17:02:14",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22931452/record/63297605/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "off",
-   "title": "전전전전전 플레의 플레이",
-   "start": "2026-12-22 18:31:36",
-   "category": ""
+   "status": "live",
+   "title": "[1부] 리제의 고단한 크리스마스 모임 후기🎉 [2부 asmr]",
+   "start": "2026-12-24 19:36:25",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22934825/record/63303781/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
@@ -56,10 +57,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "두 번 다시 가챠겜을 하지 않겠다고 다짐했건만 실버팰리스 찍먹",
-   "start": "2026-12-22 14:59:50",
-   "category": ""
+   "status": "live",
+   "title": "크리스마스(?) 이브(??)",
+   "start": "2026-12-24 20:13:17",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22936465/record/63306289/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
@@ -70,9 +72,9 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "짱 무서운 이상현상 공포게임",
+   "title": "레이튼 증기와 신세계 2장",
    "start": "2026-12-24 16:53:12",
-   "category": "룸 404",
+   "category": "레이튼 교수와 증기의 신세계",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22931252/record/63297330/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
