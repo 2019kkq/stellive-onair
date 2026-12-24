@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T21:59:26+09:00",
+ "updatedAt": "2026-12-24T22:59:06+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "스텔 크리스마스 콘서트 다시보기 나왔대요 !!",
+   "title": "사람인지 아닌지 반당해야해 ....",
    "start": "2026-12-24 16:43:55",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
@@ -24,9 +24,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "눈이 많이 왔소.....",
+   "title": "1221212121122121",
    "start": "2026-12-24 17:02:14",
-   "category": "종합 게임",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22931452/record/63297605/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -38,16 +38,16 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "어 난데",
+   "title": "산타는 없다",
    "start": "2026-12-24 18:02:41",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22932503/record/63299703/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
-   "title": "뭬ㅔㅔㅔㅔ리 크리스마스 2v",
+   "title": "크리스마스 스텔합방 대기방",
    "start": "2026-12-24 18:00:55",
-   "category": "저스트 채팅",
+   "category": "점프 킹",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22932417/record/63299592/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
@@ -66,23 +66,22 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "크리스마스 콘서트 다시보기",
+   "title": "메이플 일퀘하기",
    "start": "2026-12-24 17:25:39",
-   "category": "저스트 채팅",
+   "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22931776/record/63298336/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "레이튼 증기와 신세계 2장",
    "start": "2026-12-24 16:53:12",
-   "category": "레이튼 교수와 증기의 신세계",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22931252/record/63297330/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "유니선배가 선물해준 게임",
+   "title": "메리크리스마스이브 🧡",
    "start": "2026-12-24 17:29:28",
-   "category": "마녀의 집 MV",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22931821/record/63298466/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
