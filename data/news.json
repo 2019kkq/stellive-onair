@@ -2,30 +2,6 @@
  "updatedAt": "2026-12-25T02:43:30+09:00",
  "items": [
   {
-   "id": "yt:000000",
-   "source": "youtube",
-   "category": "공지",
-   "title": "[삭제 테스트] 원본에 없는 유튜브",
-   "start": "2026-12-24T12:00:00+09:00",
-   "url": "https://stellive.me/news/000000"
-  },
-  {
-   "id": "cafe:000000",
-   "source": "cafe",
-   "category": "공지",
-   "title": "[삭제 테스트] 원본에 없는 카페 공지",
-   "start": "2026-12-24T12:00:00+09:00",
-   "url": "https://stellive.me/news/000000"
-  },
-  {
-   "id": "news:000000",
-   "source": "official",
-   "category": "공지",
-   "title": "[삭제 테스트] 원본에 없는 공식 뉴스",
-   "start": "2026-12-24T12:00:00+09:00",
-   "url": "https://stellive.me/news/000000"
-  },
-  {
    "id": "yt:-ZzdM-prO8w",
    "source": "youtube",
    "category": "커버곡",
