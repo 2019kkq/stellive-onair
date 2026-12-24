@@ -1,33 +1,29 @@
 {
- "updatedAt": "2026-12-24T23:49:11+09:00",
+ "updatedAt": "2026-12-25T00:31:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "방종디펜스당했어 ,,,",
    "start": "2026-12-24 16:43:55",
-   "category": "쿼드릴리언 캐럿츠",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "🎅자석펫 처음으로 도전해보기!☃️❄️",
    "start": "2026-12-24 16:48:06",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22931183/record/63297227/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "히나랑 같이 콘서트 다시 보면서 크리스마스 이브 보낼 사람,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
    "start": "2026-12-24 18:57:46",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22933559/record/63301662/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "1221212121122121",
    "start": "2026-12-24 17:02:14",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22931452/record/63297605/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
@@ -70,10 +66,11 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "레이튼 증기와 신세계 2장",
-   "start": "2026-12-24 16:53:12",
-   "category": ""
+   "status": "live",
+   "title": "일 하러 가기전에 잠깐 ㅎ.ㅎ.ㅎ",
+   "start": "2026-12-25 00:00:00",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22942872/record/63314447/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
