@@ -2469,12 +2469,12 @@ function ddayTick(){
  if(clock&&clock.textContent!==text)clock.textContent=text;
 }
 ddayTick();setInterval(ddayTick,1000);
-/* 자동 새로고침 — 탭이 보일 때만. 방송 상태는 1분 경계마다, 공지·다시보기는 3분 간격(각 로더가 스스로 간격을 지킨다). */
+/* 자동 새로고침 — 탭이 보일 때만. 방송 상태·뉴스는 1분 경계마다, 공지·다시보기는 3분 간격(각 로더가 스스로 간격을 지킨다). */
 function refreshData(forceLive=false){
  if(document.visibilityState!=='visible')return;
  const now=Date.now();
  if(forceLive||!lastLiveAt||now-lastLiveAt>=LIVE_REFRESH_MS-1000)loadLive();
- loadDaily();loadArchive();if(page==='youtube')loadYouTube();loadNews();
+ loadDaily();loadArchive();if(page==='youtube')loadYouTube();loadNews(forceLive);
 }
 function scheduleTick(){
  clearTimeout(timer);

@@ -10,6 +10,10 @@
 방송 예고·휴방 같은 일상 글은 넣지 않고, 컴백·콘서트·굿즈·공지·커버곡·이벤트처럼
 "소식" 성격만 남긴다. 최근 30일 안의 것만, 최신순으로 최대 60건.
 
+소스를 한 번이라도 읽으면 그 소스 항목은 이번에 읽은 목록으로 통째로 바꾼다.
+원본에서 글이 내려가거나 삭제되면 다음 갱신부터 news.json 에서도 사라진다.
+오류·차단으로 그 소스를 못 읽었을 때만 저장해 둔 목록을 유지한다.
+
 Vercel 배포에서는 api/news.js 가 같은 일을 실시간으로 하며(CDN 60초 캐시),
 두 결과의 구조는 같다(index.html 이 어느 쪽을 받아도 같은 코드로 그린다).
 GitHub Actions 워크플로는 update_daily.py 가 이 스크립트를 함께 실행한다.
@@ -31,7 +35,7 @@ CAFE_ID = 29424353
 NEWS_LIST = "https://stellive.me/news"
 NEWS_DETAIL = "https://stellive.me/news/%s"
 CAFE_LIST = ("https://apis.naver.com/cafe-web/cafe2/ArticleListV2dot1.json"
-             "?search.clubid=%d&search.menuid=130&search.page=1&search.boardtype=L" % CAFE_ID)
+             "?search.clubid=%d&search.menuid=130&search.boardtype=L&search.page=%%d" % CAFE_ID)
 CAFE_ARTICLE = "https://cafe.naver.com/ArticleRead.nhn?clubid=%d&articleid=%%s" % CAFE_ID
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=%s"
 OFFICIAL = {"slug": "official", "name": "스텔라이브", "channelId": "UC2b4WRE5BZ6SIUWBeJU8rwg"}
@@ -41,6 +45,7 @@ MAX_ITEMS = 60       # 최신순 최대 건수
 KEEP_DAYS = 30       # 스냅샷에 남기는 기간
 RECENT_DAYS = 2      # 목록에 날짜만 있는 공식 뉴스의 시각을 상세 페이지에서 확인할 기간
 DETAIL_MAX = 4       # 시각 확인용 상세 요청 상한
+CAFE_MAX_PAGES = 3   # 카페 공지 목록을 넘겨 보는 최대 쪽 수(한 쪽 20건)
 
 NEWS_CATEGORY = {"GOODS": "굿즈", "MUSIC": "음악", "CONTENTS": "콘텐츠",
                  "EVENT": "이벤트", "OTHERS": "공지"}
@@ -174,28 +179,38 @@ def collect_official(now):
 
 # ---------------------------------------------------------------- 카페 공지
 def collect_cafe(now):
-    doc = json.loads(fetch_text(CAFE_LIST, timeout=12, headers={
-        "Accept": "application/json",
-        "Referer": "https://cafe.naver.com/stellive",
-    }))
-    articles = (((doc or {}).get("message") or {}).get("result") or {}).get("articleList") or []
+    """로그인 없이 읽히는 공개 공지사항(menuid=130)만 읽는다.
+
+    한 쪽에 20건이라 30일 치를 다 받을 때까지(최대 CAFE_MAX_PAGES 쪽) 넘겨 본다.
+    """
     cutoff = now - timedelta(days=KEEP_DAYS)
     out = []
-    for article in articles:
-        stamp = article.get("writeDateTimestamp")
-        if not stamp:
-            continue
-        when = datetime.fromtimestamp(int(stamp) / 1000, KST)
-        if when < cutoff:
-            continue
-        out.append({
-            "id": "cafe:%s" % article.get("articleId"),
-            "source": "cafe",
-            "category": "",
-            "title": clean_title(article.get("subject") or ""),
-            "start": kst_iso(when),
-            "url": CAFE_ARTICLE % article.get("articleId"),
-        })
+    for page in range(1, CAFE_MAX_PAGES + 1):
+        doc = json.loads(fetch_text(CAFE_LIST % page, timeout=12, headers={
+            "Accept": "application/json",
+            "Referer": "https://cafe.naver.com/stellive",
+        }))
+        result = ((doc or {}).get("message") or {}).get("result") or {}
+        articles = result.get("articleList") or []
+        oldest = None
+        for article in articles:
+            stamp = article.get("writeDateTimestamp")
+            if not stamp:
+                continue
+            when = datetime.fromtimestamp(int(stamp) / 1000, KST)
+            oldest = when if oldest is None else min(oldest, when)
+            if when < cutoff:
+                continue
+            out.append({
+                "id": "cafe:%s" % article.get("articleId"),
+                "source": "cafe",
+                "category": "",
+                "title": clean_title(article.get("subject") or ""),
+                "start": kst_iso(when),
+                "url": CAFE_ARTICLE % article.get("articleId"),
+            })
+        if not result.get("hasNext") or len(articles) < 20 or (oldest is not None and oldest < cutoff):
+            break
     return out
 
 

@@ -16,7 +16,10 @@
  *
  * 새 소식이 올라오자마자 뜨도록 CDN 에는 60초만 담아 둔다(s-maxage=60, stale-while-revalidate=120).
  * 사이트는 열려 있는 동안 1분마다 이 함수를 다시 불러 새 항목만 끼워 넣는다.
- * 일부 소스가 실패해도 나머지로 응답하고, 실패한 소스는 번들된 스냅샷 항목을 그대로 쓴다.
+ *
+ * 삭제 반영: 소스를 한 번이라도 읽으면 그 소스 항목은 이번에 읽은 목록으로 통째로 바꾼다.
+ * 원본에서 글이 내려가면 다음 호출부터 뉴스 탭에서도 사라진다(저장해 둔 항목과 합쳐 두지 않는다).
+ * 다만 네트워크 오류·일시적 차단으로 그 소스를 못 읽었을 때만 저장된 스냅샷 항목을 유지한다.
  * 전부 실패하면 스냅샷만 no-store 로 돌려준다.
  */
 const https = require('https');
@@ -31,7 +34,7 @@ const NEWS_DETAIL = 'https://stellive.me/news/';
 const CAFE_LIST =
   'https://apis.naver.com/cafe-web/cafe2/ArticleListV2dot1.json?search.clubid=' +
   CAFE_ID +
-  '&search.menuid=130&search.page=1&search.boardtype=L';
+  '&search.menuid=130&search.boardtype=L&search.page=';
 const CAFE_ARTICLE = 'https://cafe.naver.com/ArticleRead.nhn?clubid=' + CAFE_ID + '&articleid=';
 const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=';
 const OFFICIAL = { slug: 'official', name: '스텔라이브', channelId: 'UC2b4WRE5BZ6SIUWBeJU8rwg' };
@@ -41,6 +44,7 @@ const KEEP_DAYS = 30; // 스냅샷에 남기는 기간 · 여기서 새로 받�
 const MAX_ITEMS = 60;
 const RECENT_DAYS = 2; // 목록에 날짜만 있는 공식 뉴스의 시각을 상세 페이지에서 확인할 기간
 const DETAIL_MAX = 4;
+const CAFE_MAX_PAGES = 3; // 카페 공지 목록을 넘겨 보는 최대 쪽 수(한 쪽 20건)
 const FETCH_TIMEOUT_MS = 4500;
 const DETAIL_TIMEOUT_MS = 3000;
 
@@ -205,26 +209,35 @@ async function collectOfficial(nowMs) {
 }
 
 // ---------------------------------------------------------------- 카페 공지
+/** 로그인 없이 읽히는 공개 공지사항(menuid=130)만 읽는다. 한 쪽에 20건이라
+ *  30일 치를 다 받을 때까지(최대 CAFE_MAX_PAGES 쪽) 넘겨 본다. */
 async function collectCafe(nowMs) {
-  const raw = await fetchText(CAFE_LIST, FETCH_TIMEOUT_MS, {
-    Accept: 'application/json',
-    Referer: 'https://cafe.naver.com/stellive',
-  });
-  const doc = JSON.parse(raw);
-  const articles = ((((doc || {}).message || {}).result || {}).articleList) || [];
   const cutoff = nowMs - KEEP_DAYS * DAY_MS;
   const out = [];
-  for (const article of articles) {
-    const stamp = Number(article && article.writeDateTimestamp);
-    if (!stamp || stamp < cutoff) continue;
-    out.push({
-      id: 'cafe:' + article.articleId,
-      source: 'cafe',
-      category: '',
-      title: cleanTitle(article.subject || ''),
-      start: kstIso(stamp),
-      url: CAFE_ARTICLE + article.articleId,
+  for (let page = 1; page <= CAFE_MAX_PAGES; page += 1) {
+    const raw = await fetchText(CAFE_LIST + page, FETCH_TIMEOUT_MS, {
+      Accept: 'application/json',
+      Referer: 'https://cafe.naver.com/stellive',
     });
+    const doc = JSON.parse(raw);
+    const result = ((((doc || {}).message || {}).result) || {});
+    const articles = result.articleList || [];
+    let oldest = null;
+    for (const article of articles) {
+      const stamp = Number(article && article.writeDateTimestamp);
+      if (!stamp) continue;
+      if (oldest === null || stamp < oldest) oldest = stamp;
+      if (stamp < cutoff) continue;
+      out.push({
+        id: 'cafe:' + article.articleId,
+        source: 'cafe',
+        category: '',
+        title: cleanTitle(article.subject || ''),
+        start: kstIso(stamp),
+        url: CAFE_ARTICLE + article.articleId,
+      });
+    }
+    if (!result.hasNext || articles.length < 20 || (oldest !== null && oldest < cutoff)) break;
   }
   return out;
 }
@@ -449,3 +462,4 @@ module.exports.parseNewsList = parseNewsList;
 module.exports.parseNewsDetailTime = parseNewsDetailTime;
 module.exports.similarTitle = similarTitle;
 module.exports.dedupe = dedupe;
+module.exports.merge = merge;
