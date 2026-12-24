@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T18:34:08+09:00",
+ "updatedAt": "2026-12-24T19:30:24+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "어재 스텔 단채 회식 하고 와쪄 ...!!!",
+   "title": "스텔 크리스마스 콘서트 다시보기 나왔대요 !!",
    "start": "2026-12-24 16:43:55",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
@@ -16,10 +16,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22931183/record/63297227/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "크리스마스 이브에 안자는해둥이있나요 사변",
-   "start": "2026-12-24 03:09:47",
-   "category": ""
+   "status": "live",
+   "title": "26년 12월 23일. 스텔라이브 단체 오프만남 사변.",
+   "start": "2026-12-24 18:57:46",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22933559/record/63301662/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
@@ -62,23 +63,23 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "어제 있었떤일 말해보까여",
+   "title": "크리스마스 콘서트 다시보기",
    "start": "2026-12-24 17:25:39",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22931776/record/63298336/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "스텔 회식 하고왔어욧 !!!",
+   "title": "짱 무서운 이상현상 공포게임",
    "start": "2026-12-24 16:53:12",
-   "category": "저스트 채팅",
+   "category": "룸 404",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22931252/record/63297330/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "스텔 회식 다녀와떠~~~>ㅁ<",
+   "title": "유니선배가 선물해준 게임",
    "start": "2026-12-24 17:29:28",
-   "category": "저스트 채팅",
+   "category": "마녀의 집 MV",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22931821/record/63298466/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -89,9 +90,9 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "💛스텔 회식 하고 왔따잉💛 메리메리 크리스마스 이브!!",
+   "title": "💛이브니까 살짝의 공겜..?💛 메리메리 크리스마스 이브!!",
    "start": "2026-12-24 17:20:49",
-   "category": "저스트 채팅",
+   "category": "리틀 나이트메어",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22931718/record/63298140/thumbnail/image_480.jpg"
   }
  }

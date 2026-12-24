@@ -28,6 +28,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176843"
   },
   {
+   "kind": "notice",
+   "official": true,
+   "name": "토키노 메리",
+   "title": "STELLIVE : OUR LITTLE CHRISTMAS 콘서트 다시보기 공개 및 배경화면 배포 안내",
+   "start": "2026-12-24T19:01:38+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "텐코 시부키",
@@ -361,5 +371,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-24T18:34:08+09:00"
+ "updatedAt": "2026-12-24T19:30:24+09:00"
 }
