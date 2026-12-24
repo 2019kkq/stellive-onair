@@ -1,17 +1,19 @@
 {
- "updatedAt": "2026-12-24T15:36:43+09:00",
+ "updatedAt": "2026-12-24T16:48:46+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "우리는우리",
-   "start": "2026-12-21 16:03:05",
-   "category": ""
+   "status": "live",
+   "title": "어재 스텔 단채 회식 하고 와쪄 ...!!!",
+   "start": "2026-12-24 16:43:55",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "매일김밥먹음☃️❄️",
-   "start": "2026-12-22 16:59:30",
-   "category": ""
+   "status": "live",
+   "title": "🎅크리스마스에는 게임이 빠질 수 없지!☃️❄️",
+   "start": "2026-12-24 16:48:06",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22931183/record/63297227/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",

@@ -21,11 +21,39 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "토키노 메리",
+   "title": "크리스마스 이브다앙!! · 방송 예정",
+   "start": "2026-12-24T17:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176924"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!",
+   "start": "2026-12-24T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176870"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 24일 방송 일정!",
    "start": "2026-12-24T16:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176840"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아야츠노 유니",
+   "title": "오늘 방송",
+   "start": "2026-12-24T15:45:37+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176879",
+   "timeUnknown": true
   },
   {
    "kind": "schedule",
@@ -287,5 +315,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-24T15:36:44+09:00"
+ "updatedAt": "2026-12-24T16:48:46+09:00"
 }
