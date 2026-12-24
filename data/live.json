@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T20:21:21+09:00",
+ "updatedAt": "2026-12-24T21:05:13+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "스텔 크리스마스 콘서트 다시보기 나왔대요 !!",
    "start": "2026-12-24 16:43:55",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -24,7 +24,7 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "면접 지원자 서류 확인 하는 공포게임",
+   "title": "눈이 많이 왔소.....",
    "start": "2026-12-24 17:02:14",
    "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22931452/record/63297605/thumbnail/image_480.jpg"
@@ -51,10 +51,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22932417/record/63299592/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
-   "status": "off",
-   "title": "낮잠자고 코가 막혀도 쌀먹하는",
-   "start": "2026-12-22 20:59:03",
-   "category": ""
+   "status": "live",
+   "title": "메리 크리스마스 이브!🎄",
+   "start": "2026-12-24 21:00:17",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710405/live/22938014/record/63308712/thumbnail/image_480.jpg"
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
@@ -85,10 +86,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22931821/record/63298466/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "바다로 가볼까나요",
-   "start": "2026-12-22 21:30:35",
-   "category": ""
+   "status": "live",
+   "title": "다녀왔습니다!!! 메리크리스마스이브!🎄",
+   "start": "2026-12-24 20:30:41",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22937011/record/63307182/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
