@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T22:59:06+09:00",
+ "updatedAt": "2026-12-24T23:49:11+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "사람인지 아닌지 반당해야해 ....",
+   "title": "방종디펜스당했어 ,,,",
    "start": "2026-12-24 16:43:55",
-   "category": "종합 게임",
+   "category": "쿼드릴리언 캐럿츠",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22931136/record/63297136/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -31,17 +31,16 @@
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
-   "title": "[1부] 리제의 고단한 크리스마스 모임 후기🎉 [2부 asmr]",
+   "title": "[3dio] 크리스마스 선물로 짜릿한 asmr",
    "start": "2026-12-24 19:36:25",
-   "category": "저스트 채팅",
+   "category": "ASMR",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22934825/record/63303781/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "산타는 없다",
    "start": "2026-12-24 18:02:41",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22932503/record/63299703/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "live",
@@ -65,11 +64,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22936465/record/63306289/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "live",
+   "status": "off",
    "title": "메이플 일퀘하기",
    "start": "2026-12-24 17:25:39",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22931776/record/63298336/thumbnail/image_480.jpg"
+   "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
@@ -93,9 +91,9 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "💛이브니까 살짝의 공겜..?💛 메리메리 크리스마스 이브!!",
+   "title": "💛스텔 마끼끼💛 메리메리 크리스마스 이브!!",
    "start": "2026-12-24 17:20:49",
-   "category": "리틀 나이트메어",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22931718/record/63298140/thumbnail/image_480.jpg"
   }
  }
