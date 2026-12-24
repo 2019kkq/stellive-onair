@@ -5620,6 +5620,30 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176965"
    }
+  },
+  "1177074": {
+   "menuId": 251,
+   "written": "2026-12-24T18:06:41+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 9시에 와용! \n 좀 이따 봅쉬다 쿠리미들~",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-24T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177074"
+   }
+  },
+  "1177042": {
+   "menuId": 149,
+   "written": "2026-12-24T17:50:04+09:00",
+   "readable": false,
+   "subject": "어 나 히난데",
+   "body": "",
+   "record": null
   }
  }
 }
