@@ -733,4 +733,10 @@ if __name__ == "__main__":
         main()
     except Exception as exc:  # noqa: BLE001 — 워크플로가 깨지지 않도록 조용히 경고만 남긴다
         print("warn: 공지·일정 수집을 건너뜁니다 — %s" % exc, file=sys.stderr)
+    # 뉴스 탭 스냅샷(data/news.json)도 같은 실행에서 갱신한다(워크플로 파일은 고치지 않는다).
+    try:
+        import update_news
+        update_news.main()
+    except Exception as exc:  # noqa: BLE001
+        print("warn: 소식 수집을 건너뜁니다 — %s" % exc, file=sys.stderr)
     sys.exit(0)

@@ -17,17 +17,20 @@
 | `data/videos.json` | 멤버별 최근 다시보기 기록(썸네일·길이·링크) |
 | `data/youtube.json` | 멤버 14명과 공식 채널의 최신 유튜브 영상·쇼츠·커버곡(썸네일·게시 시각·조회수·종류) + `updatedAt` |
 | `data/daily.json` | 공식 공지·방송 일정 기록 + `updatedAt` (카페에서 자동 수집, 공지사항 글은 `official: true`, 시각을 못 읽은 일정은 `timeUnknown: true`) |
+| `data/news.json` | 뉴스 탭 소식 타임라인 + `updatedAt` (공식 뉴스 `stellive.me/news`, 카페 공지사항 `menuid=130`, 공식 유튜브·멤버 커버곡. 최근 30일·최대 60건) |
 | `data/daily-cache.json` | 자동 수집이 확인한 카페 글의 판정 캐시(판정에 쓴 제목·본문과 `ruleVersion` 포함, 같은 글을 다시 읽지 않도록) |
 | `scripts/update_live.py` | 치지직에서 방송 상태를 받아 `data/live.json` 갱신 |
 | `scripts/update_videos.py` | 새 다시보기만 `data/videos.json`에 추가 |
 | `scripts/update_youtube.py` | 멤버 14명·공식 채널의 유튜브 RSS를 읽어 `data/youtube.json` 갱신 |
 | `scripts/update_daily.py` | 네이버 카페(공지사항·멤버 게시판)에서 공지와 방송 일정을 모아 `data/daily.json` 갱신 |
+| `scripts/update_news.py` | 공식 뉴스·카페 공지·유튜브(공식 채널 소식·멤버 커버곡)를 모아 `data/news.json` 갱신 (`update_daily.py` 가 같은 실행에서 함께 돌림) |
 | `scripts/actions/update-data.yml` | 위 스크립트를 10분마다 실행하는 워크플로. **아래 설명대로 한 번 옮겨 붙여야 동작합니다.** |
 | `api/live.js` | Vercel 서버리스 함수. `GET /api/live` 로 14명 방송 상태를 그때그때 치지직에서 직접 조회 |
 | `api/daily.js` | Vercel 서버리스 함수. `GET /api/daily` 로 카페 공지사항·멤버 게시판을 그때그때 직접 조회해 `data/daily.json` 과 같은 구조로 응답 |
 | `api/videos.js` | Vercel 서버리스 함수. `GET /api/videos` 로 14명 최근 다시보기를 그때그때 치지직에서 조회해 `data/videos.json` 과 같은 구조로 응답 |
 | `api/youtube.js` | Vercel 서버리스 함수. `GET /api/youtube` 로 멤버 14명·공식 채널의 유튜브 RSS를 병렬로 읽어 `data/youtube.json` 과 같은 구조로 응답 |
-| `vercel.json` | 위 네 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
+| `api/news.js` | Vercel 서버리스 함수. `GET /api/news` 로 공식 뉴스·카페 공지·유튜브를 직접 읽어 `data/news.json` 과 같은 구조로 응답 (CDN 60초 캐시) |
+| `vercel.json` | 위 다섯 함수를 서울 리전(`icn1`)에서 실행하도록 지정 |
 
 ## 데이터가 갱신되는 방식
 
@@ -49,6 +52,7 @@ GitHub Pages는 정적 호스팅이라 브라우저가 치지직 API를 직접 �
 - 매시 정각대에 `scripts/update_videos.py` — 새 다시보기를 `data/videos.json`에 추가
 - 한 시간에 한 번 `scripts/update_youtube.py` — 멤버·공식 채널의 유튜브 RSS를 읽어 `data/youtube.json` 갱신
 - 매 실행마다 `scripts/update_daily.py` — 네이버 카페 `공지사항`과 멤버 게시판에서 공지·방송 일정을 모아 `data/daily.json` 갱신
+- 매 실행마다 `scripts/update_news.py` (`update_daily.py` 가 함께 실행) — 공식 뉴스·카페 공지·유튜브 소식을 모아 `data/news.json` 갱신 (GitHub Pages 는 워크플로 주기인 5분만큼 늦을 수 있음)
 - 내용이 바뀔 때만 커밋하므로 커밋 기록이 과도하게 쌓이지 않습니다.
 
 사이트는 열려 있는 동안 `data/live.json`을 1분마다 다시 읽고, 화면에 `치지직 상태 M/D HH:MM 기준`이라고 스냅샷 시각을 표시합니다.
@@ -97,6 +101,15 @@ Vercel 주소 `https://stellive-onair-rosy.vercel.app` 에서는 `api/live.js` �
 CDN 에 5분만 담아 둡니다(`s-maxage=300, stale-while-revalidate=600`). 한 채널이 실패해도 나머지로 응답하고
 그 채널은 번들된 스냅샷을 씁니다. 전부 실패하면 스냅샷만 `no-store` 로 돌려줍니다.
 `index.html` 은 `./api/youtube` 를 먼저 시도하고, 없거나 실패하면 `./data/youtube.json` 으로 조용히 대체합니다.
+
+`api/news.js` 는 뉴스 탭의 소식을 실시간으로 가져옵니다. `GET /api/news` 요청마다 공식 뉴스(`stellive.me/news`),
+네이버 카페 공지사항(`menuid=130`, 로그인 없이 읽히는 공개 목록), 유튜브 RSS 15채널(공식 채널의 소식성 영상 + 멤버 커버곡)을
+병렬로 읽어 한 타임라인으로 합칩니다. 방송 예고·휴방 같은 일상 글과 `[스텔라 핫클립]`·쇼츠는 빼고, 카페 글이 공식 뉴스와
+같은 소식이면 공식 뉴스만 남깁니다(공식 뉴스에 시각이 없으면 카페 글 시각을 옮김). 최근 30일·최신순 최대 60건.
+응답은 `data/news.json` 과 같은 구조(`updatedAt` + `items`)이고, 새 소식이 올라오자마자 뜨도록 CDN 에 60초만 담아 둡니다
+(`s-maxage=60, stale-while-revalidate=120`). 사이트는 열려 있는 동안 1분마다 `/api/news` 를 조용히 다시 불러 새 항목만
+끼워 넣고, 새 항목에는 `새 소식` 표시를 답니다(이미 본 항목 id 는 `localStorage.stellaNewsSeen` 에 기록).
+X(`@StelLive_kr`)는 로그인 없이 읽히는 공개 경로가 모두 막혀(공식 신디케이션 429·빈 응답, 미러 410/451/403) 소스에서 뺐습니다.
 
 ### 글 판정 규칙
 
@@ -165,6 +178,8 @@ python3 -m http.server 8000   # 이 폴더에서 실행 후 http://localhost:800
 - 방송 날짜가 하루 밀리던 판정 수정: 한 글에 `오늘`과 `내일`이 함께 있으면 시각에 가장 가까운 날짜 말을 그 방송의 날로 봄(히요리 2026-12-09 17:46 글 `수요일 ! !`이 12-10 21:00으로 잡혔다). `RULE_VERSION` 5
 - **크리스마스 콘서트 D-day 띠(2026-12-15 추가)**: 머리글 바로 아래에 「STELLIVE : OUR LITTLE CHRISTMAS」(2026-12-20 19:00 · 무료 온라인 콘서트, 공식 치지직 `19756e03390de6b00dad0db88e0bb058`)까지 남은 시간을 `D-4` 필과 한 줄 시·분·초(`21:56:03`)로 보여 준다. 시작 시각(19:00)이 지나면 ‘지금 콘서트 중’, 22:00이 지나면 띠가 조용히 사라진다. 띠를 누르면 치지직으로 새 창 이동. 연보라·아이보리 파스텔에 트리 선화와 눈송이 점만 더해 겨울 분위기를 내고, 남은 시간은 `tabular-nums`로 폭을 고정해 1초마다 흔들리지 않는다. 좁은 화면(850px 이하)에서는 D-4·남은 시간·보기 링크가 아래 한 줄로 내려간다
 - **바닥글 안내 정리(2026-12-16 추가)**: 바닥글 두 칸 아래에 「비공식 팬 사이트」·「비영리·무수익」·「저작권」 세 줄을 굵은 이름표와 함께 한 줄씩 두고 가는 구분선으로 나눔. 저작권 줄은 “이미지·이름 등 모든 저작권은 스텔라이브(Stellive)와 각 원저작권자에게 있음”을 밝힘. 13px, 라이트 6.6:1·다크 7.8:1 대비, `word-break: keep-all`로 낱말 가운데가 아니라 띄어쓰기에서 줄을 바꿈. 좁은 화면에서는 각 줄이 두어 줄로 접히고, 바닥글 끝에 4.25rem 여백을 두어 떠 있는 ‘↑’ 단추에 마지막 줄이 가리지 않음
+
+- **뉴스 탭(2026-12-25 추가)**: 기존 네 탭 옆에 `뉴스` 탭을 더해 공식 뉴스(`stellive.me/news`)·카페 공지사항·공식 유튜브 소식·멤버 커버곡을 날짜별로 묶어 최신순 타임라인으로 보여 준다. 각 항목에 출처 배지·분류·멤버(유튜브)·시각, 제목을 누르면 원문이 새 창으로 열림. 처리 중 새로 들어온 항목에는 ‘새 소식’ 표시. `api/news.js`(Vercel, CDN 60초)와 `data/news.json`(GitHub Pages, 워크플로 5분 주기) 중 먼저 되는 쪽을 씀. 상단 탭이 다섯 칸이 되어 모바일 그리드와 넓은 화면 머리글 간격을 조정함
 
 ## 저작권
 

@@ -1361,6 +1361,118 @@ html[data-mode="dark"] .ddayPill { background: linear-gradient(135deg, #7f5ad0, 
   .dday:hover { transform: none; }
   .dday.isLive .ddayState::before { animation: none; }
 }
+/* ==========================================================================
+   21. 뉴스 탭 — 스텔라이브 소식 타임라인 (2026-12-25)
+   출처: 공식 뉴스(stellive.me/news) · 카페 공지 · 공식/멤버 유튜브(커버곡).
+   날짜별로 묶어 최신순으로 보여 주고, 새로 들어온 항목에는 '새 소식' 표시를 단다.
+   빨간 강조는 쓰지 않고 사이트의 연보라·아이보리 파스텔 톤만 쓴다.
+   ========================================================================== */
+.newsGroups { display: grid; gap: 1.15rem; }
+.newsGroup { display: grid; gap: .5rem; }
+.newsDay {
+  margin: 0; padding: .35rem .7rem .35rem .75rem;
+  display: flex; align-items: baseline; gap: .5rem;
+  border: 1px solid #e6e1f1; border-left: 3px solid #b9a2e8; border-radius: .7rem;
+  background: #ffffffe8; color: var(--ink-2);
+  font-size: .9375rem; font-weight: 800; letter-spacing: -.02em;
+  box-shadow: 0 .45rem 1.1rem -1rem #241d4d33; backdrop-filter: blur(5px);
+  font-variant-numeric: tabular-nums;
+}
+.newsDay small { font-size: .8125rem; font-weight: 600; color: var(--ink-4); }
+.newsList { display: grid; gap: .5rem; }
+.newsItem {
+  display: flex; align-items: center; gap: .85rem;
+  padding: .85rem 1rem;
+  background: #fff; border: 1px solid var(--line); border-radius: .9rem;
+  box-shadow: 0 .55rem 1.4rem -1.15rem #241d4d1f;
+}
+.newsItem.isNew { border-color: #d7c4f4; background: linear-gradient(100deg, #fbf7ff 0%, #ffffff 62%); }
+.newsThumb {
+  flex: 0 0 auto; width: 6.5rem; aspect-ratio: 16 / 9;
+  border-radius: .5rem; object-fit: cover;
+  background: linear-gradient(115deg, #f1eafc, #fbf0f6);
+}
+.newsMain { flex: 1 1 auto; min-width: 0; }
+.newsMeta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .45rem;
+  font-size: .8125rem; line-height: 1.45; color: var(--ink-4); font-variant-numeric: tabular-nums;
+}
+.newsBadge {
+  display: inline-flex; align-items: center; padding: .08rem .5rem; border-radius: 999px;
+  border: 1px solid #ddd5ea; background: #f4f1fa; color: #4f4861;
+  font-size: .8125rem; font-weight: 750; line-height: 1.5; white-space: nowrap;
+}
+.newsBadge.official { background: #ede6fc; border-color: #d8c8f5; color: #4d2d86; }
+.newsBadge.cafe { background: #e7f7ef; border-color: #bfe6d3; color: #0a6b45; }
+.newsBadge.youtube { background: #fdeceb; border-color: #f4c9c9; color: #9b1c1c; }
+.newsNew {
+  display: inline-flex; align-items: center; padding: .08rem .5rem; border-radius: 999px;
+  background: #fff4d6; border: 1px solid #ecd59c; color: #7a5306;
+  font-size: .8125rem; font-weight: 800; line-height: 1.5; white-space: nowrap;
+}
+.newsCat { color: var(--ink-3); font-weight: 650; }
+.newsTime { color: var(--ink-4); }
+.newsWho { color: var(--ink-3); font-weight: 650; }
+.newsTitle {
+  display: block; margin-top: .22rem;
+  font-size: 1.0625rem; font-weight: 750; line-height: 1.45; letter-spacing: -.015em;
+  color: var(--ink); word-break: keep-all; overflow-wrap: break-word;
+}
+a.newsTitle:hover, a.newsTitle:focus-visible {
+  text-decoration: underline; text-underline-offset: .16em; text-decoration-color: #b6a4dc;
+}
+.newsGo { flex: 0 0 auto; font-size: .875rem; font-weight: 650; color: var(--accent-ink); white-space: nowrap; }
+html[data-mode="dark"] .newsDay {
+  background: #1b1729d9; border-color: #322b47; border-left-color: #6f5aa3;
+  box-shadow: 0 .45rem 1.1rem -1rem #00000080; color: #ece8f6;
+}
+html[data-mode="dark"] .newsItem { background: #1d1930; border-color: #322b47; box-shadow: 0 .55rem 1.4rem -1.15rem #000000a6; }
+html[data-mode="dark"] .newsItem.isNew { border-color: #51437a; background: linear-gradient(100deg, #26203c 0%, #1d1930 65%); }
+html[data-mode="dark"] .newsThumb { background: linear-gradient(115deg, #2a2342 0%, #2c2130 100%); }
+html[data-mode="dark"] .newsBadge { background: #2a2637; border-color: #46434f; color: #c4bdd6; }
+html[data-mode="dark"] .newsBadge.official { background: #332a4e; border-color: #58487f; color: #ddc9ff; }
+html[data-mode="dark"] .newsBadge.cafe { background: #17352a; border-color: #245c45; color: #7fe3b4; }
+html[data-mode="dark"] .newsBadge.youtube { background: #3a1f22; border-color: #6a2f35; color: #ff9a9a; }
+html[data-mode="dark"] .newsNew { background: #3a3018; border-color: #6d5a2a; color: #ffdc9a; }
+html[data-mode="dark"] .newsTitle { color: #f1eefa; }
+html[data-mode="dark"] .newsCat, html[data-mode="dark"] .newsWho { color: #c6bfd6; }
+html[data-mode="dark"] .newsMeta { color: #b0a8c4; }
+html[data-mode="dark"] a.newsTitle:hover, html[data-mode="dark"] a.newsTitle:focus-visible { text-decoration-color: #7a68a8; }
+@container screen-layout (max-width: 690px) {
+  .newsGroups { gap: .95rem; }
+  .newsDay { font-size: .875rem; padding: .3rem .55rem .3rem .65rem; }
+  .newsItem { padding: .75rem .8rem; gap: .65rem; align-items: flex-start; }
+  .newsThumb { width: 5.25rem; }
+  .newsTitle { font-size: .9375rem; line-height: 1.42; }
+  .newsGo { display: none; }
+  .newsMeta { font-size: .8125rem; }
+  /* 상단 탭이 다섯 칸이 되어도 '방송 현황'이 한 줄에 남도록 조금 좁게 */
+  .bar nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+  .bar nav button { padding: 0 .05rem; font-size: .875rem; letter-spacing: -.02em; }
+}
+@container screen-layout (max-width: 400px) {
+  .bar nav button { padding: 0; font-size: .8125rem; letter-spacing: -.025em; }
+}
+/* 탭이 다섯 개가 되어도 넓은 화면에서 머리글이 한 줄에 남도록 간격을 조금 줄인다 */
+@container screen-layout (min-width: 1100.02px) {
+  .bar { gap: 1.15rem; }
+  .bar nav { gap: 1.15rem; }
+  .bar .barTools { gap: .3rem .65rem; }
+  .bar .time { white-space: nowrap; }
+}
+@container screen-layout (max-width: 1300px) and (min-width: 1100.02px) {
+  .bar { gap: .9rem; }
+  .bar nav { gap: .85rem; }
+  .bar .barTools { gap: .25rem .5rem; }
+}
+/* 1100~1240px 은 폭이 모자라 탭이 다음 줄로 내려간다(690~1100px 과 같은 두 줄 구조) */
+@container screen-layout (max-width: 1240px) and (min-width: 1100.02px) {
+  .bar { height: auto; min-height: 4.5rem; flex-wrap: wrap; padding: .35rem 0 0; row-gap: .1rem; column-gap: .9rem; }
+  .bar .barTools { order: 1; width: auto; margin-left: auto; padding-bottom: 0; }
+  .bar .time { order: 2; margin-left: 0; }
+  .bar nav { order: 3; width: 100%; height: 2.75rem; gap: 1.25rem; }
+  .bar nav button { padding-top: 0; padding-bottom: 0; }
+}
 </style><body><script>
 function applyView(value) {
   document.documentElement.dataset.view = ['phone', 'desktop'].includes(value) ? value : 'auto';
@@ -1381,7 +1493,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true">00:00:00</span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span><p class="footnote"><span><b>비공식 팬 사이트</b> 스텔라이브 공식 사이트가 아니라, 팬이 직접 만든 사이트입니다.</span><span><b>비영리·무수익</b> 광고·후원 등 어떠한 수익화도 하지 않습니다.</span><span><b>저작권</b> 사이트에 쓰인 이미지·이름 등 모든 저작권은 스텔라이브(Stellive)와 각 원저작권자에게 있습니다.</span></p></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button><button data-page="news">뉴스</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true">00:00:00</span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span><p class="footnote"><span><b>비공식 팬 사이트</b> 스텔라이브 공식 사이트가 아니라, 팬이 직접 만든 사이트입니다.</span><span><b>비영리·무수익</b> 광고·후원 등 어떠한 수익화도 하지 않습니다.</span><span><b>저작권</b> 사이트에 쓰인 이미지·이름 등 모든 저작권은 스텔라이브(Stellive)와 각 원저작권자에게 있습니다.</span></p></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -1844,6 +1956,12 @@ $('content').addEventListener('error', event => {
 let page,filter='전체',group='',archiveMember='',archiveDate='',query='',fresh={},states={},busy=false,archiveBusy=false,lastCheck='',archiveChecked=0,favorites=new Set(),dailyChecked=0;
 /* 유튜브 탭 상태 */
 let ytMember='',ytType='전체',ytData=null,ytBusy=false,ytChecked=0,ytRealtime=false,ytError=false;
+/* 뉴스 탭 상태 — 새로 들어온 항목만 '새 소식'으로 표시하려고 본 항목 id 를 localStorage 에 둔다. */
+let newsSource='전체',newsData=null,newsBusy=false,newsChecked=0,newsRealtime=false,newsError=false;
+let newsNewIds=new Set(),newsSeen=new Set();
+try{newsSeen=new Set(JSON.parse(localStorage.stellaNewsSeen||'[]'))}catch{}
+const NEWS_REFRESH_MS=60000;
+const NEWS_SOURCES={official:'공식 뉴스',cafe:'카페 공지',youtube:'유튜브'};
 /* 자동 새로고침: 화면이 보이는 동안 방송 상태는 1분마다, 공지·다시보기는 3분마다 다시 읽는다. */
 const LIVE_REFRESH_MS=60000,SIDE_REFRESH_MS=180000,YT_REFRESH_MS=300000;
 let lastLiveAt=0;
@@ -2092,6 +2210,11 @@ function body(){
  html=rows.length?'<div class="ytGrid">'+rows.slice(0,60).map(ytCard).join('')+'</div>'+ytMoreLink():'<div class="empty">'+(ytBusy?'유튜브 최신 영상을 불러오고 있어요.':ytError?'유튜브 영상을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.':'아직 모은 유튜브 영상이 없어요.')+'</div>';
  const src=ytData&&ytData.updatedAt?((ytRealtime?'유튜브에서 방금 확인 ':'모아 둔 자료 ')+fmt(ytData.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 기준 · '):'';
  $('note').textContent=src+(filtering?rows.length+'개 · ':'')+'최신 영상·쇼츠·커버곡이에요. 제목을 누르면 유튜브로 열려요.';
+ }else if(page==='news'){
+ const rows=newsRows(),filtering=newsSource!=='전체';
+ html=rows.length?newsGroups(rows):'<div class="empty">'+(newsBusy&&!newsData?'소식을 불러오고 있어요.':newsError?'소식을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.':filtering?'조건에 맞는 소식이 없어요.':'아직 모은 소식이 없어요.')+'</div>';
+ const src=newsData&&newsData.updatedAt?((newsRealtime?'방금 확인 ':'모아 둔 자료 ')+fmt(newsData.updatedAt,{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 기준 · '):'';
+ $('note').textContent=src+(filtering?rows.length+'건 · ':'')+'최근 30일 소식이에요. 화면이 보이는 동안 1분마다 새 소식을 확인하고, 제목을 누르면 원문이 새 창으로 열려요.';
  }else{
  const schedule=page==='schedule';
  // 임시 예정은 최애 멤버를 먼저, 그 다음 시작 시각 순으로 보여 준다.
@@ -2121,16 +2244,17 @@ function body(){
  setHTML($('aside'),(page==='schedule'?'':notices())+showSide());
 }
 function render(){
- page=['archive','schedule','youtube'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
+ page=['archive','schedule','youtube','news'].includes(location.hash.slice(1))?location.hash.slice(1):'live';
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡'}[page];
- $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶'}[page];
+ $('heading').textContent={live:'멤버 방송 현황',archive:'방송 기록',schedule:'방송 일정',youtube:'유튜브·커버곡',news:'스텔라이브 소식'}[page];
+ $('symbol').textContent={live:'◉',archive:'▤',schedule:'◷',youtube:'▶',news:'◈'}[page];
  $('refresh').hidden=page==='schedule';
- $('refresh').title='지금 바로 새로 확인 (화면이 보이는 동안 1분마다 자동 갱신)';
+ $('refresh').title=page==='news'?'지금 바로 새 소식 확인 (화면이 보이는 동안 1분마다 자동 갱신)':'지금 바로 새로 확인 (화면이 보이는 동안 1분마다 자동 갱신)';
  const liveBar='<div class="filterbar"><div class="filters">'+['전체','방송 중','즐겨찾기'].map(f=>'<button class="pill '+(f===filter?'on':'')+'" data-filter="'+f+'">'+f+(f==='전체'?' '+members.length:f==='즐겨찾기'?' '+favorites.size:'')+'</button>').join('')+'</div><select aria-label="기수 선택" id="group"><option value="">모든 기수</option>'+groupNames.map((g,i)=>'<option '+(group===g?'selected':'')+' value="'+g+'">'+(i+1)+'기생 · '+g+'</option>').join('')+'</select></div>';
  const ytBar='<div class="filterbar"><div class="filters">'+['전체','커버곡','쇼츠'].map(t=>'<button class="pill '+(t===ytType?'on':'')+'" data-yttype="'+t+'">'+t+'</button>').join('')+'</div><select id="ytmember" aria-label="멤버 선택"><option value="">모든 멤버</option>'+members.map(m=>'<option value="'+m.slug+'" '+(m.slug===ytMember?'selected':'')+'>'+esc(m.name)+'</option>').join('')+'<option value="official" '+(ytMember==='official'?'selected':'')+'>스텔라이브 공식</option></select></div>';
  const dateBar='<div class="filters datefilters" role="group" aria-label="날짜 거름">'+[['','전체'],['today','오늘'],['7d','최근 7일']].map(([value,label])=>'<button class="pill '+(archiveDate===value?'on':'')+'" data-archivedate="'+value+'">'+label+'</button>').join('')+'</div><input type="date" id="archiveday" class="archiveday" aria-label="날짜 직접 고르기" value="'+(/^\d{4}-\d{2}-\d{2}$/.test(archiveDate)?archiveDate:'')+'">';
- $('controls').innerHTML=page==='live'?liveBar:page==='youtube'?ytBar:'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="제목 검색" placeholder="제목 검색 (예: 마인크래프트)" value="'+esc(query)+'">'+(page==='archive'?dateBar:'')+'</div>';
+ const newsBar='<div class="filterbar"><div class="filters">'+[['전체','전체'],['official','공식 뉴스'],['cafe','카페'],['youtube','유튜브']].map(([v,l])=>'<button class="pill '+(newsSource===v?'on':'')+'" data-newsource="'+v+'">'+l+'</button>').join('')+'</div></div>';
+ $('controls').innerHTML=page==='live'?liveBar:page==='youtube'?ytBar:page==='news'?newsBar:'<div class="archivefilter"><select id="member" aria-label="멤버 선택"><option value="">전체 멤버</option>'+members.map(m=>'<option '+(m.name===archiveMember?'selected':'')+'>'+m.name+'</option>').join('')+'</select><input id="query" aria-label="제목 검색" placeholder="제목 검색 (예: 마인크래프트)" value="'+esc(query)+'">'+(page==='archive'?dateBar:'')+'</div>';
  body();
 }
 const stamp=()=>'?_='+Math.floor(Date.now()/60000);
@@ -2210,17 +2334,85 @@ async function loadYouTube(force=false){
  catch{ytError=true}
  finally{ytBusy=false;if(page==='youtube')body()}
 }
+/* ---- 뉴스 탭: api/news (Vercel) 또는 data/news.json (GitHub Pages) ----
+   응답은 { updatedAt, items: [ { id, source, category, name, title, start, url, thumbnail, timeUnknown } ] } 모양이다. */
+function newsItems(){return (newsData&&Array.isArray(newsData.items))?newsData.items:[]}
+function newsRows(){
+ return newsItems().filter(it=>it&&it.title&&(newsSource==='전체'||it.source===newsSource)&&Number.isFinite(+date(it.start)))
+  .sort((a,b)=>date(b.start)-date(a.start));
+}
+/* 처음 받았을 때 이미 있던 항목은 '새 소식'에서 빼고, 그 뒤에 새로 들어온 항목만 표시한다.
+   처음 연 경우에는 24시간 안에 올라온 것만 '새 소식'으로 단다(지난 소식이 전부 새 소식으로 보이지 않게). */
+function registerNewsFresh(items){
+ const first=newsSeen.size===0,now=Date.now();
+ for(const it of items){
+  if(!it||!it.id||newsSeen.has(it.id))continue;
+  if(!first||now-+date(it.start)<24*3600000)newsNewIds.add(it.id);
+ }
+ const ids=items.map(it=>it&&it.id).filter(Boolean);
+ newsSeen=new Set([...ids,...newsSeen].slice(0,300));
+ try{localStorage.stellaNewsSeen=JSON.stringify([...newsSeen])}catch{}
+}
+const newsTitleOf=it=>it.source==='youtube'?ytTitle(it.title):it.title;
+function newsRow(it){
+ const src=NEWS_SOURCES[it.source]||it.source,isNew=newsNewIds.has(it.id),title=newsTitleOf(it);
+ const thumb=it.thumbnail?'<img class="newsThumb" src="'+esc(it.thumbnail)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="">':'';
+ const meta=['<span class="newsBadge '+esc(it.source)+'">'+esc(src)+'</span>'];
+ if(isNew)meta.push('<span class="newsNew">새 소식</span>');
+ if(it.category)meta.push('<span class="newsCat">'+esc(it.category)+'</span>');
+ if(it.name)meta.push('<span class="newsWho">'+esc(it.name)+'</span>');
+ if(!it.timeUnknown)meta.push('<span class="newsTime">'+fmt(it.start,{hour:'2-digit',minute:'2-digit'})+'</span>');
+ return '<article class="newsItem'+(isNew?' isNew':'')+'">'+thumb+'<div class="newsMain"><div class="newsMeta">'+meta.join('')+'</div><a class="newsTitle" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a></div><a class="cardlink newsGo" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(title)+' 원문 열기">원문 ↗</a></article>';
+}
+function newsDayLabel(key,x){
+ const md=fmt(x,{month:'long',day:'numeric',weekday:'long'}),now=Date.now();
+ if(key===dayKey(now))return '오늘 · '+md;
+ if(key===dayKey(now-86400000))return '어제 · '+md;
+ return md;
+}
+function newsGroups(rows){
+ const groups=new Map();
+ for(const it of rows){const key=dayKey(it.start);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(it)}
+ return '<div class="newsGroups">'+[...groups.entries()].map(([key,list])=>{const label=newsDayLabel(key,list[0].start);return '<section class="newsGroup" aria-label="'+esc(label)+'"><h3 class="newsDay">'+esc(label)+'<small>'+list.length+'건</small></h3><div class="newsList">'+list.map(newsRow).join('')+'</div></section>'}).join('')+'</div>';
+}
+async function fetchNewsData(force=false){
+ // 1) Vercel 배포: /api/news 가 공식 뉴스·카페 공지·유튜브를 서버에서 직접 읽는다(CDN 60초 캐시).
+ try{
+  const r=await fetch('./api/news'+(force?'?t='+Date.now():''),{cache:'no-store',signal:AbortSignal.timeout(9000)});
+  if(r.ok){
+   const d=await r.json();
+   if(d&&Array.isArray(d.items)&&d.items.length){newsRealtime=true;return d}
+  }
+ }catch{}
+ // 2) GitHub Pages 처럼 /api/news 가 없는 곳: 미리 구워 둔 스냅샷으로 조용히 대체한다.
+ newsRealtime=false;
+ const r=await fetch('./data/news.json'+stamp(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error();
+ return r.json();
+}
+async function loadNews(force=false){
+ if(newsBusy||(!force&&newsChecked&&Date.now()-newsChecked<NEWS_REFRESH_MS))return;
+ newsBusy=true;newsChecked=Date.now();
+ try{
+  const d=await fetchNewsData(force);
+  if(!Array.isArray(d.items))throw Error();
+  newsData=d;newsError=false;
+  registerNewsFresh(d.items);
+ }catch{newsError=true}
+ finally{newsBusy=false;if(page==='news')body()}
+}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.page)location.hash=b.dataset.page;
  if(b.dataset.filter){filter=b.dataset.filter;render()}
  if(b.dataset.yttype){ytType=b.dataset.yttype;render()}
+ if(b.dataset.newsource){newsSource=b.dataset.newsource;render()}
  if(b.dataset.archivedate!==undefined){archiveDate=b.dataset.archivedate;const day=$('archiveday');if(day)day.value='';document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}
  if(b.dataset.star){const id=b.dataset.star;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.stellaFavorites=JSON.stringify([...favorites])}catch{}render()}
- if(b.id==='refresh'){loadDaily(true);if(page==='archive')loadArchive(true);else if(page==='youtube')loadYouTube(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
+ if(b.id==='refresh'){loadDaily(true);if(page==='archive')loadArchive(true);else if(page==='youtube')loadYouTube(true);else if(page==='news')loadNews(true);else{if(!busy)$('note').textContent='방송 상태를 다시 확인하고 있어요.';loadLive()}}
 });
 document.addEventListener('change',e=>{if(e.target.id==='group'){group=e.target.value;body()}if(e.target.id==='member'){archiveMember=e.target.value;setTheme(members.find(m=>m.name===archiveMember)?.slug||'');body()}if(e.target.id==='ytmember'){ytMember=e.target.value;body()}if(e.target.id==='archiveday'){archiveDate=e.target.value;document.querySelectorAll('#controls [data-archivedate]').forEach(p=>p.classList.toggle('on',p.dataset.archivedate===archiveDate));body()}});
 document.addEventListener('input',e=>{if(e.target.id==='query'){query=e.target.value;body()}});
-function navigate(){query='';archiveMember='';archiveDate='';render();if(page==='archive')loadArchive();if(page==='youtube')loadYouTube();window.scrollTo(0,0)}
+function navigate(){query='';archiveMember='';archiveDate='';render();if(page==='archive')loadArchive();if(page==='youtube')loadYouTube();if(page==='news')loadNews();window.scrollTo(0,0)}
 let timer,dailyBusy=false;
 // 실시간 소스(Vercel 서버리스 함수)에서 받았는지 — 안내 문구가 달라진다.
 let dailyRealtime=false;
@@ -2282,7 +2474,7 @@ function refreshData(forceLive=false){
  if(document.visibilityState!=='visible')return;
  const now=Date.now();
  if(forceLive||!lastLiveAt||now-lastLiveAt>=LIVE_REFRESH_MS-1000)loadLive();
- loadDaily();loadArchive();if(page==='youtube')loadYouTube();
+ loadDaily();loadArchive();if(page==='youtube')loadYouTube();loadNews();
 }
 function scheduleTick(){
  clearTimeout(timer);
