@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-25T11:50:42+09:00",
+ "updatedAt": "2026-12-25T12:37:42+09:00",
  "items": [
+  {
+   "id": "cafe:1178342",
+   "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1178342"
+   ],
+   "category": "",
+   "title": "스텔라이브 에버리스 사키하네 후야 신의상 공개!",
+   "start": "2026-12-25T12:00:23+09:00",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178342",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1178342",
+     "title": "스텔라이브 에버리스 사키하네 후야 신의상 공개!",
+     "start": "2026-12-25T12:00:23+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178342"
+    }
+   ]
+  },
+  {
+   "id": "yt:9FNFLI3izMo",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:9FNFLI3izMo"
+   ],
+   "category": "커버곡",
+   "title": "Santa Tell Me [Ariana Grande] / 하나코 나나 COVER",
+   "start": "2026-12-24T21:00:09+09:00",
+   "url": "https://www.youtube.com/watch?v=9FNFLI3izMo",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:9FNFLI3izMo",
+     "title": "Santa Tell Me [Ariana Grande] / 하나코 나나 COVER",
+     "start": "2026-12-24T21:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=9FNFLI3izMo",
+     "category": "커버곡",
+     "name": "하나코 나나",
+     "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg"
+    }
+   ],
+   "name": "하나코 나나",
+   "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg"
+  },
   {
    "id": "cafe:1177174",
    "source": "cafe",
@@ -296,6 +347,34 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1164807"
     }
    ]
+  },
+  {
+   "id": "yt:TCPva25tZg8",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:TCPva25tZg8"
+   ],
+   "category": "커버곡",
+   "title": "잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER",
+   "start": "2026-12-12T19:50:06+09:00",
+   "url": "https://www.youtube.com/watch?v=TCPva25tZg8",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:TCPva25tZg8",
+     "title": "잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER",
+     "start": "2026-12-12T19:50:06+09:00",
+     "url": "https://www.youtube.com/watch?v=TCPva25tZg8",
+     "category": "커버곡",
+     "name": "하나코 나나",
+     "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg"
+    }
+   ],
+   "name": "하나코 나나",
+   "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg"
   },
   {
    "id": "cafe:1162277",
