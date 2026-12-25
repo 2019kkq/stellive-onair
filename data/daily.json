@@ -140,42 +140,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "부우우우우ㅜ우우키!! · 방송 예정",
-   "start": "2026-12-24T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176970"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘의 공지입니닷! · 방송 예정",
-   "start": "2026-12-24T17:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176858"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "크리스마스 이브다앙!! · 방송 예정",
-   "start": "2026-12-24T17:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176924"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방송",
-   "start": "2026-12-24T17:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176965"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "아야츠노 유니",
@@ -396,5 +360,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-26T05:29:32+09:00"
+ "updatedAt": "2026-12-26T06:10:36+09:00"
 }
