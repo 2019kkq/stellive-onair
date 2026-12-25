@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-26T04:54:18+09:00",
+ "updatedAt": "2026-12-26T05:29:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
+   "status": "live",
    "title": "크리스마스 단일만 같이 있으면 돼는줄 알아 ?",
-   "start": "2026-12-25 18:35:58",
-   "category": ""
+   "start": "2026-12-26 04:55:11",
+   "category": "레이튼 교수와 악마의 상자 HD",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22965062/record/63350683/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
