@@ -5823,6 +5823,64 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178546"
    }
+  },
+  "1178696": {
+   "menuId": 151,
+   "written": "2026-12-25T17:19:01+09:00",
+   "readable": false,
+   "subject": "오누우는",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아카네 리제",
+    "title": "오누우는 · 방송 예정",
+    "start": "2026-12-25T17:19:01+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178696",
+    "timeUnknown": true
+   }
+  },
+  "1178664": {
+   "menuId": 382,
+   "written": "2026-12-25T17:07:35+09:00",
+   "readable": true,
+   "subject": "12월 25일 방송 일정🎄🎅",
+   "body": "오늘의 방송은 오후 6시 30분쯤 시작 합니닷! \n 7시부터 타비가 준비해준 다같이 하는 컨텐츠 가 있어서 에너지 충전 중.... \n 너무 일찍 일어나서 낮잠도 잤고 어제 먹다 남은 케이크를 또 먹어욧!! \n 방송 전 까지 모바일 게임들 숙제를 해야겠군요... \n 오늘도 재밌겠다!! \n 그리고 후야의 신의상 공지가 떴죠?! \n 헤헤 신의상 예측 게시판도 생겼으니 많은 관심 부탁드립니다...!! \n 연말에 선물 잔뜩 줄 수 있어서 행복해용!!!!!!!! \n 메리 크리스마스!!!",
+   "record": null
+  },
+  "1178652": {
+   "menuId": 252,
+   "written": "2026-12-25T17:02:01+09:00",
+   "readable": true,
+   "subject": "6시에 오깨요~!",
+   "body": "다들 메리크리스마스~ \n 잘 보내고 계신가요? \n 오늘은 7시에 타비선배가 크리스마스 오락실에 초대해주셔서 다같이 놀기루 했어용용 \n 집에서 파스타랑 목살스테이크 해먹었는데 양 적게한다고 한 것 같은데 배가 겁나 불러요 \n 소화 좀 시키고 코코아 마시고 킬게용 \n 좀 이따 부쟈❤️",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "6시에 오깨요~!",
+    "start": "2026-12-25T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178652"
+   }
+  },
+  "1178645": {
+   "menuId": 149,
+   "written": "2026-12-25T16:57:16+09:00",
+   "readable": false,
+   "subject": "오늘응 메라 크리스마흐",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "오늘응 메라 크리스마흐 · 방송 예정",
+    "start": "2026-12-25T16:57:16+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178645",
+    "timeUnknown": true
+   }
   }
  }
 }
