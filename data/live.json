@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:10:24+09:00",
+ "updatedAt": "2026-12-26T06:47:05+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -74,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "스텔라이브 그리기...메리요리크리스마스!!!🎄",
    "start": "2026-12-25 18:29:37",
-   "category": "그림/아트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22953993/record/63337495/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",
