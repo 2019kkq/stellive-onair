@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-25T17:35:43+09:00",
+ "updatedAt": "2026-12-25T18:25:35+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "asmr 1년에 한번만 하는 ,,,",
    "start": "2026-12-25 16:58:17",
-   "category": "ASMR"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -53,10 +53,11 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "크리스마스 콘 다시보는 중!",
-   "start": "2026-12-24 20:13:17",
-   "category": ""
+   "status": "live",
+   "title": "7시 타비선배 컨텐츠~",
+   "start": "2026-12-25 18:03:01",
+   "category": "실버 팰리스",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22953466/record/63336716/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
