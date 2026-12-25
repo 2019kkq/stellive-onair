@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-26T00:40:21+09:00",
+ "updatedAt": "2026-12-26T01:23:55+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "크리스마스 스텔라이브으으으으ㅡㅇ",
+   "title": "아 ,.,,",
    "start": "2026-12-25 18:35:58",
    "category": "캡슐 호텔",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22954133/record/63337705/thumbnail/image_480.jpg"
@@ -16,11 +16,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22954022/record/63337531/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "메리크리스마스고요 선물은 저예요🎄",
    "start": "2026-12-25 17:35:03",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22952785/record/63335749/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -36,11 +35,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22954092/record/63337643/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "🎄잔잔 힐링 클뜌마뜌🎄",
    "start": "2026-12-25 14:37:09",
-   "category": "리샤인",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22949828/record/63330131/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -68,16 +66,16 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "메리량 노래방 데이뚜🎄🎅🏻❤️",
+   "title": "메리량 증바람 데이뚜🎄🎅🏻❤️",
    "start": "2026-12-25 16:25:20",
-   "category": "마인크래프트",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22951575/record/63333784/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
    "title": "메리크리스마스 🧡",
    "start": "2026-12-25 17:30:11",
-   "category": "산타클로스의 걱정",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22952685/record/63335583/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -91,7 +89,7 @@
    "status": "live",
    "title": "💛스텔 메리 크리스마스💛",
    "start": "2026-12-25 16:59:00",
-   "category": "마인크래프트",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22952068/record/63334629/thumbnail/image_480.jpg"
   }
  }
