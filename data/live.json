@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:25:31+09:00",
+ "updatedAt": "2026-12-25T16:41:43+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -35,7 +35,7 @@
    "status": "live",
    "title": "🎄かかってこい X-mas🎄5시 커버곡 공개 !",
    "start": "2026-12-25 14:37:09",
-   "category": "저스트 채팅",
+   "category": "마인크래프트",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22949828/record/63330131/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -64,10 +64,11 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "일 하러 가기전에 잠깐 ㅎ.ㅎ.ㅎ",
-   "start": "2026-12-25 00:00:00",
-   "category": ""
+   "status": "live",
+   "title": "메리 크리스마스 ! 🎄🎅🏻❤️",
+   "start": "2026-12-25 16:25:20",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22951575/record/63333784/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "off",
