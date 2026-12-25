@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:37:42+09:00",
+ "updatedAt": "2026-12-25T14:30:50+09:00",
  "items": [
   {
    "id": "cafe:1178342",
@@ -23,6 +23,34 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178342"
     }
    ]
+  },
+  {
+   "id": "yt:-ZzdM-prO8w",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:-ZzdM-prO8w"
+   ],
+   "category": "커버곡",
+   "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
+   "start": "2026-12-25T00:21:29+09:00",
+   "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:-ZzdM-prO8w",
+     "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
+     "start": "2026-12-25T00:21:29+09:00",
+     "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+     "category": "커버곡",
+     "name": "아라하시 타비",
+     "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
+    }
+   ],
+   "name": "아라하시 타비",
+   "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
   },
   {
    "id": "yt:9FNFLI3izMo",
@@ -74,6 +102,34 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
     }
    ]
+  },
+  {
+   "id": "yt:vxcPsriAAj0",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vxcPsriAAj0"
+   ],
+   "category": "커버곡",
+   "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+   "start": "2026-12-24T18:00:07+09:00",
+   "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vxcPsriAAj0",
+     "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+     "start": "2026-12-24T18:00:07+09:00",
+     "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+     "category": "커버곡",
+     "name": "유즈하 리코",
+     "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
+    }
+   ],
+   "name": "유즈하 리코",
+   "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
   },
   {
    "id": "cafe:1176149",
