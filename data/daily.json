@@ -112,15 +112,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177074"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "목요일 ! ! · 방송 예정",
-   "start": "2026-12-24T20:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177007"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "토키노 메리",
@@ -351,5 +342,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-26T08:01:49+09:00"
+ "updatedAt": "2026-12-26T08:37:13+09:00"
 }
