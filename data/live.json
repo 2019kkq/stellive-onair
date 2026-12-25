@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:06:35+09:00",
+ "updatedAt": "2026-12-26T02:43:51+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -82,11 +82,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22953993/record/63337495/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "💛스텔 메리 크리스마스💛",
    "start": "2026-12-25 16:59:00",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22952068/record/63334629/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
