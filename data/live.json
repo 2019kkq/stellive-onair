@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-27T00:18:24+09:00",
+ "updatedAt": "2026-12-27T00:54:17+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
-   "title": "트리가드 알몸런 !! !! 근데 넘 빨리 끝나면 어떻하지 ?",
+   "title": "밀키트 알몸런",
    "start": "2026-12-26 21:52:14",
    "category": "엘든 링",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22978572/record/63414736/thumbnail/image_480.jpg"
@@ -15,11 +15,10 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "live",
+   "status": "off",
    "title": "나여!!!!!!!!!!!!!!!!!!!!",
    "start": "2026-12-26 20:53:51",
-   "category": "명조:워더링 웨이브",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22976982/record/63412829/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -57,9 +56,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "야하 (w. 이춘향님, 이오몽님, 장마군님, 뇨롱이님, 왈도쿤님)",
+   "title": "갓필드 찍먹해보자. (w. 이춘향님, 왈도쿤님)",
    "start": "2026-12-26 18:00:50",
-   "category": "더브 나이트 라이브",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22972554/record/63406602/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -89,11 +88,10 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22978422/record/63414570/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
+   "status": "off",
    "title": "키보드, 책상 부수지 않기!! 도전!!",
    "start": "2026-12-26 17:28:34",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22971943/record/63405540/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }
