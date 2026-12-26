@@ -3,11 +3,39 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나코 나나",
+   "title": "오늘은 6새ㅣ~!!! · 방송 예정",
+   "start": "2026-12-26T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180103"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "토키노 메리",
+   "title": "오늘은!!! · 방송 예정",
+   "start": "2026-12-26T17:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180110"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "코가네 랑",
    "title": "오늘 방송 공지입니댜",
    "start": "2026-12-26T17:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180044"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "사키하네 후야",
+   "title": "12월 26일 휴방 일정!",
+   "start": "2026-12-26T16:22:17+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180105"
   },
   {
    "kind": "notice",
@@ -362,5 +390,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-26T15:51:07+09:00"
+ "updatedAt": "2026-12-26T16:43:11+09:00"
 }

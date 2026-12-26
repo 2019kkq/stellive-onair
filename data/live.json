@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:51:07+09:00",
+ "updatedAt": "2026-12-26T16:43:11+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,11 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "🎅콘서트에 얼마나 예쁘게 나왔나 볼까~☃️❄️",
-   "start": "2026-12-25 18:30:34",
-   "category": ""
+   "status": "live",
+   "title": "휴방이라서 메이플 할건데...☃️❄️",
+   "start": "2026-12-26 16:36:01",
+   "category": "메이플스토리",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22971160/record/63403268/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",

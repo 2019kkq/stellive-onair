@@ -5979,6 +5979,55 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180044"
    }
+  },
+  "1180110": {
+   "menuId": 432,
+   "written": "2026-12-26T16:29:54+09:00",
+   "readable": true,
+   "subject": "오늘은!!!",
+   "body": "5시 30분에 올께요옹 \n 좀 이따 만나요🫪💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘은!!! · 방송 예정",
+    "start": "2026-12-26T17:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180110"
+   }
+  },
+  "1180105": {
+   "menuId": 382,
+   "written": "2026-12-26T16:22:17+09:00",
+   "readable": true,
+   "subject": "12월 26일 휴방 일정!",
+   "body": "오늘은 하루 쉬어갑니다! \n 밖에 영하라고 하던데... 어제 오늘 다 안 나가서 몰라... \n 그리고 혹시... 사냥 맵 추천 부탁드립니다... \n 지금 점령당한 골목 다니고 있는데 여기가 솔 야누스 깔기 되게 좋더라구용 \n 근데 여기보다 더 좋은 곳 있는지 해서 여쭤봅니다 \n 그리고 이 다음에 가는 곳도...! \n 블루베리 농장 가고싶어요ㅠㅠㅠㅠㅠㅠ티 켓 왜 안 줘",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 26일 휴방 일정!",
+    "start": "2026-12-26T16:22:17+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180105"
+   }
+  },
+  "1180103": {
+   "menuId": 252,
+   "written": "2026-12-26T16:18:18+09:00",
+   "readable": true,
+   "subject": "오늘은 6새ㅣ~!!!",
+   "body": "오늘은 7시에!!! \n 장마군님이 초대해주셔서 눈싸움 합방을 하기로 했어요 \n 오몽님, 춘향님, 뇨롱이님, 장마군님, 왈도쿤님이랑 같이 하기로 했어요+ \n 6시에오꺠여~!@!@@",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘은 6새ㅣ~!!! · 방송 예정",
+    "start": "2026-12-26T19:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180103"
+   }
   }
  }
 }
