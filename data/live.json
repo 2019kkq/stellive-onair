@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:29:17+09:00",
+ "updatedAt": "2026-12-26T21:03:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -14,10 +14,11 @@
    "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "메리크리스마스고요 선물은 저예요🎄",
-   "start": "2026-12-25 17:35:03",
-   "category": ""
+   "status": "live",
+   "title": "하핫",
+   "start": "2026-12-26 20:53:51",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22976982/record/63412829/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
@@ -82,10 +83,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22972025/record/63405712/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "스텔라이브 그리기...메리요리크리스마스!!!🎄",
-   "start": "2026-12-25 18:29:37",
-   "category": ""
+   "status": "live",
+   "title": "토요리 하나요!",
+   "start": "2026-12-26 21:00:44",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22977351/record/63413260/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
