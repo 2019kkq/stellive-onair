@@ -5946,6 +5946,39 @@
    "subject": "오너른 (+월퍼이퍼 선무리)",
    "body": "",
    "record": null
+  },
+  "1180059": {
+   "menuId": 253,
+   "written": "2026-12-26T15:28:44+09:00",
+   "readable": true,
+   "subject": "오늘 방송..",
+   "body": "휴방할게욧 ㅠㅠ \n 방송 키고싶은데 목이 이상태면 감기 낫고나서 더 안좋을거 같아서 쉬어야할거같아요 \n 진짜 말 안하는데 숨만쉬는데도 아파가지구 ㅠㅠ \n 상비약이랑 따뜻한 차 마시면서 쉬는중이에요!! \n 여러분도 감기 조심하세욧..🥺💚 \n 치코 보고팡",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "휴방 · 오늘 방송..",
+    "start": "2026-12-26T15:28:44+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180059"
+   }
+  },
+  "1180044": {
+   "menuId": 430,
+   "written": "2026-12-26T15:06:52+09:00",
+   "readable": true,
+   "subject": "오늘 방송 공지입니댜",
+   "body": "5:00 \n 에 \n 오께요오오 \n 자두자두 졸려잉😴 \n 밥머거야지이",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘 방송 공지입니댜",
+    "start": "2026-12-26T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180044"
+   }
   }
  }
 }
