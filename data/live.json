@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:54:17+09:00",
+ "updatedAt": "2026-12-27T01:28:12+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -30,7 +30,7 @@
    "status": "live",
    "title": "참고로 난 고수임",
    "start": "2026-12-26 19:03:18",
-   "category": "리그 오브 레전드",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22973964/record/63408765/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -74,11 +74,10 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "live",
+   "status": "off",
    "title": "호치아조씨 레스토랑",
    "start": "2026-12-26 17:33:28",
-   "category": "곰아저씨 레스토랑",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22972025/record/63405712/thumbnail/image_480.jpg"
+   "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
