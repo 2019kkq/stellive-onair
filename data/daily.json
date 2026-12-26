@@ -95,24 +95,6 @@
    "timeUnknown": true
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-25T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178576"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "이나리 크리스마스 선물!!!!!!!🎄🎁 · 방송 예정",
-   "start": "2026-12-25T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178800"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "사키하네 후야",
@@ -353,5 +335,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-27T06:13:31+09:00"
+ "updatedAt": "2026-12-27T07:19:10+09:00"
 }
