@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:33:11+09:00",
+ "updatedAt": "2026-12-26T23:11:53+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -22,17 +22,16 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22976982/record/63412829/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
+   "status": "off",
    "title": "텐파텐파",
    "start": "2026-12-26 16:59:35",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22971490/record/63404410/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "live",
    "title": "참고로 난 고수임",
    "start": "2026-12-26 19:03:18",
-   "category": "종합 게임",
+   "category": "리그 오브 레전드",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/22973964/record/63408765/thumbnail/image_480.jpg"
   },
   "a6c4ddb09cdb160478996007bff35296": {
@@ -70,11 +69,10 @@
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "live",
+   "status": "off",
    "title": "포탈 해볼께용 ㅎ.ㅎ",
    "start": "2026-12-26 17:56:46",
-   "category": "포탈",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22972360/record/63406352/thumbnail/image_480.jpg"
+   "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
