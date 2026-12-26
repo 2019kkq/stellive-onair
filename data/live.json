@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:11:58+09:00",
+ "updatedAt": "2026-12-26T18:51:05+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,11 +8,10 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "live",
+   "status": "off",
    "title": "휴방이라서 메이플 할건데...☃️❄️",
    "start": "2026-12-26 16:36:01",
-   "category": "메이플스토리",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22971160/record/63403268/thumbnail/image_480.jpg"
+   "category": ""
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -22,9 +21,9 @@
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "live",
-   "title": "수지씨!!!!!!! 게임",
+   "title": "피쟈",
    "start": "2026-12-26 16:59:35",
-   "category": "종합 게임",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22971490/record/63404410/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
@@ -41,10 +40,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22972167/record/63406008/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "스텔 크리스마스 합방!!!!",
-   "start": "2026-12-25 18:31:40",
-   "category": ""
+   "status": "live",
+   "title": "잘 주무셨는지요",
+   "start": "2026-12-26 18:30:58",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/22973109/record/63407563/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -67,16 +67,16 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세요",
+   "title": "포탈 해볼께용 ㅎ.ㅎ",
    "start": "2026-12-26 17:56:46",
-   "category": "저스트 채팅",
+   "category": "포탈",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22972360/record/63406352/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "랑 이 와 찌 🥹",
+   "title": "호치아조씨 레스토랑",
    "start": "2026-12-26 17:33:28",
-   "category": "저스트 채팅",
+   "category": "곰아저씨 레스토랑",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22972025/record/63405712/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
@@ -87,7 +87,7 @@
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "좋은 오후다아아!!",
+   "title": "키보드, 책상 부수지 않기!! 도전!!",
    "start": "2026-12-26 17:28:34",
    "category": "리듬 닥터",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22971943/record/63405540/thumbnail/image_480.jpg"
