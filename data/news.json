@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:28:28+09:00",
+ "updatedAt": "2026-12-26T18:12:27+09:00",
  "items": [
   {
    "id": "yt:C9J1wADTHWs",
@@ -1178,34 +1178,6 @@
    ],
    "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
-  },
-  {
-   "id": "yt:rFOYNcD51S0",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:rFOYNcD51S0"
-   ],
-   "category": "커버곡",
-   "title": "Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover",
-   "start": "2026-11-28T20:30:11+09:00",
-   "url": "https://www.youtube.com/watch?v=rFOYNcD51S0",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:rFOYNcD51S0",
-     "title": "Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover",
-     "start": "2026-11-28T20:30:11+09:00",
-     "url": "https://www.youtube.com/watch?v=rFOYNcD51S0",
-     "category": "커버곡",
-     "name": "아오쿠모 린",
-     "thumbnail": "https://i.ytimg.com/vi/rFOYNcD51S0/mqdefault.jpg"
-    }
-   ],
-   "name": "아오쿠모 린",
-   "thumbnail": "https://i.ytimg.com/vi/rFOYNcD51S0/mqdefault.jpg"
   },
   {
    "id": "yt:ygBvTmjKkMI",
