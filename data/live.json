@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:38:10+09:00",
+ "updatedAt": "2026-12-27T03:10:14+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
@@ -51,11 +51,10 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "live",
+   "status": "off",
    "title": "갓필드 찍먹해보자. (w. 이춘향님, 왈도쿤님)",
    "start": "2026-12-26 18:00:50",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22972554/record/63406602/thumbnail/image_480.jpg"
+   "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
