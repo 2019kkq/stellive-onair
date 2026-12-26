@@ -1,34 +1,6 @@
 {
- "updatedAt": "2026-12-26T14:16:01+09:00",
+ "updatedAt": "2026-12-26T14:58:25+09:00",
  "items": [
-  {
-   "id": "yt:C9J1wADTHWs",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:C9J1wADTHWs"
-   ],
-   "category": "커버곡",
-   "title": "후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover",
-   "start": "2026-12-25T18:30:10+09:00",
-   "url": "https://www.youtube.com/watch?v=C9J1wADTHWs",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:C9J1wADTHWs",
-     "title": "후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover",
-     "start": "2026-12-25T18:30:10+09:00",
-     "url": "https://www.youtube.com/watch?v=C9J1wADTHWs",
-     "category": "커버곡",
-     "name": "네네코 마시로",
-     "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg"
-    }
-   ],
-   "name": "네네코 마시로",
-   "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg"
-  },
   {
    "id": "yt:-ZzdM-prO8w",
    "source": "youtube",
@@ -102,34 +74,6 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1177174"
     }
    ]
-  },
-  {
-   "id": "yt:vxcPsriAAj0",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:vxcPsriAAj0"
-   ],
-   "category": "커버곡",
-   "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
-   "start": "2026-12-24T18:00:07+09:00",
-   "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:vxcPsriAAj0",
-     "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
-     "start": "2026-12-24T18:00:07+09:00",
-     "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
-     "category": "커버곡",
-     "name": "유즈하 리코",
-     "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
-    }
-   ],
-   "name": "유즈하 리코",
-   "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
   },
   {
    "id": "cafe:1176149",
