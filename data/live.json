@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:03:32+09:00",
+ "updatedAt": "2026-12-26T21:50:08+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -57,9 +57,9 @@
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
    "status": "live",
-   "title": "눈싸움에 불러주셨어요 (w. 이춘향님, 이오몽님, 장마군님, 뇨롱이님, 왈도쿤님)",
+   "title": "야하 (w. 이춘향님, 이오몽님, 장마군님, 뇨롱이님, 왈도쿤님)",
    "start": "2026-12-26 18:00:50",
-   "category": "스노우볼즈",
+   "category": "더브 나이트 라이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/22972554/record/63406602/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
@@ -84,10 +84,10 @@
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "토요리 하나요!",
-   "start": "2026-12-26 21:00:44",
+   "title": "부활하나요",
+   "start": "2026-12-26 21:45:09",
    "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22977351/record/63413260/thumbnail/image_480.jpg"
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22978422/record/63414570/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
