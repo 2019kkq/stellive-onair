@@ -150,43 +150,6 @@
    "timeUnknown": true
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방송!",
-   "start": "2026-12-25T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178606"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "메리 메리 크리스마스🎄❄️ · 방송 예정",
-   "start": "2026-12-25T17:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178546"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시라유키 히나",
-   "title": "오늘응 메라 크리스마흐 · 방송 예정",
-   "start": "2026-12-25T16:57:16+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178645",
-   "timeUnknown": true
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송 !!!!",
-   "start": "2026-12-25T16:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1178512"
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "사키하네 후야",
@@ -427,5 +390,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-26T21:03:43+09:00"
+ "updatedAt": "2026-12-27T05:03:16+09:00"
 }
