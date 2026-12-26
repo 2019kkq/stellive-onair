@@ -3,11 +3,29 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2026-12-26T20:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180141"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나코 나나",
    "title": "오늘은 6새ㅣ~!!! · 방송 예정",
    "start": "2026-12-26T19:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180103"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송은 !!!",
+   "start": "2026-12-26T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180133"
   },
   {
    "kind": "schedule",
@@ -390,5 +408,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-26T16:43:11+09:00"
+ "updatedAt": "2026-12-26T17:27:58+09:00"
 }

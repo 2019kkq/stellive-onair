@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:43:11+09:00",
+ "updatedAt": "2026-12-26T17:27:58+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -21,10 +21,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "후~",
-   "start": "2026-12-25 16:50:29",
-   "category": ""
+   "status": "live",
+   "title": "안넝하세요옹",
+   "start": "2026-12-26 16:59:35",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/22971490/record/63404410/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
