@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:21:52+09:00",
+ "updatedAt": "2026-12-27T19:57:44+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -16,7 +16,7 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "무사변 0일차. 8시에 4기생의 명 선 생 되어보기",
+   "title": "무사변 0일차. 8시에 4기생의 명 선 생 되어보기 [광고]",
    "start": "2026-12-27 18:57:36",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22991795/record/63478250/thumbnail/image_480.jpg"
@@ -35,9 +35,9 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "live",
-   "title": "🎄오느른 8시에 명조 광고 !🎄",
+   "title": "🎄[광고] 오느른 8시에 명조 광고 ! (W. 히나쌤, 4기생칭구들 !)🎄",
    "start": "2026-12-27 17:13:33",
-   "category": "저스트 채팅",
+   "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22989828/record/63475131/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -60,7 +60,7 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "live",
-   "title": "어빌 돌려야해 (목이 좀 많이 아파서 크게 못말해여)",
+   "title": "템 맞추기 w. 설아쌤 (목이 좀 많이 아파서 크게 못말해여)",
    "start": "2026-12-27 16:01:31",
    "category": "메이플스토리",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22988703/record/63471259/thumbnail/image_480.jpg"
@@ -74,20 +74,21 @@
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "랑이와찌!!!! 8시 명조 광고!!",
+   "title": "방'랑'자의 명조 첫경험 [광고]",
    "start": "2026-12-27 18:20:52",
-   "category": "저스트 채팅",
+   "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22991096/record/63477266/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "새벽......",
-   "start": "2026-12-26 21:45:09",
-   "category": ""
+   "status": "live",
+   "title": "하요링!!! 8시는 명조 광고!",
+   "start": "2026-12-27 19:30:37",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22992764/record/63479574/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "안뇽~!!! [8시 명조 광고!]",
+   "title": "메리의 첫 명조 광고! 즐겨보자!!",
    "start": "2026-12-27 18:31:52",
    "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22991289/record/63477538/thumbnail/image_480.jpg"
