@@ -1413,6 +1413,7 @@ a.newsBadge:hover, a.newsBadge:focus-visible { text-decoration: underline; text-
 }
 .newsCat { color: var(--ink-3); font-weight: 650; }
 .newsTime { color: var(--ink-4); }
+.newsViews { color: var(--ink-4); white-space: nowrap; }
 .newsWho { color: var(--ink-3); font-weight: 650; }
 .newsTitle {
   display: block; margin-top: .22rem;
@@ -2365,8 +2366,10 @@ function registerNewsFresh(items){
 }
 const newsTitleOf=it=>it.source==='youtube'?ytTitle(it.title):it.title;
 const newsLinksOf=it=>{const ls=Array.isArray(it.links)?it.links.filter(l=>l&&l.url):[];return ls.length?ls:[{source:it.source,title:it.title,url:it.url}]};
+/* 뉴스 탭의 유튜브 조회수: 1만 이상은 '조회수 12.3만', 그 미만은 '조회수 4,022'. 값이 없으면 아무것도 안 보인다. */
+const newsViewsText=n=>{n=Number(n);if(!Number.isFinite(n)||n<=0)return '';return '조회수 '+(n>=10000?(Math.round(n/1000)/10)+'만':n.toLocaleString('ko-KR'))};
 function newsRow(it){
- const links=newsLinksOf(it),merged=links.length>1,isNew=newsNewIds.has(it.id),title=newsTitleOf(it);
+ const links=newsLinksOf(it),merged=links.length>1,isNew=newsNewIds.has(it.id),title=newsTitleOf(it),views=newsViewsText(it.views);
  const thumb=it.thumbnail?'<img class="newsThumb" src="'+esc(it.thumbnail)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="">':'';
  const meta=[merged
   ?links.map(l=>{const label=NEWS_SOURCES[l.source]||l.source,lt=l.title||title;return '<a class="newsBadge '+esc(l.source)+'" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer" title="'+esc(label+' · '+lt)+'" aria-label="'+esc(label+' 원문 열기: '+lt)+'">'+esc(label)+'<span class="newsBadgeGo" aria-hidden="true">↗</span></a>'}).join('')
@@ -2375,6 +2378,7 @@ function newsRow(it){
  if(it.category)meta.push('<span class="newsCat">'+esc(it.category)+'</span>');
  if(it.name)meta.push('<span class="newsWho">'+esc(it.name)+'</span>');
  if(!it.timeUnknown)meta.push('<span class="newsTime">'+fmt(it.start,{hour:'2-digit',minute:'2-digit'})+'</span>');
+ if(views)meta.push('<span class="newsViews" title="유튜브 조회수">'+esc(views)+'</span>');
  return '<article class="newsItem'+(isNew?' isNew':'')+'">'+thumb+'<div class="newsMain"><div class="newsMeta">'+meta.join('')+'</div><a class="newsTitle" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a></div><a class="cardlink newsGo" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(title)+' 원문 열기">원문 ↗</a></article>';
 }
 function newsDayLabel(key,x){

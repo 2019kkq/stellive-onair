@@ -3,7 +3,9 @@
  *
  * GET /api/news → { updatedAt: "2026-12-25T02:40:00+09:00",
  *                   items: [ { id, source, sources, ids, category?, name?, title, start,
- *                              timeUnknown?, url, thumbnail?, links: [ { source, id, title, start, url, ... } ] } ] }
+ *                              timeUnknown?, url, thumbnail?, views?, links: [ { source, id, title, start, url, ... } ] } ] }
+ *
+ * views 는 유튜브 출처가 있는 카드에만 붙는다(유튜브 RSS 의 media:statistics 조회수).
  *
  * 소스
  *  1. 공식 뉴스  https://stellive.me/news
@@ -261,7 +263,14 @@ function parseFeed(xml) {
     const id = xmlText(tag(chunk, 'yt:videoId'));
     if (!id) continue;
     const title = xmlText(tag(chunk, 'title'));
-    videos.push({ id, title, published: xmlText(tag(chunk, 'published')), type: videoType(title) });
+    const views = Number((/<media:statistics views="(\d+)"/.exec(chunk) || [])[1] || 0);
+    videos.push({
+      id,
+      title,
+      published: xmlText(tag(chunk, 'published')),
+      views: Number.isFinite(views) ? views : 0,
+      type: videoType(title),
+    });
   }
   return videos;
 }
@@ -324,6 +333,7 @@ async function collectYoutube(nowMs, members) {
         start: kstIso(at),
         url: 'https://www.youtube.com/watch?v=' + video.id,
         thumbnail: 'https://i.ytimg.com/vi/' + video.id + '/mqdefault.jpg',
+        views: video.views || 0,
       });
     }
   });
@@ -453,6 +463,7 @@ function makeCard(group) {
     if (it.category) link.category = it.category;
     if (it.name) link.name = it.name;
     if (it.thumbnail) link.thumbnail = it.thumbnail;
+    if (it.views) link.views = it.views;
     if (it.timeUnknown) link.timeUnknown = true;
     return link;
   });
@@ -475,6 +486,9 @@ function makeCard(group) {
   if (named) card.name = named.name;
   const thumbed = ordered.find((it) => it.thumbnail);
   if (thumbed) card.thumbnail = thumbed.thumbnail;
+  // 유튜브 출처가 있으면(단독이든 묶인 카드든) 카드 대표 조회수로 올린다.
+  const viewed = ordered.find((it) => it.views);
+  if (viewed) card.views = viewed.views;
   return card;
 }
 

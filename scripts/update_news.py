@@ -234,10 +234,12 @@ def parse_feed(xml):
         if not video_id:
             continue
         title = xml_text(tag(chunk, "title"))
+        views = re.search(r'<media:statistics views="(\d+)"', chunk)
         videos.append({
             "id": video_id,
             "title": title,
             "published": xml_text(tag(chunk, "published")),
+            "views": int(views.group(1)) if views else 0,
             "type": video_type(title),
         })
     return videos
@@ -311,6 +313,7 @@ def collect_youtube(now):
                 "start": kst_iso(when),
                 "url": "https://www.youtube.com/watch?v=%s" % video["id"],
                 "thumbnail": "https://i.ytimg.com/vi/%s/mqdefault.jpg" % video["id"],
+                "views": video.get("views", 0),
             })
     return items, ok
 
@@ -422,7 +425,7 @@ def make_card(group):
     for it in ordered:
         link = {"source": it["source"], "id": it["id"], "title": it.get("title", ""),
                 "start": it.get("start", ""), "url": it.get("url", "")}
-        for key in ("category", "name", "thumbnail"):
+        for key in ("category", "name", "thumbnail", "views"):
             if it.get(key):
                 link[key] = it[key]
         if it.get("timeUnknown"):
@@ -450,6 +453,10 @@ def make_card(group):
     thumbnail = next((it.get("thumbnail") for it in ordered if it.get("thumbnail")), "")
     if thumbnail:
         card["thumbnail"] = thumbnail
+    # 유튜브 출처가 있으면(단독이든 묶인 카드든) 카드 대표 조회수로 올린다.
+    views = next((it.get("views") for it in ordered if it.get("views")), 0)
+    if views:
+        card["views"] = views
     return card
 
 
