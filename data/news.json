@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:22:21+09:00",
+ "updatedAt": "2026-12-27T18:08:39+09:00",
  "items": [
   {
    "id": "yt:C9J1wADTHWs",
@@ -1178,34 +1178,6 @@
    ],
    "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
-  },
-  {
-   "id": "yt:ygBvTmjKkMI",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:ygBvTmjKkMI"
-   ],
-   "category": "영상",
-   "title": "아오쿠모 린, 신의상 공개! - [신의상 공개 티저]",
-   "start": "2026-11-27T18:00:38+09:00",
-   "url": "https://www.youtube.com/watch?v=ygBvTmjKkMI",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:ygBvTmjKkMI",
-     "title": "아오쿠모 린, 신의상 공개! - [신의상 공개 티저]",
-     "start": "2026-11-27T18:00:38+09:00",
-     "url": "https://www.youtube.com/watch?v=ygBvTmjKkMI",
-     "category": "영상",
-     "name": "스텔라이브",
-     "thumbnail": "https://i.ytimg.com/vi/ygBvTmjKkMI/mqdefault.jpg"
-    }
-   ],
-   "name": "스텔라이브",
-   "thumbnail": "https://i.ytimg.com/vi/ygBvTmjKkMI/mqdefault.jpg"
   }
  ]
 }
