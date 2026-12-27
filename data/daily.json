@@ -30,6 +30,16 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "코가네 랑",
+   "title": "방송공지",
+   "start": "2026-12-27T18:18:06+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181199",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "텐코 시부키",
    "title": "😮‍💨 🍞 ⚽️ 💤 !!!!!!! · 방송 예정",
    "start": "2026-12-27T17:11:24+09:00",
@@ -420,5 +430,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-27T18:08:16+09:00"
+ "updatedAt": "2026-12-27T18:47:36+09:00"
 }

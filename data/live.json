@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:08:06+09:00",
+ "updatedAt": "2026-12-27T18:47:36+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -65,16 +65,18 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22988703/record/63471259/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "포탈 해볼께용 ㅎ.ㅎ",
-   "start": "2026-12-26 17:56:46",
-   "category": ""
+   "status": "live",
+   "title": "안냥하세요",
+   "start": "2026-12-27 18:28:57",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22991222/record/63477445/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "호치아조씨 레스토랑",
-   "start": "2026-12-26 17:33:28",
-   "category": ""
+   "status": "live",
+   "title": "랑이와찌!!!! 8시 명조 광고!!",
+   "start": "2026-12-27 18:20:52",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22991096/record/63477266/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
@@ -83,10 +85,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "키보드, 책상 부수지 않기!! 도전!!",
-   "start": "2026-12-26 17:28:34",
-   "category": ""
+   "status": "live",
+   "title": "안뇽~!!! [8시 명조 광고!]",
+   "start": "2026-12-27 18:31:52",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22991289/record/63477538/thumbnail/image_480.jpg"
   }
  }
 }

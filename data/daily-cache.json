@@ -6297,6 +6297,23 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181147"
    }
+  },
+  "1181199": {
+   "menuId": 430,
+   "written": "2026-12-27T18:18:06+09:00",
+   "readable": true,
+   "subject": "방송공지",
+   "body": "공지가 늦어쬬 \n 회의가 언제끝날지 몰라서 미리 못올렸어욥🥹 \n 오늘 방송 언제냐면!!!!!!! \n 곧 \n !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "방송공지",
+    "start": "2026-12-27T18:18:06+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181199",
+    "timeUnknown": true
+   }
   }
  }
 }
