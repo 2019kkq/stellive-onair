@@ -1,14 +1,14 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" sizes="32x32" href="./art/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="./art/icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="./art/apple-touch-icon.png"><link rel="manifest" href="./manifest.json"><meta name="theme-color" content="#f7f7fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#181627" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="스텔라 온에어"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="application-name" content="스텔라 온에어"><title>스텔라 온에어 · 스텔라이브 방송 현황</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#211f32;background:#f7f7fb;font:16px/1.54 Inter,Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif}button,a,input,select{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}button{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9672ef;outline-offset:3px}
-header{background:white;border-bottom:1px solid #e5e3ed}.bar,main,footer{width:min(1192px,92%);margin:auto}.bar{display:flex;align-items:center;gap:40px;height:73px}.brand{display:flex;align-items:center;gap:9px;white-space:nowrap;font-size:21px;font-weight:850;letter-spacing:-1px}.brand i{font:35px/1 Georgia;color:#7960ca}.bar nav{display:flex;gap:25px;height:100%}nav button{background:none;border:0;border-bottom:3px solid transparent;color:#797587;font-size:15px;padding:4px 1px 0;font-weight:650}nav .active{border-bottom-color:#7652c0;color:#7351b9}.time{margin-left:auto;font:13px monospace;color:#635e71}.hero{position:relative;overflow:hidden;margin:26px 0 30px;border-radius:20px;background:#181627 url(./art/orbit.webp) center/cover;color:white;padding:29px 4.1% 30px;min-height:216px;display:flex;flex-direction:column;justify-content:center}.tag{font:700 12px/1.4 monospace;letter-spacing:2px;color:#d7c6ff}.hero h1{font-size:clamp(32px,4vw,54px);line-height:1.17;letter-spacing:-2.6px;margin:12px 0 11px}.hero p{margin:0;color:#e2ddeb;font-size:15px}.hero .tag span{width:22px;height:2px;background:#baa2ed;display:inline-block;vertical-align:middle;margin-right:9px}
+header{background:white;border-bottom:1px solid #e5e3ed}.bar,main,footer{width:min(1192px,92%);margin:auto}.bar{display:flex;align-items:center;gap:40px;height:73px}.brand{display:flex;align-items:center;gap:9px;white-space:nowrap;font-size:21px;font-weight:850;letter-spacing:-1px}.brand i{font:35px/1 Georgia;color:#7960ca}.bar nav{display:flex;gap:25px;height:100%}nav button{background:none;border:0;border-bottom:3px solid transparent;color:#797587;font-size:15px;padding:4px 1px 0;font-weight:650}nav .active{border-bottom-color:#7652c0;color:#7351b9}.time{margin-left:auto;font:13px monospace;color:#635e71}.hero{position:relative;overflow:hidden;margin:26px 0 30px;border-radius:20px;background:#181627 url(./art/fanfare-bg.jpg) center/cover;color:white;padding:29px 4.1% 30px;min-height:216px;display:flex;flex-direction:column;justify-content:center}.tag{font:700 12px/1.4 monospace;letter-spacing:2px;color:#d7c6ff}.hero h1{font-size:clamp(32px,4vw,54px);line-height:1.17;letter-spacing:-2.6px;margin:12px 0 11px}.hero p{margin:0;color:#e2ddeb;font-size:15px}.hero .tag span{width:22px;height:2px;background:#baa2ed;display:inline-block;vertical-align:middle;margin-right:9px}
 .layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(260px,.85fr);gap:24px}.head,.subhead,.line,.filters,.cardhead,.statusrow,.titleflex{display:flex;align-items:center;gap:9px}.head,.subhead,.statusrow{justify-content:space-between}.head{min-height:37px}.titleflex>i{font-style:normal;font-size:20px;color:#7456c3}.head h2,.subhead h2{margin:0;font-size:23px;letter-spacing:-1.1px}.subhead h2{font-size:19px}.quiet,.icon{background:none;border:0;color:#6b667a}.quiet{font-size:14px}.filterbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0}.filters{gap:5px;flex-wrap:wrap}.pill,select,input{border:1px solid #e3e0eb;background:white;color:#635e72;padding:6px 10px;border-radius:8px;font-size:14px}.pill.on{background:#ede6fc;border-color:#d8c8f5;color:#6543aa;font-weight:750}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card,.panel,.record{background:white;border:1px solid #e4e2ec;border-radius:14px}.card{padding:15px 17px 12px}.avatar{width:51px;height:51px;object-fit:cover;border-radius:50%;border:1px solid #e8e3f2;background:#eee8fa}.cardhead{gap:12px}.cardhead b{display:block;font-size:17px;letter-spacing:-.65px}.cardhead small,.muted,footer{color:#767182;font-size:13px}.icon{margin-left:auto;font-size:23px;line-height:1;padding:5px;color:#888194}.fav{color:#9363c6}.cardbody{margin:12px 0 9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;color:#524e61}.statusrow{padding-top:9px;border-top:1px solid #eeedf3;font-size:13px}.badge{border-radius:5px;padding:2px 7px;background:#f0eff4;color:#716a7a;font-weight:650;font-size:12px}.badge.live{color:#b11e4b;background:#ffdfeb}.cardlink{font-size:13px;color:#73569e;font-weight:650}.panel{padding:19px;margin-bottom:15px}.schedule{background:linear-gradient(120deg,#faf7ff,#f0eafa);border-color:#ded4ee}.date{font:700 13px monospace;color:#7855ac}.schedule h3{margin:7px 0;font-size:18px}.schedule p{margin:0}.event{margin-top:16px;padding-top:13px;border-top:1px solid #ded6eb}.tinyrow{display:grid;grid-template-columns:35px 1fr auto;align-items:center;gap:9px;padding:12px 0;border-bottom:1px solid #eeedf2}.tinyrow:last-child{border:0;padding-bottom:0}.tinyrow img{width:35px;height:35px;border-radius:50%}.tinyrow b,.tinyrow small{display:block}.tinyrow b{font-size:14px}.tinyrow small{font-size:12px;color:#716b7c}.tinyrow time{font-size:13px;color:#6f667c}.records{display:grid;gap:9px}.record{padding:15px;display:flex;align-items:center;gap:13px}.record strong,.record small{display:block}.record small{color:#706a7c;font-size:14px}.record .cardlink{margin-left:auto}.empty{padding:22px;border:1px dashed #d4cede;border-radius:12px;color:#706a7b}.note{font-size:13px;color:#4b4658;margin:12px 0;background:#ffffffd9;border:1px solid #e7e3f0;border-radius:10px;padding:8px 12px;backdrop-filter:blur(3px)}
 .note:empty{display:none}
 footer .foot{background:#ffffffe0;border:1px solid #e7e3f0;border-radius:12px;padding:12px 16px;backdrop-filter:blur(3px)}.sideall{margin:14px 0 0;width:100%;border-radius:8px;background:#f5f3f9;border:0;padding:8px;color:#635771;font-size:14px}.foot{border-top:1px solid #e0dce8;margin:35px 0 25px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.archivefilter{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}.archivefilter input{flex:1;min-width:130px}
 a.sideall{display:block;text-align:center;text-decoration:none;font-weight:650}a.sideall:hover{background:#ece7f4}
 @container screen-layout (min-width:1450px){.hero{min-height:245px}}@container screen-layout (max-width:870px){.layout{grid-template-columns:minmax(0,1fr) 240px;gap:14px}.cards{grid-template-columns:1fr}.bar{gap:22px}.hero{background-position:60% center}}@container screen-layout (max-width:690px){.bar{height:auto;flex-wrap:wrap;gap:2px;padding:11px 0 0}.bar nav{order:3;width:100%;gap:24px;height:42px}.layout{display:flex;flex-direction:column}.hero{margin:16px 0 23px;min-height:174px;padding:20px;background-position:65% center}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#171426bf,transparent)}.hero>*{position:relative}.hero p{max-width:225px;font-size:14px}.card{padding:15px}.filterbar{flex-wrap:wrap}.cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.head h2{font-size:21px}.record{gap:8px}.record .avatar{width:36px;height:36px}.time{font-size:12px}}
 .channelActions{display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.channelAction{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:3px 9px;border-radius:8px;background:#f6f2fc;white-space:nowrap}.channelAction:hover,.channelAction:focus-visible{background:#eae0fa}.statusrow{flex-wrap:wrap}.channelActions{margin-left:auto}
-.hero{min-height:254px;isolation:isolate}.heroText{position:relative;z-index:2}.themeControl{display:inline-flex;align-items:center;gap:9px;font-size:13px;margin-top:16px;color:#fff}.themeControl select{color:white;background:#202039c9;border-color:#ffffff59;padding:5px;border-radius:6px}.themeControl option{background:#211e32;color:white} .hero.selectedTheme{display:grid;grid-template-columns:minmax(245px,0.83fr) minmax(0,1.55fr);padding:0;align-items:stretch;background:var(--deep,#241722);gap:0}.selectedTheme .skyDecor{display:block;position:absolute;inset:0;opacity:.34;background:radial-gradient(ellipse at 31% 100%,var(--glow),transparent 57%);pointer-events:none}.selectedTheme #heroArt{position:relative;grid-column:2;grid-row:1;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;align-self:center}.selectedTheme .heroText{grid-column:1;grid-row:1;align-self:center;padding:24px clamp(18px,3vw,42px);max-width:100%;width:auto}.selectedTheme .heroText h1{font-size:clamp(25px,3.4vw,46px)}.selectedTheme .heroText p{color:#eee9f4}.selectedTheme:before{display:none}
+.hero{min-height:254px;isolation:isolate}.heroText{position:relative;z-index:2}.themeControl{display:inline-flex;align-items:center;gap:9px;font-size:13px;margin-top:16px;color:#fff}.themeControl select{color:white;background:#202039c9;border-color:#ffffff59;padding:5px;border-radius:6px}.themeControl option{background:#211e32;color:white} .hero.selectedTheme{display:grid;grid-template-columns:minmax(245px,0.83fr) minmax(0,1.55fr);padding:0;align-items:stretch;background:var(--deep,#3a1622);gap:0}.selectedTheme .skyDecor{display:block;position:absolute;inset:0;opacity:.34;background:radial-gradient(ellipse at 31% 100%,var(--glow),transparent 57%);pointer-events:none}.selectedTheme #heroArt{position:relative;grid-column:2;grid-row:1;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;align-self:center}.selectedTheme .heroText{grid-column:1;grid-row:1;align-self:center;padding:24px clamp(18px,3vw,42px);max-width:100%;width:auto}.selectedTheme .heroText h1{font-size:clamp(25px,3.4vw,46px)}.selectedTheme .heroText p{color:#eee9f4}.selectedTheme:before{display:none}
 .heroText{width:max-content;max-width:70%}.hero h1{word-break:keep-all}@container screen-layout (max-width:690px){.hero{min-height:208px}.heroText{max-width:70%}.hero.selectedTheme{grid-template-columns:1fr}.selectedTheme #heroArt{grid-row:1;grid-column:1}.selectedTheme .heroText{grid-row:2;grid-column:1;padding:15px 20px 20px}.selectedTheme .themeControl{margin-top:10px}.selectedTheme .heroText{text-shadow:0 1px 8px #141125}.hero h1{font-size:clamp(24px,6.6vw,34px)}}
 .galleryLink,#artCredit{font-size:13px;color:white;background:transparent;border:0;border-bottom:1px solid #ffffff60;padding:2px 0;margin:8px 0 0 9px}#artCredit:not([hidden]){display:block;width:fit-content;margin-left:0}#artCredit[hidden]{display:none}
 .noticePanel{margin-top:16px}.noticePanel h2{font-size:19px;margin:0}.noticePanel .event small{color:#655e75}.noticePanel a{font-size:15px}.noticeRow{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start;overflow-wrap:anywhere}.noticeRow .avatar{width:40px;height:40px}.noticeRow>div>div{margin-top:5px}
@@ -30,7 +30,7 @@ html:not([data-bg]) body::before {
   z-index: -1;
   pointer-events: none;
   background: linear-gradient(#f7f7fbad, #f7f7fbce),
-    url("./art/christmas-2026.webp") center / cover no-repeat;
+    url("./art/fanfare-bg.jpg") center / cover no-repeat;
 }
 /* 공식 전체 보기: 일러스트를 어떤 화면에서도 자르지 않고 그대로 보여 준다. */
 html[data-bg="full"] body {
@@ -45,7 +45,7 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
     inset: 0;
     z-index: -2;
     pointer-events: none;
-    background: url("./art/christmas-2026.webp") center / contain no-repeat;
+    background: url("./art/fanfare-bg.jpg") center / contain no-repeat;
   }
   html[data-bg="full"] body::after {
     content: "";
@@ -61,10 +61,10 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
         rgba(250,248,255,0) calc(50% + 820px)),
       linear-gradient(180deg,
         #fbfaff 0,
-        #f8f5fe calc(50vh - 28.375vw),
-        rgba(249,246,255,.34) calc(50vh - 28.375vw + 96px),
-        rgba(249,246,255,.34) calc(50vh + 28.375vw - 96px),
-        #f4eefb calc(50vh + 28.375vw),
+        #f8f5fe calc(50vh - 29.25vw),
+        rgba(249,246,255,.34) calc(50vh - 29.25vw + 96px),
+        rgba(249,246,255,.34) calc(50vh + 29.25vw - 96px),
+        #f4eefb calc(50vh + 29.25vw),
         #f8f5fe 100%);
   }
 }
@@ -77,10 +77,10 @@ html[data-bg="full"]:not([data-view="desktop"]) { overflow-x: clip; }
     margin-inline: 0;
     margin-top: .5rem;
     border-radius: 1rem;
-    aspect-ratio: 1200 / 681;
+    aspect-ratio: 2000 / 1170;
     background:
       linear-gradient(180deg, rgba(251,250,255,.08), rgba(248,244,255,.14)),
-      url("./art/christmas-2026.webp") center / contain no-repeat;
+      url("./art/fanfare-bg.jpg") center / contain no-repeat;
     -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
     mask-image: linear-gradient(180deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
   }
@@ -209,12 +209,9 @@ nav .active { font-weight: 750; }
 /* 3. 첫 화면 배너 ----------------------------------------------------------- */
 .hero.selectedTheme { grid-template-columns: minmax(300px, 1fr) minmax(0, 1.32fr); }
 .selectedTheme .heroText { padding: 2rem clamp(1.25rem, 2.5vw, 2.5rem); }
-/* '스텔라이브 전체' 일러스트(1200×681)는 가장자리에 어두운 비네트가 있어
-   조금 확대해 좌우 검은 띠를 카드 밖으로 밀어내고, 아래 날짜 배지는 남긴다. */
-.hero.heroAll #heroArt { transform: scale(1.07); transform-origin: center 62%; }
-@container screen-layout (max-width: 690px) {
-  .hero.heroAll #heroArt { transform: scale(1.06); transform-origin: center 58%; }
-}
+/* '스텔라이브 전체' 일러스트(FANFARE! 단체, 2000×1170)는 가장자리에 로고가 없어
+   확대하지 않고 원래 비율 그대로 보여 준다. 멤버 얼굴과 ©STELLIVE 표기까지 온전히 남긴다. */
+.hero.heroAll #heroArt { aspect-ratio: 2000 / 1170; transform: none; }
 .hero h1, .selectedTheme .heroText h1 {
   font-size: clamp(1.75rem, 3.15vw, 2.875rem);
   line-height: 1.2;
@@ -346,7 +343,7 @@ nav .active { font-weight: 750; }
 /* 9. 배경 위에서도 글씨가 또렷하게 (기본 배경) ------------------------------- */
 html[data-bg="default"] body::before,
 html:not([data-bg]) body::before {
-  background-image: linear-gradient(180deg, #f8f6fc85 0%, #f7f5fb94 46%, #f5f2f8a8 100%), url("./art/christmas-2026.webp");
+  background-image: linear-gradient(180deg, #f8f6fc85 0%, #f7f5fb94 46%, #f5f2f8a8 100%), url("./art/fanfare-bg.jpg");
   background-size: auto, cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -591,13 +588,13 @@ html[data-mode="dark"] .channelAction.xsns:focus-visible { background: #343840; 
 /* 배경: 기본(cover)은 어두운 막을 두껍게, 공식 전체 보기는 어두운 그라데이션으로. */
 html[data-mode="dark"][data-bg="default"] body::before,
 html[data-mode="dark"]:not([data-bg]) body::before {
-  background-image: linear-gradient(180deg, #101018a6 0%, #12101fb3 46%, #131120c4 100%), url("./art/christmas-2026.webp");
+  background-image: linear-gradient(180deg, #101018a6 0%, #12101fb3 46%, #131120c4 100%), url("./art/fanfare-bg.jpg");
   background-size: auto, cover;
 }
 html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg, #141220 0%, #1a1530 52%, #141220 100%) fixed; }
 @media (min-width: 1450px) {
   html[data-mode="dark"][data-bg="full"] body::before {
-    background-image: linear-gradient(rgba(20, 18, 32, .14), rgba(20, 18, 32, .14)), url("./art/christmas-2026.webp");
+    background-image: linear-gradient(rgba(20, 18, 32, .14), rgba(20, 18, 32, .14)), url("./art/fanfare-bg.jpg");
   }
   html[data-mode="dark"][data-bg="full"] body::after {
     background:
@@ -608,10 +605,10 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
         rgba(19, 16, 32, 0) calc(50% + 820px)),
       linear-gradient(180deg,
         #141220 0,
-        #171326 calc(50vh - 28.375vw),
-        rgba(22, 19, 34, .52) calc(50vh - 28.375vw + 96px),
-        rgba(22, 19, 34, .52) calc(50vh + 28.375vw - 96px),
-        #1a1530 calc(50vh + 28.375vw),
+        #171326 calc(50vh - 29.25vw),
+        rgba(22, 19, 34, .52) calc(50vh - 29.25vw + 96px),
+        rgba(22, 19, 34, .52) calc(50vh + 29.25vw - 96px),
+        #1a1530 calc(50vh + 29.25vw),
         #141220 100%);
   }
 }
@@ -619,7 +616,7 @@ html[data-mode="dark"][data-bg="full"] body { background: linear-gradient(180deg
   html[data-mode="dark"][data-bg="full"] main::before {
     background:
       linear-gradient(180deg, rgba(20, 18, 32, .22), rgba(20, 18, 32, .28)),
-      url("./art/christmas-2026.webp") center / contain no-repeat;
+      url("./art/fanfare-bg.jpg") center / contain no-repeat;
   }
 }
 
@@ -1497,7 +1494,7 @@ function applyMode(value) {
 try { applyView(localStorage.getItem('stellaView')); } catch { applyView('auto'); }
 try { applyBg(localStorage.getItem('stellaBg')); } catch { applyBg('default'); }
 try { applyMode(localStorage.getItem('stellaMode')); } catch { applyMode('light'); }
-</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button><button data-page="news">뉴스</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true">00:00:00</span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://stellive.me/news/16917" target="_blank" rel="noopener">배경 일러스트 원본</a></span><p class="footnote"><span><b>비공식 팬 사이트</b> 스텔라이브 공식 사이트가 아니라, 팬이 직접 만든 사이트입니다.</span><span><b>비영리·무수익</b> 광고·후원 등 어떠한 수익화도 하지 않습니다.</span><span><b>저작권</b> 사이트에 쓰인 이미지·이름 등 모든 저작권은 스텔라이브(Stellive)와 각 원저작권자에게 있습니다.</span></p></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
+</script><div class="view-shell"><header><div class="bar"><a class="brand" href="#live"><i>✦</i> 스텔라 온에어</a><div class="barTools"><button class="modeToggle" id="modeToggle" type="button" aria-pressed="false">🌙 다크</button><label class="view-picker">화면 보기<select id="viewMode" aria-label="화면 보기"><option value="auto">자동</option><option value="phone">휴대폰</option><option value="desktop">컴퓨터</option></select></label><label class="view-picker">배경<select id="bgMode" aria-label="배경"><option value="default">기본 배경</option><option value="full">공식 전체 보기</option></select></label></div><nav aria-label="메뉴"><button data-page="live">방송 현황</button><button data-page="archive">방송 기록</button><button data-page="youtube">유튜브</button><button data-page="schedule">방송 일정</button><button data-page="news">뉴스</button></nav><span class="time" id="clock"></span></div></header><main><a class="dday" id="dday" href="https://chzzk.naver.com/19756e03390de6b00dad0db88e0bb058" target="_blank" rel="noopener" hidden aria-label="스텔라이브 크리스마스 콘서트, STELLIVE : OUR LITTLE CHRISTMAS. 12월 20일 일요일 19시, 무료 온라인 콘서트. 치지직에서 보기"><span class="ddayArt" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none" focusable="false"><path class="ddayStar" d="M20 3.3l1.6 3.3 3.6.5-2.6 2.5.6 3.6L20 11.5l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/><path class="ddayTree" d="M20 13.4l6.2 8.5H13.8z"/><path class="ddayTree" d="M20 18.8l8.1 11.1H11.9z"/><path class="ddayTree" d="M20 24.6l9.8 13.3H10.2z"/><path class="ddayTree" d="M20 37.9v2.9"/><path class="ddayFlake" d="M6.2 9v3.6M4.4 10.8h3.6"/><path class="ddayFlake" d="M34.3 15.6v3.2M32.7 17.2h3.2"/></svg></span><span class="ddayBody"><span class="ddayKicker">크리스마스 콘서트</span><b class="ddayTitle">STELLIVE : OUR LITTLE CHRISTMAS</b><span class="ddaySub"><b>12월 20일 (일) 19:00</b> · 무료 온라인 콘서트</span></span><span class="ddayFoot"><span class="ddayPill"><b class="ddayState">D-4</b></span><span class="ddayClock" aria-hidden="true">00:00:00</span><span class="ddayGo" aria-hidden="true">치지직<span class="ddayGoMore">에서 보기</span> <span>↗</span></span></span></a><section class="hero selectedTheme" id="hero"><div class="skyDecor" aria-hidden="true"></div><img id="heroArt" alt="" hidden><div class="heroText"><span class="tag"><span></span>STELLIVE ON AIR</span><h1 id="heroName">스텔라이브 방송국</h1><p id="heroBlurb">지금 켜진 방송부터 놓쳤던 방송까지 한눈에.</p><label class="themeControl">배너 테마 <select id="theme"><option value="">스텔라이브 전체</option></select></label><div class="heroLinks"><a class="galleryLink" href="./art/gallery.webp?v=20261204">멤버별 그림 모아보기</a><a hidden id="artCredit" target="_blank" rel="noopener">원본 영상</a></div></div></section><section class="layout"><div><div class="head"><div class="titleflex"><i id="symbol">◉</i><h2 id="heading"></h2></div><button class="quiet" id="refresh">⟳ 새로고침</button></div><div id="controls"></div><div id="content"></div><p id="note" class="note" role="status"></p></div><aside id="aside"></aside></section></main><footer><div class="foot"><span>✦ 스텔라 온에어 · 비공식 팬 사이트<br><small id="dailyStatus"></small></span><span class="footmeta">한국 표준시(KST) 기준<br><a href="https://stellive.me/talents" target="_blank" rel="noopener">스텔라이브 공식 프로필</a> · <a href="https://x.com/Ugwa_chung/status/2134909711363510406" target="_blank" rel="noopener">배경 일러스트 원본 (유과)</a></span><p class="footnote"><span><b>비공식 팬 사이트</b> 스텔라이브 공식 사이트가 아니라, 팬이 직접 만든 사이트입니다.</span><span><b>비영리·무수익</b> 광고·후원 등 어떠한 수익화도 하지 않습니다.</span><span><b>저작권</b> 사이트에 쓰인 이미지·이름 등 모든 저작권은 스텔라이브(Stellive)와 각 원저작권자에게 있습니다. 배경 일러스트 ©STELLIVE (FANFARE! 단체 · 유과 작가님)</span></p></div></footer><button class="toTop" id="toTop" type="button" aria-label="맨 위로">↑</button></div><script>
 const viewPicker = document.getElementById('viewMode');
 viewPicker.value = document.documentElement.dataset.view;
 viewPicker.addEventListener('change', () => {
@@ -2035,7 +2032,7 @@ const looks={
  hiyori:['#302138','#ba869d','새벽 꽃구름'],mary:['#182632','#6c849e','은빛 궤도']
 };
 const artSources={
- "": "https://stellive.me/news/16917",
+ "": "https://x.com/Ugwa_chung/status/2134909711363510406",
  "yuni": "https://www.pixiewall.com/wallpaper/ayatsuno-yuni-stellive-unicorn-horn-4k-20342",
  "huya": "https://www.pixiewall.com/wallpaper/sakihane-huya-stellive-dragon-girl-4k-22969",
  "hina": "https://www.pixiewall.com/wallpaper/shirayuki-hina-stellive-white-dress-5k-19884",
@@ -2066,7 +2063,7 @@ function setTheme(slug){
  hero.style.setProperty('--deep',dark);hero.style.setProperty('--glow',glow);
  art.src='./art/fan'+slug+'.webp?v=20261203e';art.alt=member.name+' 테마 일러스트';art.hidden=false;
  $('heroName').textContent=member.name+' 방송국';$('heroBlurb').textContent=generation(member);
- }else{hero.style.setProperty('--deep','#241722');hero.style.setProperty('--glow','#e69b6b');art.src='./art/christmas-2026.webp?v=20261203g';art.alt='스텔라이브 〈Our Little Christmas〉 공식 일러스트';art.hidden=false;$('heroName').textContent='스텔라이브 방송국';$('heroBlurb').textContent='지금 켜진 방송부터 놓쳤던 방송까지 한눈에.'}
+ }else{hero.style.setProperty('--deep','#3a1622');hero.style.setProperty('--glow','#eab36b');art.src='./art/fanfare-bg.jpg?v=20261228a';art.alt='스텔라이브 〈FANFARE!〉 1~4기생 단체 일러스트 (유과 작가)';art.hidden=false;$('heroName').textContent='스텔라이브 방송국';$('heroBlurb').textContent='지금 켜진 방송부터 놓쳤던 방송까지 한눈에.'}
  try{localStorage.stellaTheme=member?.slug||''}catch{}
 }
 $('theme').insertAdjacentHTML('beforeend',members.map(m=>'<option value="'+m.slug+'">'+esc(m.name)+'</option>').join(''));
