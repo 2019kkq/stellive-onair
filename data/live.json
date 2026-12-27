@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-27T22:54:13+09:00",
+ "updatedAt": "2026-12-27T23:27:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "도파가키 게임",
    "start": "2026-12-27 22:45:07",
-   "category": "저스트 채팅",
+   "category": "종합 게임",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22997822/record/63485736/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
@@ -17,9 +17,9 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "live",
-   "title": "무사변 0일차. 8시에 4기생의 명 선 생 되어보기 [광고]",
+   "title": "무사변 0일차. 8시에 4기생의 명 선 생 되어보기",
    "start": "2026-12-27 18:57:36",
-   "category": "명조:워더링 웨이브",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22991795/record/63478250/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
@@ -35,11 +35,10 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
-   "title": "🎄[광고] 오느른 8시에 명조 광고 ! (W. 히나쌤, 4기생칭구들 !)🎄",
+   "status": "off",
+   "title": "🎄오느른 명조",
    "start": "2026-12-27 17:13:33",
-   "category": "명조:워더링 웨이브",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/22989828/record/63475131/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -68,28 +67,28 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "[광고] 명조 먹어보겠습니당",
+   "title": "안냥하세요",
    "start": "2026-12-27 18:28:57",
-   "category": "명조:워더링 웨이브",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22991222/record/63477445/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
    "status": "live",
-   "title": "[광고] 방'랑'자의 명조 첫경험 w.히나선배, 타비선배, 어비스",
+   "title": "방'랑'자의 명조 첫경험",
    "start": "2026-12-27 18:20:52",
    "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/22991096/record/63477266/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "live",
-   "title": "[광고] 명조에 대해 알아보쟈!! (w.히나선배,타비선배,어비스)",
+   "title": "크헙...",
    "start": "2026-12-27 19:30:37",
-   "category": "명조:워더링 웨이브",
+   "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/22992764/record/63479574/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "live",
-   "title": "메리의 첫 명조 광고! 즐겨보자!!",
+   "title": "명조 제발 비틱하게 해주세요",
    "start": "2026-12-27 18:31:52",
    "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22991289/record/63477538/thumbnail/image_480.jpg"
