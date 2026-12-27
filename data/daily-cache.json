@@ -6199,6 +6199,22 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181047",
     "timeUnknown": true
    }
+  },
+  "1181094": {
+   "menuId": 382,
+   "written": "2026-12-27T16:16:58+09:00",
+   "readable": true,
+   "subject": "12월 27일 방송 일정!",
+   "body": "선데이 메이플! \n 뭔가 아이스크림 메뉴 이름 같아요. \n 밥 다 먹어서 정리만 하고 호다닥~ \n 5시 전에 올게용",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 27일 방송 일정!",
+    "start": "2026-12-27T17:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181094"
+   }
   }
  }
 }

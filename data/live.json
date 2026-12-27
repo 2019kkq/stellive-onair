@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:33:32+09:00",
+ "updatedAt": "2026-12-27T16:35:32+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,10 +8,11 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "휴방이라서 메이플 할건데...☃️❄️",
-   "start": "2026-12-26 16:36:01",
-   "category": ""
+   "status": "live",
+   "title": "푹잠이 자고싶구나☃️❄️",
+   "start": "2026-12-27 16:34:43",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22989170/record/63473434/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
@@ -56,10 +57,11 @@
    "category": ""
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "타비선배가 준비해준 스텔 크리스마스 컨텐츠!! 🎄💚",
-   "start": "2026-12-25 17:02:40",
-   "category": ""
+   "status": "live",
+   "title": "갑자기 몸살 걸린 사람 (목이 좀 많이 아파서 크게 못말해여)",
+   "start": "2026-12-27 16:01:31",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/22988703/record/63471259/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "off",
