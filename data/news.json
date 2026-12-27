@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:22:31+09:00",
+ "updatedAt": "2026-12-27T17:22:21+09:00",
  "items": [
   {
    "id": "yt:C9J1wADTHWs",
@@ -28,6 +28,34 @@
    ],
    "name": "네네코 마시로",
    "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg"
+  },
+  {
+   "id": "yt:-ZzdM-prO8w",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:-ZzdM-prO8w"
+   ],
+   "category": "커버곡",
+   "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
+   "start": "2026-12-25T16:59:11+09:00",
+   "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:-ZzdM-prO8w",
+     "title": "10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover",
+     "start": "2026-12-25T16:59:11+09:00",
+     "url": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+     "category": "커버곡",
+     "name": "아라하시 타비",
+     "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
+    }
+   ],
+   "name": "아라하시 타비",
+   "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg"
   },
   {
    "id": "yt:6wW4LMeLkjw",
@@ -146,6 +174,34 @@
    "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg"
   },
   {
+   "id": "yt:vxcPsriAAj0",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vxcPsriAAj0"
+   ],
+   "category": "커버곡",
+   "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+   "start": "2026-12-24T18:00:07+09:00",
+   "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vxcPsriAAj0",
+     "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+     "start": "2026-12-24T18:00:07+09:00",
+     "url": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+     "category": "커버곡",
+     "name": "유즈하 리코",
+     "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
+    }
+   ],
+   "name": "유즈하 리코",
+   "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg"
+  },
+  {
    "id": "yt:rZux_UZC9RI",
    "source": "youtube",
    "sources": [
@@ -197,6 +253,34 @@
    ]
   },
   {
+   "id": "yt:vPYXOD9Q-Ek",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vPYXOD9Q-Ek"
+   ],
+   "category": "커버곡",
+   "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
+   "start": "2026-12-22T19:00:08+09:00",
+   "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vPYXOD9Q-Ek",
+     "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
+     "start": "2026-12-22T19:00:08+09:00",
+     "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg"
+    }
+   ],
+   "name": "아카네 리제",
+   "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg"
+  },
+  {
    "id": "news:288380",
    "source": "official",
    "sources": [
@@ -229,6 +313,34 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
     }
    ]
+  },
+  {
+   "id": "yt:P030aTaTgyY",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:P030aTaTgyY"
+   ],
+   "category": "커버곡",
+   "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
+   "start": "2026-12-21T18:00:09+09:00",
+   "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:P030aTaTgyY",
+     "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-21T18:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
+   "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg"
   },
   {
    "id": "news:288336",
@@ -418,6 +530,34 @@
    ]
   },
   {
+   "id": "yt:uZELKBLxx5k",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:uZELKBLxx5k"
+   ],
+   "category": "커버곡",
+   "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
+   "start": "2026-12-16T17:45:50+09:00",
+   "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:uZELKBLxx5k",
+     "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-16T17:45:50+09:00",
+     "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
+   "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg"
+  },
+  {
    "id": "cafe:1164983",
    "source": "cafe",
    "sources": [
@@ -453,6 +593,34 @@
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg"
+  },
+  {
+   "id": "yt:wdoM12AJtpk",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:wdoM12AJtpk"
+   ],
+   "category": "커버곡",
+   "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
+   "start": "2026-12-13T20:00:10+09:00",
+   "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:wdoM12AJtpk",
+     "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
+     "start": "2026-12-13T20:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg"
+    }
+   ],
+   "name": "아카네 리제",
+   "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg"
   },
   {
    "id": "news:17270",
@@ -984,6 +1152,34 @@
    ]
   },
   {
+   "id": "yt:2h-xow2kpDs",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:2h-xow2kpDs"
+   ],
+   "category": "커버곡",
+   "title": "시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover",
+   "start": "2026-11-29T18:00:10+09:00",
+   "url": "https://www.youtube.com/watch?v=2h-xow2kpDs",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:2h-xow2kpDs",
+     "title": "시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-11-29T18:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=2h-xow2kpDs",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
+    }
+   ],
+   "name": "토키노 메리",
+   "thumbnail": "https://i.ytimg.com/vi/2h-xow2kpDs/mqdefault.jpg"
+  },
+  {
    "id": "yt:ygBvTmjKkMI",
    "source": "youtube",
    "sources": [
@@ -1010,29 +1206,6 @@
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/ygBvTmjKkMI/mqdefault.jpg"
-  },
-  {
-   "id": "cafe:1148327",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1148327"
-   ],
-   "category": "",
-   "title": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
-   "start": "2026-11-27T17:02:08+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1148327",
-     "title": "《호랑이 들어와요 2》 오프닝’ 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) 공개!",
-     "start": "2026-11-27T17:02:08+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1148327"
-    }
-   ]
   }
  ]
 }

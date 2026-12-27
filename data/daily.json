@@ -3,11 +3,31 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "텐코 시부키",
+   "title": "😮‍💨 🍞 ⚽️ 💤 !!!!!!! · 방송 예정",
+   "start": "2026-12-27T17:11:24+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181136",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "사키하네 후야",
    "title": "12월 27일 방송 일정!",
    "start": "2026-12-27T17:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181094"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시라유키 히나",
+   "title": "오늘 4기생 명 선 생 되는 날 · 방송 예정",
+   "start": "2026-12-27T16:37:53+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181108",
+   "timeUnknown": true
   },
   {
    "kind": "schedule",
@@ -373,5 +393,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-27T16:35:32+09:00"
+ "updatedAt": "2026-12-27T17:22:00+09:00"
 }

@@ -6215,6 +6215,40 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181094"
    }
+  },
+  "1181136": {
+   "menuId": 250,
+   "written": "2026-12-27T17:11:24+09:00",
+   "readable": true,
+   "subject": "😮‍💨 🍞 ⚽️ 💤 !!!!!!!",
+   "body": "어제 방송즁에 부모님이 갑자기 오셔가지구 \n 오늘은 가치 마싯는구 머그면서 좀 쉴게요!!! \n 쉬다가 메뿌리랑 쁘띠플래닛해야지 \n 나리도 부끼랑 노느라 쌓인 피로도 좀 풀고 \n 푹 쉬면서 내일 만나자꾸나 \n 짜랑한다😖💜",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "😮‍💨 🍞 ⚽️ 💤 !!!!!!! · 방송 예정",
+    "start": "2026-12-27T17:11:24+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181136",
+    "timeUnknown": true
+   }
+  },
+  "1181108": {
+   "menuId": 149,
+   "written": "2026-12-27T16:37:53+09:00",
+   "readable": false,
+   "subject": "오늘 4기생 명 선 생 되는 날",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "오늘 4기생 명 선 생 되는 날 · 방송 예정",
+    "start": "2026-12-27T16:37:53+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181108",
+    "timeUnknown": true
+   }
   }
  }
 }
