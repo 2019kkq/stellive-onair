@@ -6166,6 +6166,39 @@
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180965",
     "timeUnknown": true
    }
+  },
+  "1181058": {
+   "menuId": 253,
+   "written": "2026-12-27T15:21:01+09:00",
+   "readable": true,
+   "subject": "오늘 방송",
+   "body": "4시에 키께요오 \n 오늘 무조건 해여해애ㅔㅔㅔ 메이프으을",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송",
+    "start": "2026-12-27T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181058"
+   }
+  },
+  "1181047": {
+   "menuId": 152,
+   "written": "2026-12-27T15:03:35+09:00",
+   "readable": false,
+   "subject": "오늘따비눈",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아라하시 타비",
+    "title": "오늘따비눈 · 방송 예정",
+    "start": "2026-12-27T15:03:35+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1181047",
+    "timeUnknown": true
+   }
   }
  }
 }
