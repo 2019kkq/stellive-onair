@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-28T00:37:39+09:00",
+ "updatedAt": "2026-12-28T01:14:17+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "도파가키 게임",
    "start": "2026-12-27 22:45:07",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/22997822/record/63485736/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
