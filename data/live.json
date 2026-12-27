@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:47:36+09:00",
+ "updatedAt": "2026-12-27T19:21:52+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -15,10 +15,11 @@
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/22989170/record/63473434/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
-   "status": "off",
-   "title": "나여!!!!!!!!!!!!!!!!!!!!",
-   "start": "2026-12-26 20:53:51",
-   "category": ""
+   "status": "live",
+   "title": "무사변 0일차. 8시에 4기생의 명 선 생 되어보기",
+   "start": "2026-12-27 18:57:36",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27335374/live/22991795/record/63478250/thumbnail/image_480.jpg"
   },
   "4515b179f86b67b4981e16190817c580": {
    "status": "off",
@@ -66,7 +67,7 @@
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
    "status": "live",
-   "title": "안냥하세요",
+   "title": "명조 광고 전까지 이상형 월드컵 !",
    "start": "2026-12-27 18:28:57",
    "category": "저스트 채팅",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/22991222/record/63477445/thumbnail/image_480.jpg"
@@ -88,7 +89,7 @@
    "status": "live",
    "title": "안뇽~!!! [8시 명조 광고!]",
    "start": "2026-12-27 18:31:52",
-   "category": "저스트 채팅",
+   "category": "명조:워더링 웨이브",
    "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/22991289/record/63477538/thumbnail/image_480.jpg"
   }
  }
