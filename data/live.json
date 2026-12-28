@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:20:14+09:00",
+ "updatedAt": "2026-12-28T16:05:38+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -68,10 +68,11 @@
    "category": ""
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "명린이.",
-   "start": "2026-12-27 18:20:52",
-   "category": ""
+   "status": "live",
+   "title": "랑이와찌이이 🧡Must Have Love❄️",
+   "start": "2026-12-28 15:51:26",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/23004864/record/63506748/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",

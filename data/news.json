@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-28T09:20:34+09:00",
+ "updatedAt": "2026-12-28T16:06:14+09:00",
  "items": [
+  {
+   "id": "cafe:1182007",
+   "source": "cafe",
+   "sources": [
+    "cafe"
+   ],
+   "ids": [
+    "cafe:1182007"
+   ],
+   "category": "",
+   "title": "STELLIVE 4th ANNIVERSARY ✨",
+   "start": "2026-12-28T12:01:07+09:00",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182007",
+   "links": [
+    {
+     "source": "cafe",
+     "id": "cafe:1182007",
+     "title": "STELLIVE 4th ANNIVERSARY ✨",
+     "start": "2026-12-28T12:01:07+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182007"
+    }
+   ]
+  },
   {
    "id": "yt:C9J1wADTHWs",
    "source": "youtube",

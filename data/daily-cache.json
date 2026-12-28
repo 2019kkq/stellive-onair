@@ -6347,6 +6347,89 @@
    "subject": "메이드 도리 그림 ! !",
    "body": "27일 방송에서 그린 메이드 도리 입니다 🦉💗",
    "record": null
+  },
+  "1182175": {
+   "menuId": 252,
+   "written": "2026-12-28T16:00:27+09:00",
+   "readable": true,
+   "subject": "오늘은 밤에 올 것 같아요",
+   "body": "밤에 바로 마이크 세팅을 받을 수 있게 되었어요 \n 그 전까지는 마이크를 못써서 못 올 것 같아요ㅠㅠ \n 얼마나 걸릴지 모르겠어서 우선은... \n 방송 키기 전에 바로 공지도 한번 더 남길게요! \n 다들 오늘 하루 화이팅!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나코 나나",
+    "title": "오늘은 밤에 올 것 같아요 · 방송 예정",
+    "start": "2026-12-28T16:00:27+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182175",
+    "timeUnknown": true
+   }
+  },
+  "1182130": {
+   "menuId": 430,
+   "written": "2026-12-28T15:13:12+09:00",
+   "readable": true,
+   "subject": "오늘이용!!!!",
+   "body": "4:00 \n 에 오께용 \n 🫶🏻🫶🏻🫶🏻 \n https://youtu.be/qz_kWk2clkM?si=wWQXZ7wojJtA2jzW \n 🧡",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "코가네 랑",
+    "title": "오늘이용!!!! · 방송 예정",
+    "start": "2026-12-28T16:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182130"
+   }
+  },
+  "1182123": {
+   "menuId": 429,
+   "written": "2026-12-28T15:06:44+09:00",
+   "readable": true,
+   "subject": "오눌 방송 !!!",
+   "body": "4:30 에 만나까 🐷🩷",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "오눌 방송 !!!",
+    "start": "2026-12-28T16:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182123"
+   }
+  },
+  "1182119": {
+   "menuId": 432,
+   "written": "2026-12-28T15:02:18+09:00",
+   "readable": true,
+   "subject": "오늘은 ㅠㅠㅠㅜㅠㅜ",
+   "body": "오늘은 휴방이에요오ㅠㅠ \n 추운 날 몸 따땃하게 하구 잘 보내요!!😚💛",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "휴방 · 오늘은 ㅠㅠㅠㅜㅠㅜ",
+    "start": "2026-12-28T15:02:18+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182119"
+   }
+  },
+  "1182007": {
+   "menuId": 130,
+   "written": "2026-12-28T12:01:07+09:00",
+   "readable": true,
+   "subject": "STELLIVE 4th ANNIVERSARY ✨",
+   "body": "STELLIVE 4th ANNIVERSARY \n 스텔라와 파스텔이 함께 써 내려온 4년의 이야기. \n 지난 4년간 함께해 주신 파스텔 여러분께 진심으로 감사드리며, 앞으로 이어질 우리의 이야기에도 행복한 순간들이 가득하기를 바랍니다. \n 올해도 스텔라이브와 함께해 주셔서 감사합니다. \n 파스텔 여러분, 따뜻한 연말 보내시고 새해 복 많이 받으세요! \n --- \n Must Have Love [Brown Eyed Girls · SG Wannabe] / 스텔라이브 [STELLIVE] cover \n https://youtu.be/qz_kWk2clkM \n - YouTube \n YouTube에서 마음에 드는 동영상과 음악을 감상하고, 직접 만든 콘텐츠를 업로드하여 친구, 가족뿐 아니라 전 세계 사람들과 콘텐츠를 공유할 수 있습니다.\n youtu.be",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "STELLIVE 4th ANNIVERSARY ✨",
+    "start": "2026-12-28T12:01:07+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182007"
+   }
   }
  }
 }
