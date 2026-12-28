@@ -6430,6 +6430,128 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182007"
    }
+  },
+  "1182448": {
+   "menuId": 252,
+   "written": "2026-12-28T20:40:35+09:00",
+   "readable": true,
+   "subject": "방송킨다!!!",
+   "body": "새벽까지 실팰 고? \n 나 스토리 밀고싶어요",
+   "record": null
+  },
+  "1182331": {
+   "menuId": 151,
+   "written": "2026-12-28T18:52:20+09:00",
+   "readable": false,
+   "subject": "오어은",
+   "body": "",
+   "record": null
+  },
+  "1182297": {
+   "menuId": 253,
+   "written": "2026-12-28T18:07:12+09:00",
+   "readable": true,
+   "subject": "오늘 방송!!",
+   "body": "7시 30분에 킬게요오!! \n 회의 있어서 지금 밥먹어용ㅅ ㅠㅠ 빨이 약먹어야겠어 흑",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "오늘 방송!!",
+    "start": "2026-12-28T19:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182297"
+   }
+  },
+  "1182294": {
+   "menuId": 251,
+   "written": "2026-12-28T18:02:35+09:00",
+   "readable": true,
+   "subject": "오늘 방송!",
+   "body": "오후 9시에 와요!! \n 너무너무 배고프다! \n 좀 이따 밥 머거야게써용 \n 쿠리미들더 밥 챙겨먹고 \n 좀 이따 봐요 우리!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아오쿠모 린",
+    "title": "오늘 방송!",
+    "start": "2026-12-28T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182294"
+   }
+  },
+  "1182272": {
+   "menuId": 134,
+   "written": "2026-12-28T17:44:49+09:00",
+   "readable": false,
+   "subject": "오늘 유니유니 방송 ~!!",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오늘 유니유니 방송 ~!!",
+    "start": "2026-12-28T17:44:49+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182272",
+    "timeUnknown": true
+   }
+  },
+  "1182267": {
+   "menuId": 250,
+   "written": "2026-12-28T17:41:54+09:00",
+   "readable": true,
+   "subject": "오늘 붂끼이이ㅣ이이ㅣ이이",
+   "body": "6시반~7시쯤에 오께요!!!!! \n 해야할게 좀 잇어서!! \n 이따보자 이나리야야야야야야",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "텐코 시부키",
+    "title": "오늘 붂끼이이ㅣ이이ㅣ이이 · 방송 예정",
+    "start": "2026-12-28T18:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182267"
+   }
+  },
+  "1182223": {
+   "menuId": 382,
+   "written": "2026-12-28T16:48:04+09:00",
+   "readable": true,
+   "subject": "12월 28일 방송 일정!",
+   "body": "오늘 방송은 늦게 시작합니다! \n 오후 8시에 시작해요! \n 29일은 휴방입니다! \n 신의상 공개가 곧.... 온...다아.... \n 이따 밤에 만나용 헤헤",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "사키하네 후야",
+    "title": "12월 28일 방송 일정!",
+    "start": "2026-12-28T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182223"
+   }
+  },
+  "1182202": {
+   "menuId": 149,
+   "written": "2026-12-28T16:25:30+09:00",
+   "readable": false,
+   "subject": "오나릉",
+   "body": "",
+   "record": null
+  },
+  "1182193": {
+   "menuId": 431,
+   "written": "2026-12-28T16:16:35+09:00",
+   "readable": true,
+   "subject": "월요일은 . . ! !",
+   "body": "하요링!!👻 오늘은! \n 수요일 대신 월 휴방입니다..!!! \n 도리도 오늘 하루 따뜻히 보내구! \n 할일 잘 마무리하구서 올께요!! \n 내일 방송에서 만나요!!🦉",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "휴방 · 월요일은 . . ! !",
+    "start": "2026-12-28T16:16:35+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182193"
+   }
   }
  }
 }
