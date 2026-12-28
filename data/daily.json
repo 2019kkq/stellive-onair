@@ -106,52 +106,6 @@
    "timeUnknown": true
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "토요일 ! ! · 방송 예정",
-   "start": "2026-12-26T21:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180164"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아야츠노 유니",
-   "title": "오늘 방송시간공쥐ㅔ요오오옹",
-   "start": "2026-12-26T20:40:53+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180351",
-   "timeUnknown": true
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-26T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180141"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "오늘은 6새ㅣ~!!! · 방송 예정",
-   "start": "2026-12-26T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180103"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "오눌 방송은 !!!",
-   "start": "2026-12-26T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1180133"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "사키하네 후야",
@@ -382,5 +336,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-28T05:45:34+09:00"
+ "updatedAt": "2026-12-28T09:20:14+09:00"
 }
