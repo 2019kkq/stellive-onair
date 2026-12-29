@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-29T17:27:48+09:00",
+ "updatedAt": "2026-12-30T01:43:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "live",
    "title": "항아리게임경왕 하는 날 ! 후야 신의상전에 끝낸다",
-   "start": "2026-12-29 15:52:53",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/23021428/record/63538932/thumbnail/image_480.jpg"
+   "start": "2026-12-30 00:51:14",
+   "category": "겟팅 오버 잇 위드 베넷 포디",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/23032902/record/63556594/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -16,16 +16,15 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
-   "title": "님들 헤드셋 고장나셨어요",
-   "start": "2026-12-27 18:57:36",
+   "title": "춘스터콜 카스 합방!!!!!!!!! 구독권 쌀먹하기",
+   "start": "2026-12-29 19:04:12",
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "live",
-   "title": "키보드 커스텀",
+   "status": "off",
+   "title": "흠",
    "start": "2026-12-29 16:24:28",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/23021856/record/63539917/thumbnail/image_480.jpg"
+   "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -34,11 +33,10 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "live",
+   "status": "off",
    "title": "야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 !",
    "start": "2026-12-29 14:58:50",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/23020771/record/63537286/thumbnail/image_480.jpg"
+   "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -60,8 +58,8 @@
   },
   "8fd39bb8de623317de90654718638b10": {
    "status": "off",
-   "title": "w.유니 시로",
-   "start": "2026-12-28 19:30:06",
+   "title": "내일을 위해",
+   "start": "2026-12-29 19:11:34",
    "category": ""
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
@@ -77,17 +75,17 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "off",
-   "title": "고독한히요리",
-   "start": "2026-12-27 19:30:37",
-   "category": ""
+   "status": "live",
+   "title": "스타크래프트하나요",
+   "start": "2026-12-29 21:00:46",
+   "category": "스타크래프트 : 리마스터",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/23028570/record/63550344/thumbnail/image_480.jpg"
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "live",
-   "title": "good morning i'm mary",
+   "status": "off",
+   "title": "니가 해",
    "start": "2026-12-29 17:26:29",
-   "category": "저스트 채팅",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/23022605/record/63541376/thumbnail/image_480.jpg"
+   "category": ""
   }
  }
 }

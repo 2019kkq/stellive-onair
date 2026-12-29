@@ -19,6 +19,16 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183010"
   },
   {
+   "kind": "notice",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "휴방 공지 이면서 스페 공지",
+   "start": "2026-12-29T20:29:43+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183401"
+  },
+  {
    "kind": "schedule",
    "official": false,
    "name": "유즈하 리코",
@@ -26,6 +36,36 @@
    "start": "2026-12-29T19:30:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183224"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "휴방 · 휴우우우우방입니다",
+   "start": "2026-12-29T18:19:58+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183300"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시라유키 히나",
+   "title": "오늘은 춘스터콜 합뱡 · 방송 예정",
+   "start": "2026-12-29T17:56:12+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183282",
+   "timeUnknown": true
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "오늘은 휴방입니당",
+   "start": "2026-12-29T17:34:57+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183246"
   },
   {
    "kind": "schedule",
@@ -332,26 +372,6 @@
   },
   {
    "kind": "notice",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "방 휴 지 지 공 휴 방 공",
-   "start": "2026-12-15T19:25:58+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166556"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘은 휴방!!",
-   "start": "2026-12-15T19:22:59+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1166554"
-  },
-  {
-   "kind": "notice",
    "official": true,
    "name": "스텔라이브",
    "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
@@ -371,5 +391,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2026-12-29T17:27:48+09:00"
+ "updatedAt": "2026-12-30T01:43:50+09:00"
 }
