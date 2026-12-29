@@ -6552,6 +6552,120 @@
     "category": "휴방",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1182193"
    }
+  },
+  "1183224": {
+   "menuId": 253,
+   "written": "2026-12-29T17:12:21+09:00",
+   "readable": true,
+   "subject": "리코 오늘",
+   "body": "7시 30분에 올게요!!! \n 8시에 춘스터콜 참여합니다ㅏ!! 좀있다가 만나요오",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "유즈하 리코",
+    "title": "리코 오늘 · 방송 예정",
+    "start": "2026-12-29T19:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183224"
+   }
+  },
+  "1183186": {
+   "menuId": 429,
+   "written": "2026-12-29T16:45:23+09:00",
+   "readable": true,
+   "subject": "휴방 공지 !!!!",
+   "body": "오눌은 휴방 입니댜 !!! \n 내일 방송에서 만냐요 🩷",
+   "record": {
+    "kind": "notice",
+    "official": false,
+    "name": "시즈키 토아",
+    "title": "휴방 공지 !!!!",
+    "start": "2026-12-29T16:45:23+09:00",
+    "minutes": null,
+    "category": "휴방",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183186"
+   }
+  },
+  "1183142": {
+   "menuId": 432,
+   "written": "2026-12-29T16:15:58+09:00",
+   "readable": true,
+   "subject": "✨뱅드림 아워노트!✨",
+   "body": "내일(12/30) 오후 8시에 뱅드림 아워노트 \n 광고 방송을 진행합니다!😆🩵 \n 오늘부터 뱅드림에서 다양한 새해 이벤트가 \n 시작됩니다!!🎉 \n ssr 멤버의 확률이 2배 가 되는 미라클 스타 페스 가 \n 개최된다고 하니, 새해 테마 멤버&스냅 뽑기와 함께 \n 즐겨주시면 좋을 것 같아요!! \n 그리고 무려...!! 1월 1일부터 3일 까지 \n 매일 1회 무료 10연속! 총 30연 뽑기가 가능하다구!! \n 이걸 어떻게 참지용??!! \n 메리랑 같이 하러 가자!! \n 💛메리와 함께 즐기러 가기💛️ \n https://bdon.onelink.me/dBdu/5h8u9m0c",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "✨뱅드림 아워노트!✨ · 방송 예정",
+    "start": "2027-01-01T20:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183142"
+   }
+  },
+  "1183119": {
+   "menuId": 432,
+   "written": "2026-12-29T16:03:42+09:00",
+   "readable": true,
+   "subject": "오늘!!!",
+   "body": "5시 30분에 올께요오 \n 좀 이따 만나요😚💛",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "토키노 메리",
+    "title": "오늘!!! · 방송 예정",
+    "start": "2026-12-29T17:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183119"
+   }
+  },
+  "1183040": {
+   "menuId": 134,
+   "written": "2026-12-29T15:18:01+09:00",
+   "readable": false,
+   "subject": "아 르 냥 !!!!",
+   "body": "",
+   "record": null
+  },
+  "1183036": {
+   "menuId": 134,
+   "written": "2026-12-29T15:07:34+09:00",
+   "readable": false,
+   "subject": "오 느 르 바 ㅇ 소 ㅇ",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "아야츠노 유니",
+    "title": "오 느 르 바 ㅇ 소 ㅇ · 방송 예정",
+    "start": "2026-12-29T15:07:34+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183036",
+    "timeUnknown": true
+   }
+  },
+  "1183020": {
+   "menuId": 152,
+   "written": "2026-12-29T14:04:32+09:00",
+   "readable": false,
+   "subject": "또 업서졋내 ㅡㅡ",
+   "body": "",
+   "record": null
+  },
+  "1183010": {
+   "menuId": 431,
+   "written": "2026-12-29T13:29:00+09:00",
+   "readable": true,
+   "subject": "화요일 ! !",
+   "body": "오늘 방송은! \n 오후 9시 시작입니다!! \n 템포수면으로 보내는 하루..👻 \n 화요일 오후 화잇팅!!!🔥 \n 이따 방송에서 만나요 도리이!!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "화요일 ! ! · 방송 예정",
+    "start": "2026-12-29T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183010"
+   }
   }
  }
 }

@@ -1,11 +1,12 @@
 {
- "updatedAt": "2026-12-29T10:17:08+09:00",
+ "updatedAt": "2026-12-29T17:27:48+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "off",
-   "title": "이번년 마지막 섬",
-   "start": "2026-12-28 19:03:23",
-   "category": ""
+   "status": "live",
+   "title": "항아리게임경왕 하는 날 ! 후야 신의상전에 끝낸다",
+   "start": "2026-12-29 15:52:53",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/23021428/record/63538932/thumbnail/image_480.jpg"
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -20,10 +21,11 @@
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "미야아앙",
-   "start": "2026-12-28 16:43:08",
-   "category": ""
+   "status": "live",
+   "title": "키보드 커스텀",
+   "start": "2026-12-29 16:24:28",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/23021856/record/63539917/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -32,10 +34,11 @@
    "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
-   "status": "off",
-   "title": "🎄오느른 명조",
-   "start": "2026-12-27 17:13:33",
-   "category": ""
+   "status": "live",
+   "title": "야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 ! 호 ! 야 !",
+   "start": "2026-12-29 14:58:50",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27313842/live/23020771/record/63537286/thumbnail/image_480.jpg"
   },
   "64d76089fba26b180d9c9e48a32600d9": {
    "status": "off",
@@ -80,10 +83,11 @@
    "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
-   "status": "off",
-   "title": "후열! 어비스 단체 롤~!",
-   "start": "2026-12-27 18:31:52",
-   "category": ""
+   "status": "live",
+   "title": "good morning i'm mary",
+   "start": "2026-12-29 17:26:29",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807064/live/23022605/record/63541376/thumbnail/image_480.jpg"
   }
  }
 }
