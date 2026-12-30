@@ -6923,6 +6923,55 @@
     "category": "일반",
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184201"
    }
+  },
+  "1185129": {
+   "menuId": 149,
+   "written": "2026-12-31T06:48:04+09:00",
+   "readable": false,
+   "subject": "오늘 히나가 준비햔 단체 연말 컨테ㄴ츠를 하는 날입니다",
+   "body": "",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "시라유키 히나",
+    "title": "오늘 히나가 준비햔 단체 연말 컨테ㄴ츠를 하는 날입니다 · 방송 예정",
+    "start": "2026-12-31T06:48:04+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185129",
+    "timeUnknown": true
+   }
+  },
+  "1184678": {
+   "menuId": 134,
+   "written": "2026-12-30T21:45:31+09:00",
+   "readable": false,
+   "subject": "아르냥님들",
+   "body": "",
+   "record": null
+  },
+  "1184072": {
+   "menuId": 152,
+   "written": "2026-12-30T12:40:29+09:00",
+   "readable": false,
+   "subject": "어 난데",
+   "body": "",
+   "record": null
+  },
+  "1184048": {
+   "menuId": 431,
+   "written": "2026-12-30T12:03:18+09:00",
+   "readable": true,
+   "subject": "수요일 ! !",
+   "body": "하요링~👻 \n 오늘은! 평소보다 짧방인 날이에요🥹 \n 방송 시간은 오후 9시 입니다!! \n 연말 일도 잘 끝내구서! \n 올해 같이 마무리해요 도리이!! \n *이번주 주말 : 벌칙 링피트!",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "수요일 ! ! · 방송 예정",
+    "start": "2026-12-30T21:00:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184048"
+   }
   }
  }
 }
