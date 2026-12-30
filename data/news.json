@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T07:27:54+09:00",
+ "updatedAt": "2026-12-30T11:57:31+09:00",
  "items": [
   {
    "id": "yt:B9qKuUrkeko",
@@ -24,12 +24,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-     "views": 83430
+     "views": 87493
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-   "views": 83430
+   "views": 87493
   },
   {
    "id": "cafe:1182007",
@@ -77,12 +77,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-     "views": 385724
+     "views": 392773
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-   "views": 385724
+   "views": 392773
   },
   {
    "id": "yt:C9J1wADTHWs",
@@ -107,12 +107,12 @@
      "category": "커버곡",
      "name": "네네코 마시로",
      "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-     "views": 114204
+     "views": 115573
     }
    ],
    "name": "네네코 마시로",
    "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-   "views": 114204
+   "views": 115573
   },
   {
    "id": "yt:-ZzdM-prO8w",
@@ -137,42 +137,12 @@
      "category": "커버곡",
      "name": "아라하시 타비",
      "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-     "views": 235488
+     "views": 238608
     }
    ],
    "name": "아라하시 타비",
    "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-   "views": 235488
-  },
-  {
-   "id": "yt:6wW4LMeLkjw",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:6wW4LMeLkjw"
-   ],
-   "category": "커버곡",
-   "title": "회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover",
-   "start": "2026-12-25T15:00:10+09:00",
-   "url": "https://www.youtube.com/watch?v=6wW4LMeLkjw",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:6wW4LMeLkjw",
-     "title": "회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover",
-     "start": "2026-12-25T15:00:10+09:00",
-     "url": "https://www.youtube.com/watch?v=6wW4LMeLkjw",
-     "category": "커버곡",
-     "name": "텐코 시부키",
-     "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
-     "views": 253690
-    }
-   ],
-   "name": "텐코 시부키",
-   "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
-   "views": 253690
+   "views": 238608
   },
   {
    "id": "cafe:1178342",
@@ -220,12 +190,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-     "views": 258689
+     "views": 261134
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-   "views": 258689
+   "views": 261134
   },
   {
    "id": "cafe:1177174",
@@ -259,12 +229,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-     "views": 344138
+     "views": 345357
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-   "views": 344138
+   "views": 345357
   },
   {
    "id": "yt:vxcPsriAAj0",
@@ -289,12 +259,12 @@
      "category": "커버곡",
      "name": "유즈하 리코",
      "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-     "views": 208492
+     "views": 211464
     }
    ],
    "name": "유즈하 리코",
    "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-   "views": 208492
+   "views": 211464
   },
   {
    "id": "yt:rZux_UZC9RI",
@@ -319,12 +289,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-     "views": 613157
+     "views": 618334
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-   "views": 613157
+   "views": 618334
   },
   {
    "id": "cafe:1176149",
@@ -348,36 +318,6 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176149"
     }
    ]
-  },
-  {
-   "id": "yt:vPYXOD9Q-Ek",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:vPYXOD9Q-Ek"
-   ],
-   "category": "커버곡",
-   "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
-   "start": "2026-12-22T19:00:08+09:00",
-   "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:vPYXOD9Q-Ek",
-     "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
-     "start": "2026-12-22T19:00:08+09:00",
-     "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
-     "category": "커버곡",
-     "name": "아카네 리제",
-     "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
-     "views": 190233
-    }
-   ],
-   "name": "아카네 리제",
-   "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
-   "views": 190233
   },
   {
    "id": "news:288380",
@@ -412,36 +352,6 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
     }
    ]
-  },
-  {
-   "id": "yt:P030aTaTgyY",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:P030aTaTgyY"
-   ],
-   "category": "커버곡",
-   "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
-   "start": "2026-12-21T18:00:09+09:00",
-   "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:P030aTaTgyY",
-     "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
-     "start": "2026-12-21T18:00:09+09:00",
-     "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
-     "category": "커버곡",
-     "name": "토키노 메리",
-     "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
-     "views": 427912
-    }
-   ],
-   "name": "토키노 메리",
-   "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
-   "views": 427912
   },
   {
    "id": "news:288336",
@@ -486,12 +396,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-     "views": 659911
+     "views": 664075
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-   "views": 659911
+   "views": 664075
   },
   {
    "id": "news:288334",
@@ -604,12 +514,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-     "views": 167272
+     "views": 167282
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-   "views": 167272
+   "views": 167282
   },
   {
    "id": "cafe:1167860",
@@ -633,36 +543,6 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860"
     }
    ]
-  },
-  {
-   "id": "yt:uZELKBLxx5k",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:uZELKBLxx5k"
-   ],
-   "category": "커버곡",
-   "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
-   "start": "2026-12-16T17:45:50+09:00",
-   "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:uZELKBLxx5k",
-     "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
-     "start": "2026-12-16T17:45:50+09:00",
-     "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
-     "category": "커버곡",
-     "name": "토키노 메리",
-     "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
-     "views": 957581
-    }
-   ],
-   "name": "토키노 메리",
-   "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
-   "views": 957581
   },
   {
    "id": "cafe:1164983",
@@ -696,42 +576,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-     "views": 158631
+     "views": 158640
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-   "views": 158631
-  },
-  {
-   "id": "yt:wdoM12AJtpk",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:wdoM12AJtpk"
-   ],
-   "category": "커버곡",
-   "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
-   "start": "2026-12-13T20:00:10+09:00",
-   "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:wdoM12AJtpk",
-     "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
-     "start": "2026-12-13T20:00:10+09:00",
-     "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
-     "category": "커버곡",
-     "name": "아카네 리제",
-     "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
-     "views": 1338841
-    }
-   ],
-   "name": "아카네 리제",
-   "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
-   "views": 1338841
+   "views": 158640
   },
   {
    "id": "news:17270",
@@ -790,12 +640,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-     "views": 547497
+     "views": 548612
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-   "views": 547497
+   "views": 548612
   },
   {
    "id": "yt:0Je_hJ22rEo",
@@ -820,12 +670,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-     "views": 88609
+     "views": 88616
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-   "views": 88609
+   "views": 88616
   },
   {
    "id": "cafe:1162277",
@@ -1158,12 +1008,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg",
-     "views": 313435
+     "views": 313442
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg",
-   "views": 313435
+   "views": 313442
   },
   {
    "id": "cafe:1151816",
