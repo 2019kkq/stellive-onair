@@ -1,6 +1,132 @@
 {
- "updatedAt": "2026-12-30T11:57:31+09:00",
+ "updatedAt": "2026-12-30T19:30:45+09:00",
  "items": [
+  {
+   "id": "yt:bgUIxaeJGws",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:bgUIxaeJGws"
+   ],
+   "category": "커버곡",
+   "title": "비밀의 화원 [Secret Garden / 아이유] l 사키하네 후야(Sakihane Huya) Cover",
+   "start": "2026-12-30T18:45:07+09:00",
+   "url": "https://www.youtube.com/watch?v=bgUIxaeJGws",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:bgUIxaeJGws",
+     "title": "비밀의 화원 [Secret Garden / 아이유] l 사키하네 후야(Sakihane Huya) Cover",
+     "start": "2026-12-30T18:45:07+09:00",
+     "url": "https://www.youtube.com/watch?v=bgUIxaeJGws",
+     "category": "커버곡",
+     "name": "사키하네 후야",
+     "thumbnail": "https://i.ytimg.com/vi/bgUIxaeJGws/mqdefault.jpg",
+     "views": 8783
+    }
+   ],
+   "name": "사키하네 후야",
+   "thumbnail": "https://i.ytimg.com/vi/bgUIxaeJGws/mqdefault.jpg",
+   "views": 8783
+  },
+  {
+   "id": "news:288605",
+   "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:288605",
+    "cafe:1184258"
+   ],
+   "category": "굿즈",
+   "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 MD 공개",
+   "start": "2026-12-30T16:33:31+09:00",
+   "url": "https://stellive.me/news/288605",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288605",
+     "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 MD 공개",
+     "start": "2026-12-30T16:39:00+09:00",
+     "url": "https://stellive.me/news/288605",
+     "category": "굿즈"
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1184258",
+     "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 MD 공개",
+     "start": "2026-12-30T16:33:31+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184258"
+    }
+   ]
+  },
+  {
+   "id": "news:288597",
+   "source": "official",
+   "sources": [
+    "official",
+    "cafe"
+   ],
+   "ids": [
+    "news:288597",
+    "cafe:1184201"
+   ],
+   "category": "이벤트",
+   "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 위치 및 운영 안내",
+   "start": "2026-12-30T16:00:00+09:00",
+   "url": "https://stellive.me/news/288597",
+   "links": [
+    {
+     "source": "official",
+     "id": "news:288597",
+     "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 위치 및 운영 안내",
+     "start": "2026-12-30T16:00:00+09:00",
+     "url": "https://stellive.me/news/288597",
+     "category": "이벤트"
+    },
+    {
+     "source": "cafe",
+     "id": "cafe:1184201",
+     "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 위치 및 운영 안내",
+     "start": "2026-12-30T16:00:23+09:00",
+     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184201"
+    }
+   ]
+  },
+  {
+   "id": "yt:QtkTTdh3h9Q",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:QtkTTdh3h9Q"
+   ],
+   "category": "영상",
+   "title": "[2026 STELLIVE POP-UP STELLA MODE:ON] 스케치 영상 공개!",
+   "start": "2026-12-30T12:00:37+09:00",
+   "url": "https://www.youtube.com/watch?v=QtkTTdh3h9Q",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:QtkTTdh3h9Q",
+     "title": "[2026 STELLIVE POP-UP STELLA MODE:ON] 스케치 영상 공개!",
+     "start": "2026-12-30T12:00:37+09:00",
+     "url": "https://www.youtube.com/watch?v=QtkTTdh3h9Q",
+     "category": "영상",
+     "name": "스텔라이브",
+     "thumbnail": "https://i.ytimg.com/vi/QtkTTdh3h9Q/mqdefault.jpg",
+     "views": 57708
+    }
+   ],
+   "name": "스텔라이브",
+   "thumbnail": "https://i.ytimg.com/vi/QtkTTdh3h9Q/mqdefault.jpg",
+   "views": 57708
+  },
   {
    "id": "yt:B9qKuUrkeko",
    "source": "youtube",
@@ -24,12 +150,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-     "views": 87493
+     "views": 93765
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-   "views": 87493
+   "views": 93765
   },
   {
    "id": "cafe:1182007",
@@ -77,12 +203,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-     "views": 392773
+     "views": 406806
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-   "views": 392773
+   "views": 406806
   },
   {
    "id": "yt:C9J1wADTHWs",
@@ -107,12 +233,12 @@
      "category": "커버곡",
      "name": "네네코 마시로",
      "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-     "views": 115573
+     "views": 118204
     }
    ],
    "name": "네네코 마시로",
    "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-   "views": 115573
+   "views": 118204
   },
   {
    "id": "yt:-ZzdM-prO8w",
@@ -137,12 +263,42 @@
      "category": "커버곡",
      "name": "아라하시 타비",
      "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-     "views": 238608
+     "views": 245190
     }
    ],
    "name": "아라하시 타비",
    "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-   "views": 238608
+   "views": 245190
+  },
+  {
+   "id": "yt:6wW4LMeLkjw",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:6wW4LMeLkjw"
+   ],
+   "category": "커버곡",
+   "title": "회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover",
+   "start": "2026-12-25T15:00:10+09:00",
+   "url": "https://www.youtube.com/watch?v=6wW4LMeLkjw",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:6wW4LMeLkjw",
+     "title": "회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover",
+     "start": "2026-12-25T15:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=6wW4LMeLkjw",
+     "category": "커버곡",
+     "name": "텐코 시부키",
+     "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
+     "views": 267811
+    }
+   ],
+   "name": "텐코 시부키",
+   "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
+   "views": 267811
   },
   {
    "id": "cafe:1178342",
@@ -190,12 +346,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-     "views": 261134
+     "views": 265909
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-   "views": 261134
+   "views": 265909
   },
   {
    "id": "cafe:1177174",
@@ -229,12 +385,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-     "views": 345357
+     "views": 349178
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-   "views": 345357
+   "views": 349178
   },
   {
    "id": "yt:vxcPsriAAj0",
@@ -259,12 +415,12 @@
      "category": "커버곡",
      "name": "유즈하 리코",
      "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-     "views": 211464
+     "views": 216862
     }
    ],
    "name": "유즈하 리코",
    "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-   "views": 211464
+   "views": 216862
   },
   {
    "id": "yt:rZux_UZC9RI",
@@ -289,12 +445,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-     "views": 618334
+     "views": 631754
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-   "views": 618334
+   "views": 631754
   },
   {
    "id": "cafe:1176149",
@@ -318,6 +474,36 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1176149"
     }
    ]
+  },
+  {
+   "id": "yt:vPYXOD9Q-Ek",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:vPYXOD9Q-Ek"
+   ],
+   "category": "커버곡",
+   "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
+   "start": "2026-12-22T19:00:08+09:00",
+   "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:vPYXOD9Q-Ek",
+     "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
+     "start": "2026-12-22T19:00:08+09:00",
+     "url": "https://www.youtube.com/watch?v=vPYXOD9Q-Ek",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
+     "views": 193775
+    }
+   ],
+   "name": "아카네 리제",
+   "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
+   "views": 193775
   },
   {
    "id": "news:288380",
@@ -352,6 +538,36 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1174941"
     }
    ]
+  },
+  {
+   "id": "yt:P030aTaTgyY",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:P030aTaTgyY"
+   ],
+   "category": "커버곡",
+   "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
+   "start": "2026-12-21T18:00:09+09:00",
+   "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:P030aTaTgyY",
+     "title": "「APPETITE」『명조: 워더링 웨이브 / 안나 OST』 / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-21T18:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=P030aTaTgyY",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
+     "views": 435232
+    }
+   ],
+   "name": "토키노 메리",
+   "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
+   "views": 435232
   },
   {
    "id": "news:288336",
@@ -396,12 +612,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-     "views": 664075
+     "views": 673137
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-   "views": 664075
+   "views": 673137
   },
   {
    "id": "news:288334",
@@ -514,12 +730,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-     "views": 167282
+     "views": 167375
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-   "views": 167282
+   "views": 167375
   },
   {
    "id": "cafe:1167860",
@@ -543,6 +759,36 @@
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1167860"
     }
    ]
+  },
+  {
+   "id": "yt:uZELKBLxx5k",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:uZELKBLxx5k"
+   ],
+   "category": "커버곡",
+   "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
+   "start": "2026-12-16T17:45:50+09:00",
+   "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:uZELKBLxx5k",
+     "title": "홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover",
+     "start": "2026-12-16T17:45:50+09:00",
+     "url": "https://www.youtube.com/watch?v=uZELKBLxx5k",
+     "category": "커버곡",
+     "name": "토키노 메리",
+     "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
+     "views": 969019
+    }
+   ],
+   "name": "토키노 메리",
+   "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
+   "views": 969019
   },
   {
    "id": "cafe:1164983",
@@ -576,12 +822,42 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-     "views": 158640
+     "views": 158712
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-   "views": 158640
+   "views": 158712
+  },
+  {
+   "id": "yt:wdoM12AJtpk",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:wdoM12AJtpk"
+   ],
+   "category": "커버곡",
+   "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
+   "start": "2026-12-13T20:00:10+09:00",
+   "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:wdoM12AJtpk",
+     "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
+     "start": "2026-12-13T20:00:10+09:00",
+     "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
+     "category": "커버곡",
+     "name": "아카네 리제",
+     "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
+     "views": 1357863
+    }
+   ],
+   "name": "아카네 리제",
+   "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
+   "views": 1357863
   },
   {
    "id": "news:17270",
@@ -640,12 +916,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-     "views": 548612
+     "views": 551700
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-   "views": 548612
+   "views": 551700
   },
   {
    "id": "yt:0Je_hJ22rEo",
@@ -670,12 +946,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-     "views": 88616
+     "views": 88642
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-   "views": 88616
+   "views": 88642
   },
   {
    "id": "cafe:1162277",
@@ -982,105 +1258,6 @@
      "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
      "start": "2026-12-01T11:00:05+09:00",
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
-    }
-   ]
-  },
-  {
-   "id": "yt:-QANJOkKlHc",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:-QANJOkKlHc"
-   ],
-   "category": "영상",
-   "title": "To You, My Light",
-   "start": "2026-11-30T18:30:26+09:00",
-   "url": "https://www.youtube.com/watch?v=-QANJOkKlHc",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:-QANJOkKlHc",
-     "title": "To You, My Light",
-     "start": "2026-11-30T18:30:26+09:00",
-     "url": "https://www.youtube.com/watch?v=-QANJOkKlHc",
-     "category": "영상",
-     "name": "스텔라이브",
-     "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg",
-     "views": 313442
-    }
-   ],
-   "name": "스텔라이브",
-   "thumbnail": "https://i.ytimg.com/vi/-QANJOkKlHc/mqdefault.jpg",
-   "views": 313442
-  },
-  {
-   "id": "cafe:1151816",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1151816"
-   ],
-   "category": "",
-   "title": "소속 아티스트 권익 보호 및 법적 대응 관련 안내",
-   "start": "2026-11-30T17:53:20+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1151816",
-     "title": "소속 아티스트 권익 보호 및 법적 대응 관련 안내",
-     "start": "2026-11-30T17:53:20+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151816"
-    }
-   ]
-  },
-  {
-   "id": "cafe:1151742",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1151742"
-   ],
-   "category": "",
-   "title": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
-   "start": "2026-11-30T17:00:19+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1151742",
-     "title": "아야츠노 유니 롯데 칠성음료 밀키스 제품 관련 안내",
-     "start": "2026-11-30T17:00:19+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151742"
-    }
-   ]
-  },
-  {
-   "id": "cafe:1151570",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1151570"
-   ],
-   "category": "",
-   "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
-   "start": "2026-11-30T12:00:02+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151570",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1151570",
-     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
-     "start": "2026-11-30T12:00:02+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1151570"
     }
    ]
   }
