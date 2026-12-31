@@ -7166,6 +7166,31 @@
    "subject": "今年最後の配信ですわよ",
    "body": "",
    "record": null
+  },
+  "1186032": {
+   "menuId": 130,
+   "written": "2027-01-01T00:00:07+09:00",
+   "readable": true,
+   "subject": "올해도 잘 부탁드립니다",
+   "body": "HAPPY NEW YEAR 2027! ✨ \n 파스텔 여러분, 새해 복 많이 받으세요! \n 2026년에도 스텔라이브와 함께 웃고 즐기며 많은 추억을 만들어주셔서 감사합니다. \n 2027년에도 소소한 일상부터 특별한 순간까지 함께 웃고 즐길 수 있는 일들이 많았으면 좋겠습니다. \n 올해는 모두 건강하시고, 각자 바라는 일들도 하나씩 이루어가는 행복한 한 해가 되시길 바라요. \n 2027년에도 우리 재미있는 거 많이 해봐요! \n 올해도 잘 부탁드립니다! 💙",
+   "record": {
+    "kind": "notice",
+    "official": true,
+    "name": "스텔라이브",
+    "title": "올해도 잘 부탁드립니다",
+    "start": "2027-01-01T00:00:07+09:00",
+    "minutes": null,
+    "category": "일반",
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1186032"
+   }
+  },
+  "1185337": {
+   "menuId": 152,
+   "written": "2026-12-31T14:16:53+09:00",
+   "readable": false,
+   "subject": "응 나야 정따비",
+   "body": "",
+   "record": null
   }
  }
 }
