@@ -6972,6 +6972,22 @@
     "minutes": null,
     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184048"
    }
+  },
+  "1185272": {
+   "menuId": 431,
+   "written": "2026-12-31T12:21:24+09:00",
+   "readable": true,
+   "subject": "목요일 ! !",
+   "body": "목요일 방송은!! 오후 7:30 입니닷 \n 오늘은 연말 단체 합방이 있는 날이에요!👻 \n 같이 2027 새해도 맞이해요 도리!! \n 우리 저녁에 만나요!!💌",
+   "record": {
+    "kind": "schedule",
+    "official": false,
+    "name": "하나요 히요리",
+    "title": "목요일 ! ! · 방송 예정",
+    "start": "2026-12-31T19:30:00+09:00",
+    "minutes": null,
+    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185272"
+   }
   }
  }
 }

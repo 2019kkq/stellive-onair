@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:27:21+09:00",
+ "updatedAt": "2026-12-31T12:49:35+09:00",
  "items": [
   {
    "id": "yt:bgUIxaeJGws",
@@ -1190,52 +1190,6 @@
      "title": "<STELLA MODE:ON> 굿즈 실물 사진 공개!",
      "start": "2026-12-01T16:01:18+09:00",
      "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152748"
-    }
-   ]
-  },
-  {
-   "id": "cafe:1152618",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1152618"
-   ],
-   "category": "",
-   "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
-   "start": "2026-12-01T12:00:03+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152618",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1152618",
-     "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 오픈!",
-     "start": "2026-12-01T12:00:03+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152618"
-    }
-   ]
-  },
-  {
-   "id": "cafe:1152597",
-   "source": "cafe",
-   "sources": [
-    "cafe"
-   ],
-   "ids": [
-    "cafe:1152597"
-   ],
-   "category": "",
-   "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
-   "start": "2026-12-01T11:00:05+09:00",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597",
-   "links": [
-    {
-     "source": "cafe",
-     "id": "cafe:1152597",
-     "title": "스텔라이브 × pixiv 크리스마스 일러스트 공모전 개최 안내",
-     "start": "2026-12-01T11:00:05+09:00",
-     "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1152597"
     }
    ]
   }
