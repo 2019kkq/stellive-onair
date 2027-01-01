@@ -10,6 +10,24 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183142"
   },
   {
+   "kind": "schedule",
+   "official": false,
+   "name": "하나코 나나",
+   "title": "5시에 오깨요~",
+   "start": "2027-01-01T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187340"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘은 2027년의 첫 번째 날!!! · 방송 예정",
+   "start": "2027-01-01T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187247"
+  },
+  {
    "kind": "notice",
    "official": true,
    "name": "스텔라이브",
@@ -392,5 +410,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2027-01-01T09:22:50+09:00"
+ "updatedAt": "2027-01-01T16:26:15+09:00"
 }
