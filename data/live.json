@@ -1,12 +1,11 @@
 {
- "updatedAt": "2027-01-02T00:58:26+09:00",
+ "updatedAt": "2027-01-02T07:05:55+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
-   "status": "live",
+   "status": "off",
    "title": "2027 첫 공포겜 ,,,",
    "start": "2027-01-01 17:33:24",
-   "category": "더 클래스룸",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314095/live/23080540/record/63626498/thumbnail/image_480.jpg"
+   "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
    "status": "off",
@@ -27,11 +26,10 @@
    "category": ""
   },
   "4325b1d5bbc321fad3042306646e2e50": {
-   "status": "live",
+   "status": "off",
    "title": "27년 신년목표 있나요들? 저는 일단 운동부터할생각인데 날부터풀리면",
    "start": "2027-01-01 20:30:16",
-   "category": "전략적 팀 전투",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27345766/live/23085053/record/63631834/thumbnail/image_480.jpg"
+   "category": ""
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
@@ -76,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "2027 해돋이  (ㄱ-)",
    "start": "2027-01-01 21:00:34",
-   "category": "그림/아트",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/23085980/record/63632952/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",

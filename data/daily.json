@@ -122,70 +122,6 @@
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185389"
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "방송 시간 공지 !!!",
-   "start": "2026-12-31T18:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185535"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘!! · 방송 예정",
-   "start": "2026-12-31T18:30:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185452"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "2026년 마지막날!!!!!!!!!!!!!!!!!!!!!!!!! · 방송 예정",
-   "start": "2026-12-31T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185473"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "유즈하 리코",
-   "title": "오늘 방송",
-   "start": "2026-12-31T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185450"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "오늘 방송은 6시~!",
-   "start": "2026-12-31T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185440"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "코가네 랑",
-   "title": "오늘은 2026년의 마지막날!!! · 방송 예정",
-   "start": "2026-12-31T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185433"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아카네 리제",
-   "title": "오누ㅜㅇ느 · 방송 예정",
-   "start": "2026-12-31T17:12:29+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185480",
-   "timeUnknown": true
-  },
-  {
    "kind": "notice",
    "official": true,
    "name": "아야츠노 유니",
@@ -446,5 +382,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2027-01-02T00:58:27+09:00"
+ "updatedAt": "2027-01-02T07:06:05+09:00"
 }
