@@ -3,11 +3,77 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나요 히요리",
+   "title": "금요일 ! ! · 방송 예정",
+   "start": "2027-01-01T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187590"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송!",
+   "start": "2027-01-01T21:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187436"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "토키노 메리",
    "title": "✨뱅드림 아워노트!✨ · 방송 예정",
    "start": "2027-01-01T20:00:00+09:00",
    "minutes": null,
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1183142"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "아카네 리제",
+   "title": "오누루은 · 방송 예정",
+   "start": "2027-01-01T19:40:41+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187611",
+   "timeUnknown": true
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "사키하네 후야",
+   "title": "2027년 첫 방송 일정!",
+   "start": "2027-01-01T19:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187399"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "2027년 첫날 뿌키!!!! · 방송 예정",
+   "start": "2027-01-01T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187426"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "치코얌 · 방송 예정",
+   "start": "2027-01-01T17:15:08+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187386",
+   "timeUnknown": true
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "휴방 공지 !!!!!",
+   "start": "2027-01-01T17:10:34+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1187385"
   },
   {
    "kind": "schedule",
@@ -128,16 +194,6 @@
    "minutes": null,
    "category": "일반",
    "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185435"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시라유키 히나",
-   "title": "오늘 히나가 준비햔 단체 연말 컨테ㄴ츠를 하는 날입니다 · 방송 예정",
-   "start": "2026-12-31T06:48:04+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1185129",
-   "timeUnknown": true
   },
   {
    "kind": "notice",
@@ -371,26 +427,6 @@
   },
   {
    "kind": "notice",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "살짝 늦은 휴방 공지 !!!!",
-   "start": "2026-12-18T18:13:44+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169463"
-  },
-  {
-   "kind": "notice",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "오느른 휴방!!!",
-   "start": "2026-12-18T17:05:12+09:00",
-   "minutes": null,
-   "category": "휴방",
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1169396"
-  },
-  {
-   "kind": "notice",
    "official": true,
    "name": "스텔라이브",
    "title": "아야츠노 유니, '호랑이 들어와요 2' 오프닝곡 '자그만 기적(A Tiny Miracle)' MV 공개",
@@ -410,5 +446,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2027-01-01T16:26:15+09:00"
+ "updatedAt": "2027-01-02T00:58:27+09:00"
 }

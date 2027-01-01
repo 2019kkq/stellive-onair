@@ -1,6 +1,36 @@
 {
- "updatedAt": "2027-01-01T16:26:38+09:00",
+ "updatedAt": "2027-01-02T00:59:04+09:00",
  "items": [
+  {
+   "id": "yt:9yvSsAlbUIY",
+   "source": "youtube",
+   "sources": [
+    "youtube"
+   ],
+   "ids": [
+    "yt:9yvSsAlbUIY"
+   ],
+   "category": "커버곡",
+   "title": "첫소리 (ハジメテノオト) / malo feat. 初音ミク | 스텔라이브 Cover",
+   "start": "2027-01-01T20:03:11+09:00",
+   "url": "https://www.youtube.com/watch?v=9yvSsAlbUIY",
+   "links": [
+    {
+     "source": "youtube",
+     "id": "yt:9yvSsAlbUIY",
+     "title": "첫소리 (ハジメテノオト) / malo feat. 初音ミク | 스텔라이브 Cover",
+     "start": "2027-01-01T20:03:11+09:00",
+     "url": "https://www.youtube.com/watch?v=9yvSsAlbUIY",
+     "category": "커버곡",
+     "name": "시라유키 히나",
+     "thumbnail": "https://i.ytimg.com/vi/9yvSsAlbUIY/mqdefault.jpg",
+     "views": 78540
+    }
+   ],
+   "name": "시라유키 히나",
+   "thumbnail": "https://i.ytimg.com/vi/9yvSsAlbUIY/mqdefault.jpg",
+   "views": 78540
+  },
   {
    "id": "yt:yYmK8U3dff4",
    "source": "youtube",
@@ -24,12 +54,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/yYmK8U3dff4/mqdefault.jpg",
-     "views": 105595
+     "views": 168795
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/yYmK8U3dff4/mqdefault.jpg",
-   "views": 105595
+   "views": 168795
   },
   {
    "id": "cafe:1186032",
@@ -101,12 +131,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/u6iWja0eldI/mqdefault.jpg",
-     "views": 108613
+     "views": 187247
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/u6iWja0eldI/mqdefault.jpg",
-   "views": 108613
+   "views": 187247
   },
   {
    "id": "news:288639",
@@ -128,9 +158,10 @@
      "source": "official",
      "id": "news:288639",
      "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 사전 예약 안내",
-     "start": "2026-12-31T16:35:00+09:00",
+     "start": "2026-12-31T00:00:00+09:00",
      "url": "https://stellive.me/news/288639",
-     "category": "이벤트"
+     "category": "이벤트",
+     "timeUnknown": true
     },
     {
      "source": "cafe",
@@ -164,12 +195,12 @@
      "category": "커버곡",
      "name": "사키하네 후야",
      "thumbnail": "https://i.ytimg.com/vi/bgUIxaeJGws/mqdefault.jpg",
-     "views": 179842
+     "views": 199476
     }
    ],
    "name": "사키하네 후야",
    "thumbnail": "https://i.ytimg.com/vi/bgUIxaeJGws/mqdefault.jpg",
-   "views": 179842
+   "views": 199476
   },
   {
    "id": "news:288605",
@@ -262,12 +293,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/QtkTTdh3h9Q/mqdefault.jpg",
-     "views": 94954
+     "views": 97203
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/QtkTTdh3h9Q/mqdefault.jpg",
-   "views": 94954
+   "views": 97203
   },
   {
    "id": "yt:B9qKuUrkeko",
@@ -292,12 +323,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-     "views": 100483
+     "views": 101552
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/B9qKuUrkeko/mqdefault.jpg",
-   "views": 100483
+   "views": 101552
   },
   {
    "id": "cafe:1182007",
@@ -345,12 +376,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-     "views": 456353
+     "views": 475873
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/qz_kWk2clkM/mqdefault.jpg",
-   "views": 456353
+   "views": 475873
   },
   {
    "id": "yt:C9J1wADTHWs",
@@ -375,12 +406,12 @@
      "category": "커버곡",
      "name": "네네코 마시로",
      "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-     "views": 128094
+     "views": 131715
     }
    ],
    "name": "네네코 마시로",
    "thumbnail": "https://i.ytimg.com/vi/C9J1wADTHWs/mqdefault.jpg",
-   "views": 128094
+   "views": 131715
   },
   {
    "id": "yt:-ZzdM-prO8w",
@@ -405,12 +436,12 @@
      "category": "커버곡",
      "name": "아라하시 타비",
      "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-     "views": 269980
+     "views": 279069
     }
    ],
    "name": "아라하시 타비",
    "thumbnail": "https://i.ytimg.com/vi/-ZzdM-prO8w/mqdefault.jpg",
-   "views": 269980
+   "views": 279069
   },
   {
    "id": "yt:6wW4LMeLkjw",
@@ -435,12 +466,12 @@
      "category": "커버곡",
      "name": "텐코 시부키",
      "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
-     "views": 300985
+     "views": 313350
     }
    ],
    "name": "텐코 시부키",
    "thumbnail": "https://i.ytimg.com/vi/6wW4LMeLkjw/mqdefault.jpg",
-   "views": 300985
+   "views": 313350
   },
   {
    "id": "cafe:1178342",
@@ -488,12 +519,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-     "views": 285131
+     "views": 291226
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/9FNFLI3izMo/mqdefault.jpg",
-   "views": 285131
+   "views": 291226
   },
   {
    "id": "cafe:1177174",
@@ -527,12 +558,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-     "views": 361844
+     "views": 366100
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/oQoYUMd_AhQ/mqdefault.jpg",
-   "views": 361844
+   "views": 366100
   },
   {
    "id": "yt:vxcPsriAAj0",
@@ -557,12 +588,12 @@
      "category": "커버곡",
      "name": "유즈하 리코",
      "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-     "views": 237492
+     "views": 245809
     }
    ],
    "name": "유즈하 리코",
    "thumbnail": "https://i.ytimg.com/vi/vxcPsriAAj0/mqdefault.jpg",
-   "views": 237492
+   "views": 245809
   },
   {
    "id": "yt:rZux_UZC9RI",
@@ -587,12 +618,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-     "views": 679103
+     "views": 698123
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/mqdefault.jpg",
-   "views": 679103
+   "views": 698123
   },
   {
    "id": "cafe:1176149",
@@ -640,12 +671,12 @@
      "category": "커버곡",
      "name": "아카네 리제",
      "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
-     "views": 201712
+     "views": 205404
     }
    ],
    "name": "아카네 리제",
    "thumbnail": "https://i.ytimg.com/vi/vPYXOD9Q-Ek/mqdefault.jpg",
-   "views": 201712
+   "views": 205404
   },
   {
    "id": "news:288380",
@@ -704,12 +735,12 @@
      "category": "커버곡",
      "name": "토키노 메리",
      "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
-     "views": 453289
+     "views": 460260
     }
    ],
    "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/P030aTaTgyY/mqdefault.jpg",
-   "views": 453289
+   "views": 460260
   },
   {
    "id": "news:288336",
@@ -754,12 +785,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-     "views": 705768
+     "views": 719576
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/FyfWg4CLLJE/mqdefault.jpg",
-   "views": 705768
+   "views": 719576
   },
   {
    "id": "news:288334",
@@ -872,12 +903,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-     "views": 167662
+     "views": 167785
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/Q3EzXhoZqFQ/mqdefault.jpg",
-   "views": 167662
+   "views": 167785
   },
   {
    "id": "cafe:1167860",
@@ -925,12 +956,12 @@
      "category": "커버곡",
      "name": "토키노 메리",
      "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
-     "views": 996588
+     "views": 1008124
     }
    ],
    "name": "토키노 메리",
    "thumbnail": "https://i.ytimg.com/vi/uZELKBLxx5k/mqdefault.jpg",
-   "views": 996588
+   "views": 1008124
   },
   {
    "id": "cafe:1164983",
@@ -964,42 +995,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-     "views": 159003
+     "views": 159211
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/AOxrVs39eRc/mqdefault.jpg",
-   "views": 159003
-  },
-  {
-   "id": "yt:wdoM12AJtpk",
-   "source": "youtube",
-   "sources": [
-    "youtube"
-   ],
-   "ids": [
-    "yt:wdoM12AJtpk"
-   ],
-   "category": "커버곡",
-   "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
-   "start": "2026-12-13T20:00:10+09:00",
-   "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
-   "links": [
-    {
-     "source": "youtube",
-     "id": "yt:wdoM12AJtpk",
-     "title": "야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】",
-     "start": "2026-12-13T20:00:10+09:00",
-     "url": "https://www.youtube.com/watch?v=wdoM12AJtpk",
-     "category": "커버곡",
-     "name": "아카네 리제",
-     "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
-     "views": 1406259
-    }
-   ],
-   "name": "아카네 리제",
-   "thumbnail": "https://i.ytimg.com/vi/wdoM12AJtpk/mqdefault.jpg",
-   "views": 1406259
+   "views": 159211
   },
   {
    "id": "news:17270",
@@ -1058,12 +1059,12 @@
      "category": "커버곡",
      "name": "하나코 나나",
      "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-     "views": 564215
+     "views": 569300
     }
    ],
    "name": "하나코 나나",
    "thumbnail": "https://i.ytimg.com/vi/TCPva25tZg8/mqdefault.jpg",
-   "views": 564215
+   "views": 569300
   },
   {
    "id": "yt:0Je_hJ22rEo",
@@ -1088,12 +1089,12 @@
      "category": "영상",
      "name": "스텔라이브",
      "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-     "views": 88722
+     "views": 88756
     }
    ],
    "name": "스텔라이브",
    "thumbnail": "https://i.ytimg.com/vi/0Je_hJ22rEo/mqdefault.jpg",
-   "views": 88722
+   "views": 88756
   },
   {
    "id": "cafe:1162277",
