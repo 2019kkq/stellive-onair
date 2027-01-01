@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:03:40+09:00",
+ "updatedAt": "2027-01-01T09:22:50+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -15,8 +15,8 @@
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
-   "title": "나는야...~ 섭장될 거야,,,~ [스텔라의 안녕, 2026!:star:]",
-   "start": "2026-12-31 19:01:59",
+   "title": "노쇼누나야",
+   "start": "2027-01-01 08:10:21",
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
@@ -33,8 +33,8 @@
   },
   "a6c4ddb09cdb160478996007bff35296": {
    "status": "off",
-   "title": "✨신년 기념 히나가 준비한 스텔 연말 컨텐츠 하기!✨",
-   "start": "2026-12-31 16:25:15",
+   "title": "✨해돋이 같이부쟈✨",
+   "start": "2027-01-01 06:52:03",
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
@@ -74,11 +74,10 @@
    "category": ""
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
-   "status": "live",
+   "status": "off",
    "title": "첫 방송 2027🍀",
    "start": "2026-12-31 19:30:34",
-   "category": "종합 게임",
-   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807062/live/23061001/record/63601452/thumbnail/image_480.jpg"
+   "category": ""
   },
   "792acf9ca28b42918710327e14b06b68": {
    "status": "off",

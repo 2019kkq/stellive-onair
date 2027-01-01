@@ -122,70 +122,6 @@
    "timeUnknown": true
   },
   {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나요 히요리",
-   "title": "수요일 ! ! · 방송 예정",
-   "start": "2026-12-30T21:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184048"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아오쿠모 린",
-   "title": "오늘 방송!",
-   "start": "2026-12-30T20:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184249"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "하나코 나나",
-   "title": "오늘은 7시 좀 넘어서~!",
-   "start": "2026-12-30T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184361"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "텐코 시부키",
-   "title": "뿌끼이이이ㅣㅇ이ㅣ · 방송 예정",
-   "start": "2026-12-30T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184355"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "토키노 메리",
-   "title": "오늘은!! · 방송 예정",
-   "start": "2026-12-30T19:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184301"
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "아카네 리제",
-   "title": "오누ㅜ은 · 방송 예정",
-   "start": "2026-12-30T18:09:34+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184374",
-   "timeUnknown": true
-  },
-  {
-   "kind": "schedule",
-   "official": false,
-   "name": "시즈키 토아",
-   "title": "방송 시간 공지 !!!!",
-   "start": "2026-12-30T18:00:00+09:00",
-   "minutes": null,
-   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1184315"
-  },
-  {
    "kind": "notice",
    "official": false,
    "name": "코가네 랑",
@@ -456,5 +392,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2027-01-01T04:03:51+09:00"
+ "updatedAt": "2027-01-01T09:22:50+09:00"
 }
