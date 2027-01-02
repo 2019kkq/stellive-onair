@@ -3,6 +3,90 @@
   {
    "kind": "schedule",
    "official": false,
+   "name": "하나코 나나",
+   "title": "6시에 어겠숩니다~!!",
+   "start": "2027-01-02T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188820"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "텐코 시부키",
+   "title": "뿌끼!!!!! · 방송 예정",
+   "start": "2027-01-02T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188809"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "사키하네 후야",
+   "title": "1월 2일 방송 일정!",
+   "start": "2027-01-02T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188693"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "코가네 랑",
+   "title": "오늘 방송은요!!",
+   "start": "2027-01-02T18:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188635"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "아오쿠모 린",
+   "title": "오늘 방송! + 휴방 공지!",
+   "start": "2027-01-02T17:18:02+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188817"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "유즈하 리코",
+   "title": "오늘 방송",
+   "start": "2027-01-02T17:00:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188710"
+  },
+  {
+   "kind": "notice",
+   "official": false,
+   "name": "토키노 메리",
+   "title": "휴방 · 오늘은 ㅜㅠㅜㅜㅠㅠㅜ",
+   "start": "2027-01-02T16:29:34+09:00",
+   "minutes": null,
+   "category": "휴방",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188724"
+  },
+  {
+   "kind": "notice",
+   "official": true,
+   "name": "아야츠노 유니",
+   "title": "어느 쪽이 좋아? 강지&유니 팝업스토어 특전 이벤트 안내",
+   "start": "2027-01-02T16:00:17+09:00",
+   "minutes": null,
+   "category": "일반",
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188688"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
+   "name": "시즈키 토아",
+   "title": "오눌 방송 !!!!",
+   "start": "2027-01-02T15:30:00+09:00",
+   "minutes": null,
+   "url": "https://cafe.naver.com/ArticleRead.nhn?clubid=29424353&articleid=1188615"
+  },
+  {
+   "kind": "schedule",
+   "official": false,
    "name": "하나요 히요리",
    "title": "금요일 ! ! · 방송 예정",
    "start": "2027-01-01T21:00:00+09:00",
@@ -364,5 +448,5 @@
    "url": "https://x.com/StelLive_kr/status/2126150416824144130"
   }
  ],
- "updatedAt": "2027-01-02T11:40:22+09:00"
+ "updatedAt": "2027-01-02T18:37:46+09:00"
 }

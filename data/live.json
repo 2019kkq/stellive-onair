@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T11:40:22+09:00",
+ "updatedAt": "2027-01-02T18:37:46+09:00",
  "channels": {
   "45e71a76e949e16a34764deb962f9d9f": {
    "status": "off",
@@ -8,22 +8,24 @@
    "category": ""
   },
   "36ddb9bb4f17593b60f1b63cec86611d": {
-   "status": "off",
-   "title": "카페 탐방!🌅",
-   "start": "2027-01-01 18:56:39",
-   "category": ""
+   "status": "live",
+   "title": "2027년 2일차 진짜예요?🌅",
+   "start": "2027-01-02 17:56:02",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/42542106/live/23098822/record/63651485/thumbnail/image_480.jpg"
   },
   "b044e3a3b9259246bc92e863e7d3f3b8": {
    "status": "off",
-   "title": "디렉의 정히나 8시에 스텔 단체 합창 공개합니댜",
-   "start": "2027-01-01 18:58:06",
+   "title": "기습방송하기그리고기습으로꺼버리고",
+   "start": "2027-01-02 15:07:47",
    "category": ""
   },
   "4515b179f86b67b4981e16190817c580": {
-   "status": "off",
-   "title": "아니????",
-   "start": "2027-01-01 16:53:52",
-   "category": ""
+   "status": "live",
+   "title": "원시시대 심시티?",
+   "start": "2027-01-02 16:16:17",
+   "category": "종합 게임",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/27314034/live/23097436/record/63649494/thumbnail/image_480.jpg"
   },
   "4325b1d5bbc321fad3042306646e2e50": {
    "status": "off",
@@ -38,10 +40,11 @@
    "category": ""
   },
   "64d76089fba26b180d9c9e48a32600d9": {
-   "status": "off",
-   "title": "2026년 12월 32일..........겠냐 2027년이다!!!!!!!!",
-   "start": "2027-01-01 18:31:15",
-   "category": ""
+   "status": "live",
+   "title": "2027년 2일차 겁나마니잠",
+   "start": "2027-01-02 18:00:19",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710419/live/23098987/record/63651663/thumbnail/image_480.jpg"
   },
   "516937b5f85cbf2249ce31b0ad046b0f": {
    "status": "off",
@@ -50,28 +53,32 @@
    "category": ""
   },
   "4d812b586ff63f8a2946e64fa860bbf5": {
-   "status": "off",
-   "title": "운빨망겜진짜",
-   "start": "2027-01-01 16:59:39",
-   "category": ""
+   "status": "live",
+   "title": "안녕하세요 늦잠을 자서 아침(?)이 바빴어요",
+   "start": "2027-01-02 18:01:49",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710385/live/23099079/record/63651771/thumbnail/image_480.jpg"
   },
   "8fd39bb8de623317de90654718638b10": {
-   "status": "off",
-   "title": "새해복 많이 받아~!!!!",
-   "start": "2026-12-31 17:59:54",
-   "category": ""
+   "status": "live",
+   "title": "27년에는 더 건강하기",
+   "start": "2027-01-02 16:48:59",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/29710395/live/23097829/record/63650125/thumbnail/image_480.jpg"
   },
   "2299fad4bebb504b0978e1ec08b2f7d3": {
-   "status": "off",
-   "title": "새해맞이 스텔 합방 ㅎ.ㅎ",
-   "start": "2026-12-31 18:01:55",
-   "category": ""
+   "status": "live",
+   "title": "고독방송 심 해볼께용",
+   "start": "2027-01-02 15:25:43",
+   "category": "고독방송:심",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52126231/live/23096622/record/63648128/thumbnail/image_480.jpg"
   },
   "c657aa3592260a2b59669a72ec151936": {
-   "status": "off",
-   "title": "새해복 우리끼리만.",
-   "start": "2027-01-01 17:00:18",
-   "category": ""
+   "status": "live",
+   "title": "이공이십칠년 둘째 날",
+   "start": "2027-01-02 18:01:32",
+   "category": "저스트 채팅",
+   "thumbnail": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/52807066/live/23099070/record/63651760/thumbnail/image_480.jpg"
   },
   "49d2c3cf8f0b2843d934ec15e82bb54c": {
    "status": "off",
